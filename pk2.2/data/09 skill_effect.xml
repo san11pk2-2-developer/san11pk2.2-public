@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<pk trace="false" utf8="true">
+	<!--CREATED BY 'keehl102'-->
+	<!--REFORMATTED BY '氕氘氚'-->
+	<强行 value="7"/>
+	<长驱 value="3"/>
+	<操舵 value="4"/>
+	<运输 value="5"/>
+	<扫讨 value="5"/>
+	<威风 value="20"/>
+	<昂扬 value="10"/>
+	<连战 value="50"/>
+	<急袭 value="50"/>
+	<强袭 value="50"/>
+	<掎角 value="50"/>
+	<擒拿 value="100"/>
+	<强夺 value="10"/>
+	<攻心 value="0.15"/>
+	<不屈 troops_cond="3000" chance="50"/>
+	<金刚 damage_cond="500" chance="50"/>
+	<怒发 value="5"/>
+	<疾驰 value="100"/>
+	<猛者 value="50"/>
+	<奏乐 value="5"/>
+	<论客 初级="100" 上级="100" 特级="20"/>
+	<内助 value="1"/>
+</pk>

@@ -1,0 +1,360 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<pk utf8="true" trace="false">
+<!--以如下形式填写，script中用ch::set_person_weapon(person_id, 编号) 和 ch::set_person_horse(person_id, 编号)来调用对应模型-->
+<!--另外如果武将已有宝物造型（如青龙偃月刀，大宛马等），则优先调用宝物的，set函数的设置失效-->
+<!--
+<马模型 编号="0">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/test.bmp"/>
+</马模型>
+
+<武器模型 编号="0">
+<模型号 value="3"/>
+<模型纹理 value="mediaEX/model/weapon/weapon_test.bmp"/>
+</武器模型>
+-->
+<马模型 编号="0">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/白龙.bmp"/>
+</马模型>
+
+<马模型 编号="1">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/赤兔.bmp"/>
+</马模型>
+
+<马模型 编号="2">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/翠龙.bmp"/>
+</马模型>
+
+<马模型 编号="3">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/大宛马1.bmp"/>
+</马模型>
+
+<马模型 编号="4">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/大宛马2.bmp"/>
+</马模型>
+
+<马模型 编号="5">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/大宛马3.bmp"/>
+</马模型>
+
+<马模型 编号="6">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/的卢.bmp"/>
+</马模型>
+
+<马模型 编号="7">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/黑月.bmp"/>
+</马模型>
+
+<马模型 编号="8">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/虎豹骑-曹纯.bmp"/>
+</马模型>
+
+<马模型 编号="9">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/虎豹骑-曹仁.bmp"/>
+</马模型>
+
+<马模型 编号="10">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/花鬃马.bmp"/>
+</马模型>
+
+<马模型 编号="11">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/绝影.bmp"/>
+</马模型>
+
+<马模型 编号="12">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/蒙古马1.bmp"/>
+</马模型>
+
+<马模型 编号="13">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/蒙古马2.bmp"/>
+</马模型>
+
+<马模型 编号="14">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/青骢.bmp"/>
+</马模型>
+
+<马模型 编号="15">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/踏雪乌骓.bmp"/>
+</马模型>
+
+<马模型 编号="16">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/乌骓马.bmp"/>
+</马模型>
+
+<马模型 编号="17">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/五花马.bmp"/>
+</马模型>
+
+<马模型 编号="18">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/西凉铁骑-马铁.bmp"/>
+</马模型>
+
+<马模型 编号="19">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/西凉铁骑-马休.bmp"/>
+</马模型>
+
+<马模型 编号="20">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/西凉铁骑-马云禄.bmp"/>
+</马模型>
+
+<马模型 编号="21">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/陷阵营铁骑.bmp"/>
+</马模型>
+
+<马模型 编号="22">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/夜照玉狮子.bmp"/>
+</马模型>
+
+<马模型 编号="23">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/银甲战马.bmp"/>
+</马模型>
+
+<马模型 编号="24">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/雨南马.bmp"/>
+</马模型>
+
+<马模型 编号="25">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/玉秋.bmp"/>
+</马模型>
+
+<马模型 编号="26">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/爪黄飞电.bmp"/>
+</马模型>
+
+<马模型 编号="27">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/紫骝马.bmp"/>
+</马模型>
+
+<马模型 编号="28">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/啸风赤兔.bmp"/>
+</马模型>
+
+<马模型 编号="249">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/红鬃马.bmp"/>
+</马模型>
+
+<马模型 编号="250">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/赤兔.bmp"/>
+</马模型>
+
+<马模型 编号="251">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/的卢.bmp"/>
+</马模型>
+
+<马模型 编号="252">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/绝影.bmp"/>
+</马模型>
+
+<马模型 编号="253">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/爪黄飞电.bmp"/>
+</马模型>
+
+<马模型 编号="254">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/horse/大宛马1.bmp"/>
+</马模型>
+
+<!--武器起始-->
+<!--	WEAPON_MODEL_NORMAL = 0, // 일반一般
+		WEAPON_MODEL_SERPENT_BLADE = 1, // 사모蛇矛
+		WEAPON_MODEL_BLUE_DRAGON = 2, // 청룡언월도青龙偃月刀
+		WEAPON_MODEL_CRESCENT_HALBERD = 3, // 방천화극方天画戟
+		WEAPON_MODEL_ARROW = 4, // 화살箭
+		WEAPON_MODEL_FAN = 5, // 부채扇子
+		WEAPON_MODEL_BOW = 6, // 활弓
+		WEAPON_MODEL_END = 7,-->
+<武器模型 编号="0">
+<模型号 value="0"/>
+<模型纹理 value="mediaEX/model/weapon/曹彰枪.bmp"/>
+</武器模型>
+
+<武器模型 编号="1">
+<模型号 value="3"/>
+<模型纹理 value="mediaEX/model/weapon/草稚枪.bmp"/>
+</武器模型>
+
+<武器模型 编号="2">
+<模型号 value="2"/>
+<模型纹理 value="mediaEX/model/weapon/大刀1.bmp"/>
+</武器模型>
+
+<武器模型 编号="3">
+<模型号 value="2"/>
+<模型纹理 value="mediaEX/model/weapon/大刀2.bmp"/>
+</武器模型>
+
+<武器模型 编号="4">
+<模型号 value="3"/>
+<模型纹理 value="mediaEX/model/weapon/大斧.bmp"/>
+</武器模型>
+
+<武器模型 编号="5">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/weapon/短刀.bmp"/>
+</武器模型>
+
+<武器模型 编号="6">
+<模型号 value="3"/>
+<模型纹理 value="mediaEX/model/weapon/方天画戟.bmp"/>
+</武器模型>
+
+<武器模型 编号="7">
+<模型号 value="2"/>
+<模型纹理 value="mediaEX/model/weapon/凤嘴刀.bmp"/>
+</武器模型>
+
+<武器模型 编号="8">
+<模型号 value="0"/>
+<模型纹理 value="mediaEX/model/weapon/高顺枪.bmp"/>
+</武器模型>
+
+<武器模型 编号="9">
+<模型号 value="3"/>
+<模型纹理 value="mediaEX/model/weapon/钩镰枪.bmp"/>
+</武器模型>
+
+<武器模型 编号="10">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/weapon/古锭刀.bmp"/>
+</武器模型>
+
+<武器模型 编号="11">
+<模型号 value="3"/>
+<模型纹理 value="mediaEX/model/weapon/火龙枪.bmp"/>
+</武器模型>
+
+<武器模型 编号="12">
+<模型号 value="0"/>
+<模型纹理 value="mediaEX/model/weapon/霍去病枪.bmp"/>
+</武器模型>
+
+<武器模型 编号="13">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/weapon/金马枪.bmp"/>
+</武器模型>
+
+<武器模型 编号="14">
+<模型号 value="2"/>
+<模型纹理 value="mediaEX/model/weapon/锯齿刀.bmp"/>
+</武器模型>
+
+<武器模型 编号="15">
+<模型号 value="3"/>
+<模型纹理 value="mediaEX/model/weapon/龙骑枪.bmp"/>
+</武器模型>
+
+<武器模型 编号="16">
+<模型号 value="2"/>
+<模型纹理 value="mediaEX/model/weapon/龙牙刀.bmp"/>
+</武器模型>
+
+<武器模型 编号="17">
+<模型号 value="6"/>
+<模型纹理 value="mediaEX/model/weapon/普通弓.bmp"/>
+</武器模型>
+
+<武器模型 编号="18">
+<模型号 value="0"/>
+<模型纹理 value="mediaEX/model/weapon/普通枪.bmp"/>
+</武器模型>
+
+<武器模型 编号="19">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/weapon/蜻蛉切.bmp"/>
+</武器模型>
+
+<武器模型 编号="20">
+<模型号 value="2"/>
+<模型纹理 value="mediaEX/model/weapon/三尖两刃刀.bmp"/>
+</武器模型>
+
+<武器模型 编号="21">
+<模型号 value="3"/>
+<模型纹理 value="mediaEX/model/weapon/双铁戟.bmp"/>
+</武器模型>
+
+<武器模型 编号="22">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/weapon/铁鞭.bmp"/>
+</武器模型>
+
+<武器模型 编号="23">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/weapon/铁棍.bmp"/>
+</武器模型>
+
+<武器模型 编号="24">
+<模型号 value="1"/>
+<模型纹理 value="mediaEX/model/weapon/铁脊蛇矛.bmp"/>
+</武器模型>
+
+<武器模型 编号="25">
+<模型号 value="6"/>
+<模型纹理 value="mediaEX/model/weapon/铁胎弓.bmp"/>
+</武器模型>
+
+<武器模型 编号="26">
+<模型号 value="2"/>
+<模型纹理 value="mediaEX/model/weapon/王基刀.bmp"/>
+</武器模型>
+
+<武器模型 编号="27">
+<模型号 value="3"/>
+<模型纹理 value="mediaEX/model/weapon/无双方天戟.bmp"/>
+</武器模型>
+
+<武器模型 编号="28">
+<模型号 value="3"/>
+<模型纹理 value="mediaEX/model/weapon/向阳戟.bmp"/>
+</武器模型>
+
+<武器模型 编号="29">
+<模型号 value="3"/>
+<模型纹理 value="mediaEX/model/weapon/涯角枪.bmp"/>
+</武器模型>
+
+<武器模型 编号="30">
+<模型号 value="3"/>
+<模型纹理 value="mediaEX/model/weapon/子午烈火枪.bmp"/>
+</武器模型>
+
+<武器模型 编号="31">
+<模型号 value="3"/>
+<模型纹理 value="mediaEX/model/weapon/子午枪.bmp"/>
+</武器模型>
+
+</pk>

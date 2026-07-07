@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="utf-8"?>
+<pk trace="false" utf8="true">
+	<!--CREATED BY 'keehl102'-->
+	<!--REFORMATTED BY '氕氘氚'-->
+	<area id="0">
+		<city value="襄平"/>
+		<building value="襄平"/>
+	</area>
+	<area id="1">
+		<city value="北平"/>
+		<building value="北平"/>
+	</area>
+	<area id="2">
+		<city value="蓟"/>
+		<building value="蓟"/>
+	</area>
+	<area id="3">
+		<city value="南皮"/>
+		<building value="南皮"/>
+	</area>
+	<area id="4">
+		<city value="平原"/>
+		<building value="平原"/>
+	</area>
+	<area id="5">
+		<city value="晋阳"/>
+		<building value="晋阳"/>
+	</area>
+	<area id="6">
+		<city value="邺"/>
+		<building value="邺"/>
+	</area>
+	<area id="7">
+		<city value="北海"/>
+		<building value="北海"/>
+	</area>
+	<area id="8">
+		<city value="下邳"/>
+		<building value="下邳"/>
+	</area>
+	<area id="9">
+		<city value="小沛"/>
+		<building value="小沛"/>
+	</area>
+	<area id="10">
+		<city value="寿春"/>
+		<building value="寿春"/>
+	</area>
+	<area id="11">
+		<city value="濮阳"/>
+		<building value="濮阳"/>
+	</area>
+	<area id="12">
+		<city value="陈留"/>
+		<building value="陈留"/>
+	</area>
+	<area id="13">
+		<city value="许昌"/>
+		<building value="许昌"/>
+	</area>
+	<area id="14">
+		<city value="汝南"/>
+		<building value="汝南"/>
+	</area>
+	<area id="15">
+		<city value="洛阳"/>
+		<building value="洛阳"/>
+	</area>
+	<area id="16">
+		<city value="宛"/>
+		<building value="宛"/>
+	</area>
+	<area id="17">
+		<city value="长安"/>
+		<building value="长安"/>
+	</area>
+	<area id="18">
+		<city value="上庸"/>
+		<building value="上庸"/>
+	</area>
+	<area id="19">
+		<city value="安定"/>
+		<building value="安定"/>
+	</area>
+	<area id="20">
+		<city value="天水"/>
+		<building value="天水"/>
+	</area>
+	<area id="21">
+		<city value="武威"/>
+		<building value="武威"/>
+	</area>
+	<area id="22">
+		<city value="建业"/>
+		<building value="建业"/>
+	</area>
+	<area id="23">
+		<city value="吴"/>
+		<building value="吴"/>
+	</area>
+	<area id="24">
+		<city value="会稽"/>
+		<building value="会稽"/>
+	</area>
+	<area id="25">
+		<city value="庐江"/>
+		<building value="庐江"/>
+	</area>
+	<area id="26">
+		<city value="柴桑"/>
+		<building value="柴桑"/>
+	</area>
+	<area id="27">
+		<city value="江夏"/>
+		<building value="江夏"/>
+	</area>
+	<area id="28">
+		<city value="新野"/>
+		<building value="新野"/>
+	</area>
+	<area id="29">
+		<city value="襄阳"/>
+		<building value="襄阳"/>
+	</area>
+	<area id="30">
+		<city value="江陵"/>
+		<building value="江陵"/>
+	</area>
+	<area id="31">
+		<city value="长沙"/>
+		<building value="长沙"/>
+	</area>
+	<area id="32">
+		<city value="武陵"/>
+		<building value="武陵"/>
+	</area>
+	<area id="33">
+		<city value="桂阳"/>
+		<building value="桂阳"/>
+	</area>
+	<area id="34">
+		<city value="零陵"/>
+		<building value="零陵"/>
+	</area>
+	<area id="35">
+		<city value="永安"/>
+		<building value="永安"/>
+	</area>
+	<area id="36">
+		<city value="汉中"/>
+		<building value="汉中"/>
+	</area>
+	<area id="37">
+		<city value="梓潼"/>
+		<building value="梓潼"/>
+	</area>
+	<area id="38">
+		<city value="江州"/>
+		<building value="江州"/>
+	</area>
+	<area id="39">
+		<city value="成都"/>
+		<building value="成都"/>
+	</area>
+	<area id="40">
+		<city value="建宁"/>
+		<building value="建宁"/>
+	</area>
+	<area id="41">
+		<city value="云南"/>
+		<building value="云南"/>
+	</area>
+	<area id="42">
+		<city value="晋阳"/>
+		<building value="壶关"/>
+	</area>
+	<area id="43">
+		<city value="洛阳"/>
+		<building value="虎牢关"/>
+	</area>
+	<area id="44">
+		<city value="长安"/>
+		<building value="潼关"/>
+	</area>
+	<area id="45">
+		<city value="洛阳"/>
+		<building value="函谷关"/>
+	</area>
+	<area id="46">
+		<city value="洛阳"/>
+		<building value="武关"/>
+	</area>
+	<area id="47">
+		<city value="汉中"/>
+		<building value="阳平关"/>
+	</area>
+	<area id="48">
+		<city value="成都"/>
+		<building value="剑阁"/>
+	</area>
+	<area id="49">
+		<city value="梓潼"/>
+		<building value="葭萌关"/>
+	</area>
+	<area id="50">
+		<city value="零陵"/>
+		<building value="涪水关"/>
+	</area>
+	<area id="51">
+		<city value="成都"/>
+		<building value="绵竹关"/>
+	</area>
+	<area id="52">
+		<city value="襄平"/>
+		<building value="安平港"/>
+	</area>
+	<area id="53">
+		<city value="蓟"/>
+		<building value="高唐港"/>
+	</area>
+	<area id="54">
+		<city value="吴"/>
+		<building value="西河港"/>
+	</area>
+	<area id="55">
+		<city value="晋阳"/>
+		<building value="白马港"/>
+	</area>
+	<area id="56">
+		<city value="北海"/>
+		<building value="昌阳港"/>
+	</area>
+	<area id="57">
+		<city value="濮阳"/>
+		<building value="临济港"/>
+	</area>
+	<area id="58">
+		<city value="安定"/>
+		<building value="海陵港"/>
+	</area>
+	<area id="59">
+		<city value="陈留"/>
+		<building value="江都港"/>
+	</area>
+	<area id="60">
+		<city value="小沛"/>
+		<building value="濡须港"/>
+	</area>
+	<area id="61">
+		<city value="许昌"/>
+		<building value="顿丘港"/>
+	</area>
+	<area id="62">
+		<city value="陈留"/>
+		<building value="官渡港"/>
+	</area>
+	<area id="63">
+		<city value="宛"/>
+		<building value="孟津港"/>
+	</area>
+	<area id="64">
+		<city value="小沛"/>
+		<building value="解县港"/>
+	</area>
+	<area id="65">
+		<city value="长安"/>
+		<building value="新丰港"/>
+	</area>
+	<area id="66">
+		<city value="桂阳"/>
+		<building value="夏阳港"/>
+	</area>
+	<area id="67">
+		<city value="汉中"/>
+		<building value="房陵港"/>
+	</area>
+	<area id="68">
+		<city value="寿春"/>
+		<building value="芜湖港"/>
+	</area>
+	<area id="69">
+		<city value="建业"/>
+		<building value="虎林港"/>
+	</area>
+	<area id="70">
+		<city value="长沙"/>
+		<building value="曲阿港"/>
+	</area>
+	<area id="71">
+		<city value="襄平"/>
+		<building value="句章港"/>
+	</area>
+	<area id="72">
+		<city value="建宁"/>
+		<building value="皖口港"/>
+	</area>
+	<area id="73">
+		<city value="新野"/>
+		<building value="九江港"/>
+	</area>
+	<area id="74">
+		<city value="柴桑"/>
+		<building value="陆口港"/>
+	</area>
+	<area id="75">
+		<city value="南皮"/>
+		<building value="鄱阳港"/>
+	</area>
+	<area id="76">
+		<city value="天水"/>
+		<building value="卢陵港"/>
+	</area>
+	<area id="77">
+		<city value="洛阳"/>
+		<building value="夏口港"/>
+	</area>
+	<area id="78">
+		<city value="上庸"/>
+		<building value="湖阳港"/>
+	</area>
+	<area id="79">
+		<city value="武陵"/>
+		<building value="中庐港"/>
+	</area>
+	<area id="80">
+		<city value="江陵"/>
+		<building value="乌林港"/>
+	</area>
+	<area id="81">
+		<city value="襄阳"/>
+		<building value="汉津港"/>
+	</area>
+	<area id="82">
+		<city value="江陵"/>
+		<building value="江津港"/>
+	</area>
+	<area id="83">
+		<city value="成都"/>
+		<building value="罗县港"/>
+	</area>
+	<area id="84">
+		<city value="武威"/>
+		<building value="洞庭港"/>
+	</area>
+	<area id="85">
+		<city value="云南"/>
+		<building value="公安港"/>
+	</area>
+	<area id="86">
+		<city value="梓潼"/>
+		<building value="巫县港"/>
+	</area>
+</pk>

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<pk trace="false" utf8="true">
+	<!--CREATED BY 'keehl102'-->
+	<!--REFORMATTED BY '氕氘氚'-->
+	<!--
+	<equipment id="0">
+		<name value="剑"/>
+		<stat ATK="70" DEF="70" MOV="20"/>
+		<gold_cost value="0"/>
+		<movement_cost 河="-1" 关所="4" 川="5" 渡="6" 官道="3" 都市="4" 毒泉="12" 土="5" 砂地="5" 岸="10" 海="-1" 栈道="6" 崖="12" 间道="6" 森="5" 湿地="5" 浅滩="5" 草地="5" 港="4" 荒地="6"/>
+		<tactics 熊爪="false" 放射="false" 投石="false" 攻城火矢="false" 贯矢="false" 螺旋突="false" 乱射="false" 突击="false" 突进="false" 突刺="false" 突破="false" 旋风="false" 二段突="false" 破碎="false" 猛撞="false" 舰艇投石="false" 舰艇火矢="false" 火矢="false" 横扫="false"/>
+	</equipment>
+	<equipment id="1">
+		<name value="枪"/>
+		<stat ATK="95" DEF="95" MOV="22"/>
+		<gold_cost value="700"/>
+		<movement_cost 河="-1" 关所="4" 川="-1" 渡="6" 官道="3" 都市="4" 毒泉="12" 土="5" 砂地="5" 岸="10" 海="-1" 栈道="6" 崖="12" 间道="6" 森="4" 湿地="5" 浅滩="5" 草地="5" 港="4" 荒地="6"/>
+		<tactics 熊爪="false" 放射="false" 投石="false" 攻城火矢="false" 贯矢="false" 螺旋突="true" 乱射="false" 突击="false" 突进="false" 突刺="true" 突破="false" 旋风="false" 二段突="true" 破碎="false" 猛撞="false" 舰艇投石="false" 舰艇火矢="false" 火矢="false" 横扫="false"/>
+	</equipment>
+	<equipment id="2">
+		<name value="戟"/>
+		<stat ATK="85" DEF="105" MOV="21"/>
+		<gold_cost value="700"/>
+		<movement_cost 河="-1" 关所="4" 川="-1" 渡="6" 官道="3" 都市="4" 毒泉="12" 土="5" 砂地="5" 岸="10" 海="-1" 栈道="6" 崖="12" 间道="6" 森="5" 湿地="5" 浅滩="5" 草地="5" 港="4" 荒地="6"/>
+		<tactics 熊爪="true" 放射="false" 投石="false" 攻城火矢="false" 贯矢="false" 螺旋突="false" 乱射="false" 突击="false" 突进="false" 突刺="false" 突破="false" 旋风="true" 二段突="false" 破碎="false" 猛撞="false" 舰艇投石="false" 舰艇火矢="false" 火矢="false" 横扫="true"/>
+	</equipment>
+	<equipment id="3">
+		<name value="弩"/>
+		<stat ATK="85" DEF="90" MOV="22"/>
+		<gold_cost value="700"/>
+		<movement_cost 河="-1" 关所="4" 川="-1" 渡="6" 官道="3" 都市="4" 毒泉="12" 土="5" 砂地="5" 岸="10" 海="-1" 栈道="6" 崖="12" 间道="6" 森="5" 湿地="5" 浅滩="5" 草地="5" 港="4" 荒地="6"/>
+		<tactics 熊爪="false" 放射="false" 投石="false" 攻城火矢="false" 贯矢="true" 螺旋突="false" 乱射="true" 突击="false" 突进="false" 突刺="false" 突破="false" 旋风="false" 二段突="false" 破碎="false" 猛撞="false" 舰艇投石="false" 舰艇火矢="false" 火矢="true" 横扫="false"/>
+	</equipment>
+	<equipment id="4">
+		<name value="军马"/>
+		<stat ATK="120" DEF="95" MOV="30"/>
+		<gold_cost value="700"/>
+		<movement_cost 河="-1" 关所="4" 川="-1" 渡="6" 官道="3" 都市="4" 毒泉="12" 土="4" 砂地="4" 岸="-1" 海="-1" 栈道="7" 崖="-1" 间道="10" 森="8" 湿地="8" 浅滩="5" 草地="4" 港="4" 荒地="5"/>
+		<tactics 熊爪="false" 放射="false" 投石="false" 攻城火矢="false" 贯矢="false" 螺旋突="false" 乱射="false" 突击="true" 突进="true" 突刺="false" 突破="true" 旋风="false" 二段突="false" 破碎="false" 猛撞="false" 舰艇投石="false" 舰艇火矢="false" 火矢="false" 横扫="false"/>
+	</equipment>
+	<equipment id="5">
+		<name value="冲车"/>
+		<stat ATK="90" DEF="85" MOV="18"/>
+		<gold_cost value="1500"/>
+		<movement_cost 河="-1" 关所="4" 川="-1" 渡="6" 官道="3" 都市="4" 毒泉="12" 土="5" 砂地="6" 岸="-1" 海="-1" 栈道="6" 崖="-1" 间道="10" 森="8" 湿地="5" 浅滩="5" 草地="6" 港="4" 荒地="7"/>
+		<tactics 熊爪="false" 放射="false" 投石="false" 攻城火矢="false" 贯矢="false" 螺旋突="false" 乱射="false" 突击="false" 突进="false" 突刺="false" 突破="false" 旋风="false" 二段突="false" 破碎="true" 猛撞="false" 舰艇投石="false" 舰艇火矢="false" 火矢="false" 横扫="false"/>
+	</equipment>
+	<equipment id="6">
+		<name value="井阑"/>
+		<stat ATK="90" DEF="85" MOV="18"/>
+		<gold_cost value="1600"/>
+		<movement_cost 河="-1" 关所="4" 川="-1" 渡="6" 官道="3" 都市="4" 毒泉="12" 土="5" 砂地="6" 岸="-1" 海="-1" 栈道="6" 崖="-1" 间道="10" 森="8" 湿地="5" 浅滩="5" 草地="6" 港="4" 荒地="7"/>
+		<tactics 熊爪="false" 放射="false" 投石="false" 攻城火矢="true" 贯矢="true" 螺旋突="false" 乱射="true" 突击="false" 突进="false" 突刺="false" 突破="false" 旋风="false" 二段突="false" 破碎="false" 猛撞="false" 舰艇投石="false" 舰艇火矢="false" 火矢="false" 横扫="false"/>
+	</equipment>
+	<equipment id="7">
+		<name value="投石"/>
+		<stat ATK="95" DEF="85" MOV="18"/>
+		<gold_cost value="1800"/>
+		<movement_cost 河="-1" 关所="4" 川="-1" 渡="6" 官道="3" 都市="4" 毒泉="12" 土="5" 砂地="6" 岸="-1" 海="-1" 栈道="6" 崖="-1" 间道="10" 森="8" 湿地="5" 浅滩="5" 草地="6" 港="4" 荒地="7"/>
+		<tactics 熊爪="false" 放射="false" 投石="true" 攻城火矢="false" 贯矢="false" 螺旋突="false" 乱射="false" 突击="false" 突进="false" 突刺="false" 突破="false" 旋风="false" 二段突="false" 破碎="false" 猛撞="false" 舰艇投石="false" 舰艇火矢="false" 火矢="false" 横扫="false"/>
+	</equipment>
+	<equipment id="8">
+		<name value="木兽"/>
+		<stat ATK="100" DEF="85" MOV="18"/>
+		<gold_cost value="1700"/>
+		<movement_cost 河="-1" 关所="4" 川="-1" 渡="6" 官道="3" 都市="4" 毒泉="12" 土="5" 砂地="6" 岸="-1" 海="-1" 栈道="6" 崖="-1" 间道="10" 森="8" 湿地="5" 浅滩="5" 草地="6" 港="4" 荒地="7"/>
+		<tactics 熊爪="false" 放射="true" 投石="false" 攻城火矢="false" 贯矢="false" 螺旋突="false" 乱射="false" 突击="true" 突进="false" 突刺="false" 突破="false" 旋风="false" 二段突="false" 破碎="false" 猛撞="false" 舰艇投石="false" 舰艇火矢="false" 火矢="false" 横扫="false"/>
+	</equipment>
+	<equipment id="9">
+		<name value="走轲"/>
+		<stat ATK="75" DEF="75" MOV="16"/>
+		<gold_cost value="0"/>
+		<movement_cost 河="4" 关所="-1" 川="3" 渡="-1" 官道="-1" 都市="-1" 毒泉="-1" 土="-1" 砂地="-1" 岸="-1" 海="4" 栈道="-1" 崖="-1" 间道="-1" 森="-1" 湿地="-1" 浅滩="-1" 草地="-1" 港="-1" 荒地="-1"/>
+		<tactics 熊爪="false" 放射="false" 投石="false" 攻城火矢="false" 贯矢="false" 螺旋突="false" 乱射="false" 突击="false" 突进="false" 突刺="false" 突破="false" 旋风="false" 二段突="false" 破碎="false" 猛撞="false" 舰艇投石="false" 舰艇火矢="true" 火矢="false" 横扫="false"/>
+	</equipment>
+	<equipment id="10">
+		<name value="楼船"/>
+		<stat ATK="90" DEF="85" MOV="20"/>
+		<gold_cost value="800"/>
+		<movement_cost 河="4" 关所="-1" 川="3" 渡="-1" 官道="-1" 都市="-1" 毒泉="-1" 土="-1" 砂地="-1" 岸="-1" 海="4" 栈道="-1" 崖="-1" 间道="-1" 森="-1" 湿地="-1" 浅滩="-1" 草地="-1" 港="-1" 荒地="-1"/>
+		<tactics 熊爪="false" 放射="false" 投石="false" 攻城火矢="false" 贯矢="false" 螺旋突="false" 乱射="false" 突击="false" 突进="false" 突刺="false" 突破="false" 旋风="false" 二段突="false" 破碎="false" 猛撞="true" 舰艇投石="false" 舰艇火矢="true" 火矢="false" 横扫="false"/>
+	</equipment>
+	<equipment id="11">
+		<name value="斗舰"/>
+		<stat ATK="100" DEF="95" MOV="20"/>
+		<gold_cost value="800"/>
+		<movement_cost 河="4" 关所="-1" 川="3" 渡="-1" 官道="-1" 都市="-1" 毒泉="-1" 土="-1" 砂地="-1" 岸="-1" 海="4" 栈道="-1" 崖="-1" 间道="-1" 森="-1" 湿地="-1" 浅滩="-1" 草地="-1" 港="-1" 荒地="-1"/>
+		<tactics 熊爪="false" 放射="false" 投石="false" 攻城火矢="false" 贯矢="false" 螺旋突="false" 乱射="false" 突击="false" 突进="false" 突刺="false" 突破="false" 旋风="false" 二段突="false" 破碎="false" 猛撞="true" 舰艇投石="true" 舰艇火矢="true" 火矢="false" 横扫="false"/>
+	</equipment>
+	-->
+</pk>

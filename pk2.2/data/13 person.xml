@@ -1,0 +1,2182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<pk utf8="true" trace="false">
+	<!--
+	/무장/id: int  武将/编号: int
+		id는 반 에디터 등을 사용해 확인하시기 바랍니다.(참고 0~849: 일반무장, 850~999: 신무장, 1000~1099: 적장)
+		请使用van编辑器确认编号。(参考 0~849: 一般武将, 850~999: 新武将, 1000~1099: 敌将)
+	/*/나이: int 年龄: int
+		기준 나이입니다. 생략할 경우 0으로 설정됩니다.
+		基准年龄. 如果省略，默认为1.
+		- 예1
+			<face value="1"/>
+
+			나이에 상관 없이 항상 1
+		- 例1
+			<face value="1"/>
+
+			不论年龄，调用1号face作为脸		
+		- 예2
+			<face value="1"/>
+			<face age="10" value="2"/>
+
+			나이가 9 이하일 경우 1
+			나이가 10 이상일 경우 2
+		- 例2
+			<face value="1"/>
+			<face age="10" value="2"/>
+
+			年龄为 9 时， 调用1号face作为脸		
+			年龄为 10 时， 调用2号face作为脸	
+		- 예3
+			<model cap="1" face="1"/>
+
+			나이에 상관 없이 투구, face 1
+		- 예3
+			<model cap="1" face="1"/>
+
+			无论年龄，调用1号头盔，1号face	
+			
+		- 예4
+			<model cap="1" face="1"/>
+			<model age="10" face="2"/>
+
+			나이가 9 이하일 경우 투구 1, face 1
+			나이가 10 이상일 경우 투구 1, face 2
+		- 例4
+			<model cap="1" face="1"/>
+			<model age="10" face="2"/>
+
+			年龄为 9 时，调用1号头盔，1号face	
+			年龄为 10 时，调用1号头盔，2号face		
+
+	/face, 노년face(에볼루션킷 호환): string
+		face id입니다. face 에디터를 참고하시기 바랍니다.
+	/面部，老年面部（兼容Evolution Kit）：字符串
+		人脸编号。 请参考武将头像编辑器。
+
+	/cutin, 노년cutin(에볼루션킷 호환): string
+		이미지 파일 이름을 입력하시면 됩니다. 여러개 설정할 경우 랜덤으로 표시됩니다.
+		예: <cutin value="폴더/파일.png"/>
+		예: <cutin value="폴더/파일1.png"/> <cutin value="폴더/파일2.png"/> <cutin value="폴더/파일3.png"/> 복수 cutin 적용법
+	/暴击图, 老年暴击图（兼容Evolution Kit）：字符串
+		只需输入图像文件名。 如果设置了多个，它们将随机显示。
+		예: <cutin value="폴더/파일.png"/>
+		예: <cutin value="폴더/파일1.png"/> <cutin value="폴더/파일2.png"/> <cutin value="폴더/파일3.png"/> 복수 cutin 적용법
+
+	/voice, 노년voice(에볼루션킷 호환): string
+		voice.xml 파일의 '이름' 값을 입력하시면 됩니다.
+	/语音，老年语音（兼容Evolution Kit）：字符串
+	输入voice.xml文件的“名称”值。
+
+	/voice언어: string
+		기본 voice 언어입니다. '중국어', '일본어' 중 하나를 입력하시면 됩니다.
+	/语音语言：字符串
+	这是默认的口头语言。 您可以输入“中文”或“日语”。
+
+	/조형, 조형id(에볼루션킷 호환), 노년조형id(에볼루션킷 호환): int
+		3D 조형 id입니다. 반 에디터로 확인하시기 바랍니다. san11pkres.bin 파일 id가 아닙니다.
+	/模型，模型编号（与Evolution Kit兼容），老年模型编号（与Evolution Kit兼容）：int
+	3D模型编号。 请与参考van编辑器。 它不是san11pkres.bin文件编号。
+
+	/조형텍스처, 노년조형텍스처(에볼루션킷 호환): string
+		이미지 파일 이름을 입력하시면 됩니다. 보유중인 보물에 텍스처가 설정되어 있다면 보물 텍스처가 우선됩니다.
+	/模型纹理，老年模型纹理（与Evolution Kit兼容）：字符串
+	/只需输入图像文件名。 如果为您的宝物设置了纹理，则以宝物纹理为准。
+
+	/기본무기조형(에볼루션킷 호환)
+	/基本武器模型（与Evolution Kit兼容）
+	
+    /기본무기텍스처(에볼루션킷 호환)
+    基本武器纹理（与Evolution Kit兼容）
+
+	/지원공격확률보너스: int
+		주장일 경우에만 적용되며 지원공격확률 스크립트 반환값에 더해집니다.
+	/支援攻击机率加成：int
+		仅适用于部队主将，并添加到支援攻击概率脚本的返回值中。
+
+	/전법성공확률보너스: int
+		주장일 경우에만 적용되며 전법성공확률 스크립트 반환값에 더해집니다.
+
+	/계략성공확률보너스: int
+		주장일 경우에만 적용되며 계략성공확률 스크립트 반환값에 더해집니다.
+
+	/sub_strength: int
+		일기토 부가 무력입니다. 기본값이 설정되어 있는 아래 장수들에게 설정할 경우 기본값을 덮어씁니다.
+		- 황충:
+			가상시나리오일 경우: 5,
+			가상시나리오가 아닐 경우 0~59세: 1, 60~64세: 2, 65~69세: 3, 70~79세: 4, 80~89세: 5, 90세 이상: 10
+		- 허저, 조운, 마초: 3
+		- 관우, 장비: 5
+		- 여포: 10
+
+	/hidden_skill, 특기(에볼루션킷 호환): string
+		추가로 활성화할 특기입니다. 무장육성과 별개로 항상 활성화 되며 게임 안에서 확인하실 수 없습니다. 쉼표로 구분하여 특기 이름을 입력하시면 됩니다.
+		예: <특기 value="비장, 신산"/>
+
+	/특기*: int
+		여기서 설정한 값이 '특기.xml'에서 설정한 값보다 우선되며 설정하지 않은 값은 '특기.xml' 내용을 따릅니다.
+		부대안에 같은 특기 소유 무장이 여러명 있다면 가장 최선의 값을 사용합니다.
+		특기 설정이 적용되려면 해당 특기를 보유하고 있어야 합니다.
+		보물로 활성화된 특기일 경우 '보물.xml' 파일에 설정된 값만 적용됩니다.
+
+		- 예1
+			<person id="850"><불굴 병력="5000">50</불굴></person>
+			<person id="851"><불굴 병력="3000">20</불굴></person>
+
+			병력이 5000 미만일 경우 항상 50% 확률로 발동됩니다.
+
+		- 예2
+			<person id="850"><불굴 병력="5000">20</불굴></person>
+			<person id="851"><불굴 병력="3000">50</불굴></person>
+
+			병력이 3000 이상 5000 미만일 경우 20% 확률로, 3000 미만일 경우 50% 확률로 발동됩니다.
+	-->
+
+	<!-- 혈로=血路 강운= ?運
+	
+		무장 기본 Template으로 참고 및 활용하시면 됩니다. 
+
+		<person id="0">
+	
+			<cutin age="" value=""/>
+			<voice value=""/>
+			<voice언어 value=""/>
+			<model age="" cap="" face="" body="" cloak="" hand="" leg="" etc="" lweapon="" rweapon=""/>
+			<model_texture age="" cap="" face="" body="" cloak="" hand="" leg="" etc="" lweapon="" rweapon="" 말=""/>
+			<지원공격확률보너스 value=""/>
+			<전법성공확률보너스 value=""/>
+			<계략성공확률보너스 value=""/>
+			<sub_strength value=""/>
+			<hidden_skill value=""/>
+			<강행 value=""/>
+			<행군 value=""/>
+			<조타 value=""/>
+			<운반 value=""/>
+			<소탕 value=""/>
+			<위풍 value=""/>
+			<앙양 value=""/>
+			<연전 value=""/>
+			<급습 value=""/>
+			<강습 value=""/>
+			<기각 value=""/>
+			<포박 value=""/>
+			<강탈 value=""/>
+			<심공 value=""/>
+			<불굴 병력기준="" 확률=""/>
+			<금강 피해기준="" 확률=""/>
+			<노발 value=""/>
+			<질주 value=""/>
+			<맹장 value=""/>
+			<주악 value=""/>
+			<논객 초급="" 상급="" 특급=""/>
+			<내조 value=""/>
+	</person>
+<武将号码="0">
+“脸的年龄=”“值=”
+<截图的年龄="值=" />
+<音量="值=" />
+<语音语言值=" / "
+<造型年龄= " "投球= " "脸" "上身= " "披风= " "卖" "腿=箭”、“通”、“左手武器= " "右手武器= " " / >
+<造型纹理年龄= " "投球= " "脸" " = " "披风上身= " "卖" " = " "箭筒腿”、“武器:“左手右手武器= " " = " " / >
+支援攻击概率奖金=“/”
+战法成功率奖金=“/”
+<战略成功率奖金=" / "
+(附加武力值=" / "
+特技值=“/”
+<强行费="
+“行军值=”
+“舵手值=”
+<运输值="
+<消防费="
+【威风值】
+“高潮值=”
+“年份值=”
+<突袭值="
+<培训费用="
+“驳回值=”
+<捆绑值="
+<掠夺价="
+<心工费="
+<不屈的病历标准="概率=" />
+"锦江损害标准=""概率=" / "
+“怒发价=”
+疾驰价=“/”
+“盲肠值=”
+<铸乐值="
+“评论家初级=”“上级=”“特级=”
+“内助值=”
+武将
+	-->
+
+	<person id="0">
+		<kouseki_skill _0 = "1" _1 = "2"/>
+		<hidden_skill _0 = "-1" _1 = "-1"/>
+	</person>
+	<!-- 魏 무장들 -->
+	<!-- Yujin -->
+	<person id="6">
+	    <voice value="Yujin"/>
+	</person>
+	<!-- Wangji	-->
+	<person id="26">
+	    <voice value="Wangji"/>
+	</person>
+	<!-- Wangshuang --> 
+	<person id="40"> 
+	    <model value="Wangshuang"/>
+	    <voice value=""/>
+	</person>
+	<!-- Jiaxu --> 
+	<person id="60"> 
+	    <voice value="Jiaxu"/>	
+	</person> 
+	<!-- Guojia --> 
+	<person id="63">
+	    <model value="Guojia"/>
+	    <voice value="Guojia"/>	
+	</person>
+	<!-- Haozhao -->
+	<person id="68">
+	    <voice value="Haozhao"/>
+	</person>
+	<!-- Yuejin --> 
+	<person id="69"> 
+		<voice value="Yuejin"/>
+	</person>
+	<!-- Guohuai -->
+	<person id="76">
+	    <voice value="Guohuai"/>
+	</person>
+	<!-- Xiahouyuan -->
+	<person id="78"> 
+	    <model value="Xiahouyuan"/>
+		<voice value="Xiahouyuan"/>
+	</person>
+	<!-- Xiahoudun -->
+	<person id="85"> 
+		<voice value="Xiahoudun"/>
+	</person>
+	<!-- Xiahouba -->
+	<person id="86">
+	    <voice value="Xiahouba"/>
+	</person>
+	<!-- Xizhicai -->
+	<person id="126">
+	    <voice value="Xizhicai"/>
+	</person>
+	<!-- Niujin -->
+	<person id="131">
+	    <voice value="Niujin"/>
+	</person>
+	<!-- xuchu -->
+	<person id="144"> 
+		<model value="xuchu"/>
+		<voice value="Xuchu"/>
+	</person>
+	<!-- Simayi -->
+	<person id="225"> 
+		<voice value="Simayi"/>
+	</person>
+	<!-- Simalang -->
+	<person id="233">
+	    <voice value="Simalang"/>
+	</person>
+	<!-- Xunyu -->
+	<person id="254"> 
+		<voice value="Xunyu"/>
+	</person>
+	<!-- Xunyou -->
+	<person id="259"> 
+		<voice value="Xunyou"/>
+	</person>
+	<!-- Zhonghui -->
+	<person id="263">
+	    <model value="Zhonghui"/>
+        <voice value="Zhonghui"/>
+    </person>
+	<!-- Zhongyao -->
+	<person id="276">
+	    <voice value="Zhongyao"/>
+	</person>
+	<!-- Xuhuang -->
+	<person id="290"> 
+		<voice value="Xuhuang"/>
+	</person>
+	<!-- Xushu -->
+	<person id="293"> 
+		<voice value="Xushu"/>
+	</person>
+	<!-- zhenshi -->
+	<person id="300"> 
+	    <model value="zhenshi"/>
+        <voice value="Zhenshi"/>
+    </person>
+	<!-- Caorui -->
+	<person id="328">
+	    <voice value="Caorui"/>
+	</person>
+	<!-- Caoxiu -->
+	<person id="331">
+	    <voice value="Caoxiu"/>
+	</person>
+	<!-- Caoang -->
+	<person id="335">
+	    <voice value="Caoang"/>
+	</person>
+	<!-- Caohong -->
+	<person id="336"> 
+	    <model value="Caohong"/>
+		<voice value="Caohong"/>
+	</person>
+	<!-- Caochun -->
+	<person id="337">
+	    <voice value="Caochun"/>
+	</person>
+	<!-- Caozhang -->
+	<person id="338"> 
+        <model value="Caozhang"/>
+        <voice value="Caozhang"/>
+	</person>
+	<!-- Caozhi -->
+	<person id="339"> 
+        <model value="Caozhi"/>
+		<voice value="Caozhi"/>
+	</person>
+	<!-- Caozhen -->
+	<person id="340">
+	    <voice value="Caozhen"/>
+	</person>
+	<!-- Caoren -->
+	<person id="341"> 
+        <model value="Caoren"/>
+		<voice value="Caoren"/>
+	</person>
+	<!-- Caocao -->
+	<person id="343"> 
+		<model value="Caocao"/>
+		<voice value="Caocao"/>
+	</person>
+	<!-- Caochong -->
+	<person id="345"> 
+	    <voice value="Caochong"/>
+	</person>
+	<!-- Caopi -->
+	<person id="347"> 
+		<model value="Caopi"/>
+		<voice value="Caopi"/>
+	</person>
+	<!-- Zhanghe -->
+	<person id="411"> 
+		<model value="Zhanghe"/>
+		<voice value="Zhanghe"/>
+	</person>
+	<!-- Zhangliao -->
+	<person id="439"> 
+		<model value="Zhangliao"/>
+		<voice value="Zhangliao"/>
+	</person>
+	<!-- Chenqun -->
+	<person id="448">
+	    <voice value="Chenqun"/>
+	</person>
+	<!-- Chengyu -->
+	<person id="461"> 
+		<voice value="Chengyu"/>
+	</person>
+	<!-- Dianwei -->
+	<person id="471">
+	    <model value="Dianwei"/>
+		<voice value="Dianwei"/>
+	</person>
+	<!-- Dengai -->
+	<person id="481"> 
+		<model value="Dengai"/>
+		<voice value="Dengai"/>
+	</person>
+	<!-- Pangde -->
+	<person id="558"> 
+		<model value="Pangde"/>
+		<voice value="Pangde"/>
+	</person>
+	<!-- Manchong -->
+	<person id="566">
+	    <voice value="Manchong"/>
+	</person>
+	<!-- Lidian -->
+	<person id="609"> 
+		<voice value="Lidian"/>
+	</person>
+
+
+	<!-- 蜀漢 무장들 -->
+	
+	<!-- Yiji --> 
+	<person id="2"> 
+	    <voice value="Yiji"/>
+	</person>
+	<!-- Wangping --> 
+	<person id="45"> 
+	    <voice value="Wangping"/>
+	</person>
+	<!-- Guanyu --> 
+	<person id="98"> 
+		<model value="Guanyu"/>
+		<sub_strength value="0"/>
+		<voice value="Guanyu"/>
+	</person>
+	<!-- Guanxing --> 
+	<person id="107"> 
+		<model value="Guanxing"/>
+		<voice value="Guanxing"/>
+	</person>
+	<!-- Guansuo --> 
+	<person id="108"> 
+	    <voice value="Guansuo"/>
+	</person>
+	<!-- Guanping --> 
+	<person id="121"> 
+		<model value="Guanping"/>
+		<voice value="Guanping"/>
+	</person>
+	<!-- Jianyong --> 
+	<person id="122"> 
+	    <voice value="Jianyong"/>
+	</person>
+	<!-- Weiyan --> 
+	<person id="124"> 
+		<model value="Weiyan"/>
+		<voice value="Weiyan"/>
+	</person>
+	<!-- Jiangwei --> 
+	<person id="136"> 
+		<voice value="Jiangwei"/>
+	</person>
+	<!-- Yanyan --> 
+	<person id="154"> 
+		<model value="Yanyan"/>
+		<voice value=""/>
+	</person>
+	<!-- Huangyueying --> 
+	<person id="165"> 
+		<voice value="Huangyueying"/>
+	</person>
+	<!-- Huanghao --> 
+	<person id="167">
+	     <voice value="Huanghao"/>
+	</person>
+	<!-- Huangzhong --> 
+	<person id="185"> 
+		<model value="Huangzhong"/>
+		<sub_strength value="0"/>
+		<voice value="Huangzhong"/>
+	</person>
+	<!-- Zhoucang --> 
+	<person id="241">
+	     <voice value="Zhoucang"/>
+	</person>
+	<!-- Jiangwan --> 
+	<person id="262">
+	     <voice value="Jiangwan"/>
+	</person>
+	<!-- Zhugezhan --> 
+	<person id="287">
+	     <voice value="Zhugezhan"/>
+	</person>
+	<!-- Zhugeliang --> 
+	<person id="289"> 
+		<voice value="Zhugeliang"/>
+	</person>
+	<!-- Sunqian --> 
+	<person id="366">
+	     <voice value="Sunqian"/>
+	</person>
+	<!-- Zhaoyun --> 
+	<person id="395"> 
+		<sub_strength value="0"/>
+		<model value="Zhaoyun"/>
+		<voice value="Zhaoyun"/>
+	</person>
+	<!-- Zhaoguang --> 
+	<person id="412"> 
+	    <model value="Zhaoguang"/>
+        <voice value="Zhaoguang"/>
+      </person>    
+	<!-- Zhaotong --> 
+	<person id="426"> 
+	    <model value="Zhaotong"/>
+		<voice value="Zhaotong"/>
+	</person>
+	<!-- Zhangfei --> 
+	<person id="432"> 
+		<sub_strength value="0"/>
+		<voice value="Zhangfei"/>
+	</person>
+	<!-- Zhangbao --> 
+	<person id="434">
+	     <voice value="Zhangbao"/>
+	</person>
+	<!-- Chendao --> 
+	<person id="456">
+	     <voice value="Chendao"/>
+	</person>
+	<!-- Dongyun --> 
+	<person id="479">
+	     <voice value="Dongyun"/>
+	</person>
+	<!-- Masu -->
+	    <person id="511">
+	    <voice value="Masu"/>
+	</person>
+	<!-- Madai --> 
+	<person id="512"> 
+		<model value="Madai"/>
+		<voice value="Madai"/>
+	</person>
+	<!-- MazhongB -->
+	    <person id="514">
+	    <voice value="MazhongB"/>
+	</person>
+	<!-- Machao --> 
+	<person id="515"> 
+		<sub_strength value="0"/>
+		<model value="Machao"/>
+		<voice value="Machao"/>
+	</person>
+	<!-- Maliang -->
+	    <person id="519">
+	    <voice value="Maliang"/>
+	</person>
+	<!-- Feiyi -->
+	    <person id="528">
+	    <voice value="Feiyi"/>
+	</person>
+	<!-- Mishi -->
+	    <person id="531">
+	    <voice value="Mishi"/>
+	</person>
+	<!-- Mizhu -->
+	    <person id="532">
+	    <voice value="Mizhu"/>
+	</person>
+	<!-- Baosanniang -->
+	    <person id="554">
+	    <voice value="Baosanniang"/>
+	</person>
+	<!-- Fazheng -->
+	    <person id="556">
+	    <voice value="Fazheng"/>
+	</person>
+	<!-- Pangtong --> 
+	<person id="557"> 
+		<voice value="Pangtong"/>
+	</person>
+	<!-- Liuchen --> 
+	<person id="627">
+	     <voice value="Liuchen"/>
+	</person>
+	<!-- Liushan --> 
+	<person id="629"> 
+		<voice value="Liushan"/>
+	</person>
+	<!-- Liubei --> 
+	<person id="635"> 
+		<voice value="Liubei"/>
+	</person>
+	<!-- Liufeng --> 
+	<person id="640">
+	     <voice value="Liufeng"/>
+	</person>
+	<!-- Liaohua -->
+	<person id="645">
+	<voice value="Liaohua"/>
+	</person>
+
+	<!-- 吳 무장들 -->
+
+	<!-- Heqi --> 
+	<person id="92"> 
+	    <voice value="Heqi"/>
+	</person>
+	<!-- Queze --> 
+	<person id="113"> 
+	    <voice value="Queze"/>
+	</person>
+	<!-- Handang --> 
+	<person id="116"> 
+		<model value="Handang"/>
+		<voice value="Handang"/>
+	</person>
+	<!-- Ganning --> 
+	<person id="118"> 
+		<model value="Ganning"/>
+		<voice value="Ganning"/>
+	</person>
+	<!-- Yufan --> 
+	<person id="151"> 
+	    <voice value="Yufan"/>
+	</person>
+	<!-- Huanggai --> 
+	<person id="163"> 
+		<model value="Huanggai"/>
+		<voice value="Huanggai"/>
+	</person>
+	<!-- Wuguotai --> 
+	<person id="198"> 
+	    <voice value="Wuguotai"/>
+	</person>
+	<!-- Guyong --> 
+	<person id="211"> 
+	    <voice value="Guyong"/>
+	</person>
+	<!-- Zhoutai --> 
+	<person id="242"> 
+		<voice value="Zhoutai"/>
+	</person>
+	<!-- Zhouyu --> 
+	<person id="245"> 
+		<voice value="Zhouyu"/>
+	</person>
+	<!-- Zhuhuan --> 
+	<person id="246"> 
+	    <voice value="Zhuhuan"/>
+	</person>
+	<!-- Zhuran --> 
+	<person id="250"> 
+	    <voice value="Zhuran"/>
+	</person>
+	<!-- Zhuzhi --> 
+	<person id="251"> 
+	    <voice value="Zhuzhi"/>
+	</person>
+	<!-- Xiaoqiao --> 
+	<person id="266"> 
+		<voice value="Xiaoqiao"/>
+	</person>
+	<!-- Jiangqin --> 
+	<person id="267"> 
+	    <voice value="Jiangqin"/>
+	</person>
+	<!-- Zhugeke --> 
+	<person id="280"> 
+	    <voice value="Zhugeke"/>
+	</person>
+	<!-- Zhugejin --> 
+	<person id="282"> 
+	    <voice value="Zhugejin"/>
+	</person>
+	<!-- Xushi --> 
+	<person id="291"> 
+	    <voice value="Xushi"/>
+	</person>
+	<!-- Xusheng --> 
+	<person id="294"> 
+	    <voice value="Xusheng"/>
+	</person>
+	<!-- Cenhun --> 
+	<person id="299"> 
+	    <voice value="Cenhun"/>
+	</person>
+	<!-- Quancong --> 
+	<person id="325"> 
+	    <voice value="Quancong"/>
+	</person>
+	<!-- Zumao --> 
+	<person id="355"> 
+	    <voice value="Zumao"/>
+	</person>
+	<!-- Sunxiu	--> 
+	<person id="362"> 
+	    <voice value="Sunxiu"/>
+	</person>
+	<!-- Sunjian --> 
+	<person id="365"> 
+		<model value="Sunjian"/>
+		<voice value="Sunjian"/>
+	</person>
+	<!-- Sunquan --> 
+	<person id="367"> 
+		<voice value="Sunquan"/>
+	</person>
+	<!-- Sunhao --> 
+	<person id="368"> 
+	    <voice value="Sunhao"/>
+	</person>
+	<!-- Sunce --> 
+	<person id="370"> 
+		<model value="Sunce"/>
+		<voice value="Sunce"/>
+	</person>
+	<!-- Sunshangxiang --> 
+	<person id="375"> 
+		<voice value="Sunshangxiang"/>
+	</person>
+	<!-- Sundeng --> 
+	<person id="380"> 
+	    <voice value="Sundeng"/>
+	</person>
+	<!-- Sunliang --> 
+	<person id="383"> 
+	    <voice value="Sunliang"/>
+	</person>
+	<!-- Sunluban --> 
+	<person id="386"> 
+	    <voice value="Sunluban"/>
+	</person>
+	<!-- Daqiao --> 
+	<person id="387"> 
+		<voice value="Daqiao"/>
+	</person>
+	<!-- Taishici --> 
+	<person id="389"> 
+		<voice value="Taishici"/>
+	</person>
+	<!-- Zhangwen --> 
+	<person id="400"> 
+	    <voice value="Zhangwen"/>
+	</person>
+	<!-- Zhanghong --> 
+	<person id="410"> 
+	    <voice value="Zhanghong"/>
+	</person>
+	<!-- Zhangzhao --> 
+	<person id="419"> 
+	    <voice value="Zhangzhao"/>
+	</person>
+	<!-- Chenwu --> 
+	<person id="458"> 
+		<model value="Chenwu"/>
+		<voice value="Chenwu"/>
+	</person>
+	<!-- Chengpu --> 
+	<person id="466"> 
+	    <voice value="Chengpu"/>
+	</person>
+	<!-- Dingfeng --> 
+	<person id="469">
+	    <voice value="Dingfeng"/>
+	</person>
+	<!-- Dongxi --> 
+	<person id="488"> 
+	    <voice value="Dongxi"/>
+	</person>
+	<!-- Mazhong --> 
+	<person id="513"> 
+	    <voice value="Mazhong"/>
+	</person>
+	<!-- Panjun --> 
+	<person id="523"> 
+	    <voice value="Panjun"/>
+	</person>
+	<!-- Panzhang --> 
+	<person id="524"> 
+	    <voice value="Panzhang"/>
+	</person>
+	<!-- Buzhi --> 
+	<person id="564"> 
+	    <voice value="Buzhi"/>
+	</person>
+	<!-- Lukang --> 
+	<person id="600"> 
+	    <voice value="Lukang"/>
+	</person>
+	<!-- Luxun --> 
+	<person id="602"> 
+		<voice value="Luxun"/>
+	</person>
+	<!-- Lingcao --> 
+	<person id="650"> 
+	    <voice value="Lingcao"/>
+	</person>
+	<!-- Lingtong --> 
+	<person id="651"> 
+		<model value="Lingtong"/>		
+		<voice value="Lingtong"/>
+	</person>
+	<!-- Lvmeng --> 
+	<person id="661"> 
+		<model value="Lvmeng"/>
+		<voice value="Lvmeng"/>
+	</person>
+	<!-- Lusu --> 
+	<person id="667"> 
+		<voice value="Lusu"/>
+	</person>
+
+
+	<!-- QITA -->
+
+	<!-- Yuanshu --> 
+	<person id="16"> 
+		<voice value="Yuanshu"/>
+	</person>
+	<!-- Yuanshao --> 
+	<person id="18"> 
+		<model value="Yuanshao"/>
+		<voice value="Yuanshao"/>
+	</person>
+	<!-- Wangyi --> 
+	<person id="24">
+	    <voice value="Wangyi"/>
+	</person>
+	<!-- Wangyun --> 
+	<person id="25">
+	    <voice value="Wangyun"/>
+	</person>
+	<!-- Wangcan --> 
+	<person id="33">
+	    <voice value="Wangcan"/>
+	</person>
+	<!-- Wanglang --> 
+	<person id="50">
+	    <voice value="Wanglang"/>
+	</person>
+	<!-- Kuaiyue --> 
+	<person id="53">
+	    <voice value="Kuaiyue"/>
+	</person>
+	<!-- Kuailiang --> 
+	<person id="54">
+	    <voice value="Kuailiang"/>
+	</person>
+	<!-- Guosi --> 
+	<person id="65">
+	    <voice value="Guosi"/>
+	</person>
+	<!-- Guotu --> 
+	<person id="71">
+	    <voice value="Guotu"/>
+	</person>
+	<!-- Hejin --> 
+	<person id="91"> 
+		<voice value="Hejin"/>
+	</person>
+	<!-- Huaxiong --> 
+	<person id="95"> 
+		<model value="Huaxiong"/>
+		<voice value="Huaxiong"/>
+	</person>
+	<!-- Guanhai --> 
+	<person id="100"> 
+		<model value="Guanhai"/>
+		<voice value="Guanhai"/>
+	</person>
+	<!-- Guanqiujian --> 
+	<person id="101">
+	    <voice value="Guanqiujian"/>
+	</person>
+	<!-- Hanhao --> 
+	<person id="106">
+	    <voice value="Hanhao"/>
+	</person>
+	<!-- Hansui --> 
+	<person id="109">
+	    <voice value="Hansui"/>
+	</person>
+	<!-- Yanliang --> 
+	<person id="123"> 
+		<model value="Yanliang"/>
+		<voice value="Yanliang"/>
+	</person>
+	<!-- Quyi --> 
+	<person id="125">
+	    <voice value="Quyi"/>
+	</person>
+	<!-- Xugong --> 
+	<person id="142">
+	    <voice value="Xugong"/>
+	</person>
+	<!-- Xuyou --> 
+	<person id="145">
+	    <voice value="Xuyou"/>
+	</person>
+	<!-- Jiling --> 
+	<person id="146">
+	    <voice value="Jiling"/>
+	</person>
+	<!-- Yanyan --> 
+	<person id="154">
+	    <voice value="Yanyan"/>
+	</person>
+	<!-- Yanjun --> 
+	<person id="157">
+	    <voice value="Yanjun"/>
+	</person>
+	<!-- Yanzheng --> 
+	<person id="159">
+	    <voice value="Yanzheng"/>
+	</person>
+	<!-- Yanbaihu --> 
+	<person id="160">
+	    <voice value="Yanbaihu"/>
+	</person>
+	<!-- Wuyi --> 
+	<person id="162">
+	    <voice value="Wuyi"/>
+	</person>
+	<!-- Huangquan --> 
+	<person id="166">
+	    <voice value="Huangquan"/>
+	</person>
+	<!-- Gaoshun --> 
+	<person id="169"> 
+		<model value="Gaoshun"/>
+		<voice value="Gaoshun"/>
+	</person>
+	<!-- Gongsunyuan --> 
+	<person id="177">
+	    <voice value="Gongsunyuan"/>
+	</person>
+	<!-- Gongsunzan --> 
+	<person id="180"> 
+		<model value="Gongsunzan"/>
+		<voice value="Gongsunzan"/>
+	</person>
+	<!-- Huangfusong --> 
+	<person id="189"> 
+		<voice value="Huangfusong"/>
+	</person>
+	<!-- Kongrong --> 
+	<person id="190"> 
+		<voice value="Kongrong"/>
+	</person>
+	<!-- Gaolan --> 
+	<person id="191"> 
+		<voice value="Gaolan"/>
+	</person>
+	<!-- Wutugu	--> 
+	<person id="207"> 
+		<voice value="Wutugu"/>
+	</person>
+	<!-- Cuiyan	--> 
+	<person id="214"> 
+		<voice value="Cuiyan"/>
+	</person>
+	<!-- Caiwenji --> 
+	<person id="215">
+	    <voice value="Caiwenji"/>
+	</person>
+	<!-- Caishi --> 
+	<person id="217"> 
+		<voice value="Caishi"/>
+	</person>
+	<!-- Simazhao --> 
+	<person id="228"> 
+		<voice value="Simazhao"/>
+	</person>
+	<!-- Shamoke --> 
+	<person id="236"> 
+		<voice value="Shamoke"/>
+	</person>
+	<!-- Zhoufang --> 
+	<person id="244"> 
+		<voice value="Zhoufang"/>
+	</person>
+	<!-- Zhurong --> 
+	<person id="248"> 
+		<voice value="Zhurong"/>
+	</person>
+	<!-- Zhuling --> 
+	<person id="253"> 
+		<voice value="Zhuling"/>
+	</person>
+	<!-- Chunyuqiong --> 
+	<person id="255"> 
+		<voice value="Chunyuqiong"/>
+	</person>
+	<!-- Xunchen --> 
+	<person id="258"> 
+		<voice value="Xunchen"/>
+	</person>
+	<!-- Jianggan --> 
+	<person id="264"> 
+		<voice value="Jianggan"/>
+	</person>
+	<!-- Xurong --> 
+	<person id="279"> 
+		<voice value="Xurong"/>
+	</person>
+	<!-- Zhugedan --> 
+	<person id="288"> 
+		<voice value="Zhugedan"/>
+	</person>
+	<!-- Xinxianying --> 
+	<person id="298"> 
+		<voice value="Xinxianying"/>
+	</person>
+	<!-- Shenpei --> 
+	<person id="303"> 
+		<voice value="Shenpei"/>
+	</person>
+	<!-- Qinmi --> 
+	<person id="306"> 
+		<voice value="Qinmi"/>
+	</person>
+	<!-- Zoushi --> 
+	<person id="310">
+        <model value="Zoushi"/>
+        <voice value="Zoushi"/>
+    </person>
+	<!-- Xuezong --> 
+	<person id="319"> 
+		<voice value="Xuezong"/>
+	</person>
+	<!-- Zangba --> 
+	<person id="346"> 
+		<voice value="Zangba"/>
+	</person>
+	<!-- Jushou --> 
+	<person id="353"> 
+		<voice value="Jushou"/>
+	</person>
+	<!-- Sufei --> 
+	<person id="354"> 
+		<voice value="Sufei"/>
+	</person>
+	<!-- Zhangyan --> 
+	<person id="398"> 
+		<voice value="Zhangyan"/>
+	</person>
+	<!-- Zhangjiao --> 
+	<person id="403"> 
+		<voice value="Zhangjiao"/>
+	</person>
+	<!-- Zhangyi --> 
+	<person id="407"> 
+		<voice value="Zhangyi"/>
+	</person>
+	<!-- Zhangji --> 
+	<person id="414"> 
+		<voice value="Zhangji"/>
+	</person>
+	<!-- Zhangxiu --> 
+	<person id="415"> 
+		<voice value="Zhangxiu"/>
+	</person>
+	<!-- Zhangchunhua --> 
+	<person id="418"> 
+		<voice value="Zhangchunhua"/>
+	</person>
+	<!-- Zhangsong --> 
+	<person id="420"> 
+		<voice value="Zhangsong"/>
+	</person>
+	<!-- Zhangren --> 
+	<person id="423"> 
+		<voice value="Zhangren"/>
+	</person>
+	<!-- Diaochan --> 
+	<person id="424"> 
+		<voice value="Diaochan"/>
+	</person>
+	<!-- zhangbaox --> 
+	<person id="435">
+	    <voice value="zhangbaox"/>
+	</person>
+	<!-- Zhangmancheng --> 
+	<person id="436">
+	    <voice value="Zhangmancheng"/>
+	</person>
+	<!-- Zhangliang --> 
+	<person id="440">
+	    <voice value="Zhangliang"/>
+	</person>
+	<!-- Zhanglu --> 
+	<person id="442">
+	    <voice value="Zhanglu"/>
+	</person>
+	<!-- Chengong --> 
+	<person id="446">
+	    <voice value="Chengong"/>
+	</person>
+	<!-- Chenlin --> 
+	<person id="460">
+	    <voice value="Chenlin"/>
+	</person>
+	<!-- Chengyuanzhi --> 
+	<person id="462">
+	    <voice value="Chengyuanzhi"/>
+	</person>
+	<!-- Tianfeng --> 
+	<person id="475">
+	    <voice value="Tianfeng"/>
+	</person>
+	<!-- Taoqian --> 
+	<person id="484">
+	    <voice value="Taoqian"/>
+	</person>
+	<!-- Tangzi --> 
+	<person id="487">
+	    <voice value="Tangzi"/>
+	</person>
+	<!-- Dongzhuo --> 
+	<person id="493"> 
+		<voice value="Dongzhuo"/>
+	</person>
+	<!-- Dengmao --> 
+	<person id="499">
+	    <voice value="Dengmao"/>
+	</person>
+	<!-- Duji --> 
+	<person id="500">
+	    <voice value="Duji"/>
+	</person>
+	<!-- Peiyuanshao --> 
+	<person id="503">
+	    <voice value="Peiyuanshao"/>
+	</person>
+	<!-- Mayunlu --> 
+	<person id="505">
+        <model value="Mayunlu"/>
+        <voice value="Mayunlu"/>
+    </person>
+	<!-- Maxiu --> 
+	<person id="507">
+	    <model value="Maxiu"/>
+        <voice value=""/>
+    </person>
+	<!-- Majun --> 
+	<person id="508">
+	    <voice value="Majun"/>
+	</person>
+	<!-- Bocai --> 
+	<person id="509">
+	    <voice value="Bocai"/>
+	</person>
+	<!-- Matie -->
+	<person id="516">
+		<model value="Matie"/>
+        <voice value=""/>
+    </person>
+	<!-- Mateng --> 
+	<person id="517"> 
+		<model value="Mateng"/>		
+        <voice value="Mateng"/>
+	</person>
+	<!-- Fanchou --> 
+	<person id="525">
+	    <voice value="Fanchou"/>
+	</person>
+	<!-- Panfeng --> 
+	<person id="527">
+	    <voice value="Panfeng"/>
+	</person>
+	<!-- Wenyang --> 
+	<person id="542"> 
+		<model value="Wenyang"/>		
+        <voice value=""/>
+	</person>
+	<!-- Wenchou --> 
+	<person id="545"> 
+		<model value="Wenchou"/>	
+		<voice value="Wenchou"/>
+	</person>
+	<!-- Wenpin --> 
+	<person id="546">
+	    <voice value="Wenpin"/>
+	</person>
+	<!-- Mangyachang --> 
+	<person id="551">
+	    <voice value="Mangyachang"/>
+	</person>
+	<!-- Fengji --> 
+	<person id="552">
+	    <voice value="Fengji"/>
+	</person>
+	<!-- Baoxin --> 
+	<person id="555">
+	    <voice value="Baoxin"/>
+	</person>
+	<!-- Menghuo --> 
+	<person id="568"> 
+		<voice value="Menghuo"/>
+	</person>
+	<!-- Yangxiu --> 
+	<person id="582">
+	    <voice value="Yangxiu"/>
+	</person>
+	<!-- Lijue --> 
+	<person id="598">
+	    <voice value="Lijue"/>
+	</person>
+	<!-- Luji --> 
+	<person id="601">
+	    <voice value="Luji"/>
+	</person>
+	<!-- Liyan --> 
+	<person id="603">
+	    <voice value="Liyan"/>
+	</person>
+	<!-- Liru --> 
+	<person id="604">
+	    <voice value="Liru"/>
+	</person>
+	<!-- Litong --> 
+	<person id="608">
+	    <voice value="Litong"/>
+	</person>
+	<!-- Lifeng --> 
+	<person id="611">
+	    <voice value="Lifeng"/>
+	</person>
+	<!-- Liuyan --> 
+	<person id="614">
+	    <voice value="Liuyan"/>
+	</person>
+	<!-- Liuqi --> 
+	<person id="617">
+	    <voice value="Liuqi"/>
+	</person>
+	<!-- Liuyu --> 
+	<person id="618">
+	    <voice value="Liuyu"/>
+	</person>
+	<!-- Liuzan --> 
+	<person id="621">
+	    <voice value="Liuzan"/>
+	</person>
+	<!-- Liubiao --> 
+	<person id="636">
+	    <voice value="Liubiao"/>
+	</person>
+	<!-- Liuye --> 
+	<person id="641">
+	    <voice value="Liuye"/>
+	</person>
+	<!-- Liuyao --> 
+	<person id="642">
+	    <voice value="Liuyao"/>
+	</person>
+	<!-- Lvkai --> 
+	<person id="653">
+	    <voice value="Lvkai"/>
+	</person>
+	<!-- Lvqian --> 
+	<person id="655">
+	    <voice value="Lvqian"/>
+	</person>
+	<!-- Lvdai --> 
+	<person id="658">
+	    <voice value="Lvdai"/>
+	</person>
+	<!-- Lvbu --> 
+	<person id="660"> 
+		<sub_strength value="5"/>
+		<model value="Lvbu"/>	
+        <voice value="Lvbu"/>
+	</person>
+	<!-- Lvlingqi --> 
+	<person id="662"> 
+		<model value="Lvlingqi"/>	
+        <voice value="Lvlingqi"/>
+	</person>
+	<!-- Luzhi --> 
+	<person id="669">
+	    <voice value="Luzhi"/>
+		<强行 value="6"/>
+	</person>
+
+
+	<!-- shijianwujiang -->	
+ 	<person id="780">
+		<hidden_skill value="강운"/>
+		<强行 value="5"/>
+	</person>
+ 	<person id="781">
+		<hidden_skill value="강운"/>
+		<强行 value="6"/>
+	</person>
+ 	<person id="782">
+		<hidden_skill value="강운"/>
+		<强行 value="7"/>
+	</person>
+ 	<person id="783">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="784">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="785">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="786">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="787">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="788">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="789">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="790">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="791">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="792">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="793">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="794">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="795">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="796">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="797">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="798">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="799">
+		<hidden_skill value="강운"/>
+	</person>
+	
+	
+	<!-- Guwujiang -->
+
+	<person id="805">				
+	</person>	
+
+	<person id="805">	
+	</person>	
+	
+	<person id="809">
+	</person>		
+
+	<person id="810">	
+	</person>
+
+	<person id="812">
+	</person>	
+
+	<person id="813">
+	</person>
+
+	<person id="814">
+	</person>	
+
+	<person id="815">				 
+	</person>
+
+	<person id="817">	
+	</person>
+
+	<person id="818">	
+	</person>	
+
+	<person id="820">	  
+	</person> 
+
+	<person id="824">
+		<cutin age="" value=""/>	
+	</person>	
+
+	<person id="826">	
+	</person>
+	<!-- 신무장 -->
+	
+	<!-- 이명 (영걸전) --> 
+	<person id="850">
+	</person>	
+	
+	<!-- 번궁 (영걸전) --> 
+	<person id="851">
+	</person>
+	
+	<!-- 천시로 (용랑전) --> 
+	<person id="852">
+	</person>
+	
+	<!-- 마수미 (용랑전) --> 
+	<person id="853">	
+	</person>
+	
+	<!-- 연화 (용랑전) --> 
+	<person id="854">
+	</person>	
+	
+	<!-- 사마중달 (용랑전) --> 
+	<person id="855">
+	</person>	
+	
+	<!-- 허공 (용랑전) --> 
+	<!-- Liguang --> 	
+	<person id="856">
+	</person>
+	
+	<!-- 황시호 (용랑전) --> 
+	<person id="857">
+	</person>
+	
+	<!-- 백명호 (용랑전) --> 
+	<person id="858">
+	</person>
+	
+	<!-- 적비호 (용랑전) --> 
+	<person id="859">
+	</person>
+	
+	<!-- 흑장호 (용랑전) --> 
+	<person id="860">
+	</person>
+	
+	<!-- 우위거 (고구려, 동천왕) --> 
+	<person id="861">
+	</person>
+	
+	<!-- 유유 (고구려) --> 
+	<person id="862">
+	</person>
+	
+	<!-- 밀우 (고구려) --> 
+	<person id="863">
+	</person>
+	
+	<!-- 주율 (삵의발톱, 이조대) --> 
+	<person id="864">
+	</person>
+	
+	<!-- 주아우 (삵의발톱, 이조대) --> 
+	<person id="865">
+
+
+	</person>
+	
+	<!-- 홍령 (삵의발톱, 이조대) --> 
+	<person id="866">
+
+
+	</person>
+	
+	<!-- 우치 (삵의발톱, 이조대) --> 
+	<person id="867">
+
+
+	</person>
+	
+	<!-- 예화 (삵의발톱, 동천왕의 女軍師) --> 
+	<person id="868">
+
+	
+	</person>
+	
+	<!-- 아달 (삵의발톱, 이조대) --> 
+	<person id="869">
+
+
+	</person>
+	
+	<!-- 유옥구 (고구려) --> 
+	<!-- Gaoang --> 	
+	<person id="870">
+
+
+	</person>
+	
+	<!-- 여치 (초한지, 유방의 부인(황후)) --> 
+	<person id="871">
+
+	
+	</person>
+	
+	<!-- 번쾌 (초한지) --> 
+	<person id="872">
+
+
+	</person>
+	
+	<!-- 하후영 (초한지) --> 
+	<person id="873">
+
+
+	</person>
+	
+	<!-- 진평 (초한지) --> 
+	<person id="874">
+
+
+	</person>
+	
+	<!-- 조참 (초한지) --> 
+	<person id="875">
+
+
+	</person>
+	
+	<!-- 관영 (초한지) --> 
+	<person id="876">
+
+
+	</person>
+	
+	<!-- 왕릉 (초한지) --> 
+	<person id="877">
+
+
+	</person>
+	
+	<!-- 종리말 (초한지) --> 
+	<person id="878">
+
+
+	</person>
+	
+	<!-- 계포 (초한지) --> 
+	<!-- Diqing --> 	
+	<person id="879">
+	
+		
+	</person>
+	
+	<!-- 환초 (초한지) --> 
+	<person id="880">
+
+
+	</person>
+	
+	<!-- 용저 (초한지) --> 
+	<person id="881">
+
+
+	</person>
+	
+	<!-- 공수반 (초) --> 
+	<person id="882">
+
+
+	</person>
+	
+	<!-- 곽외 (연) --> 
+	<person id="883">
+
+
+	</person>
+	
+	<!-- 굴원 (초) --> 
+	<person id="884">
+
+
+	</person>
+	
+	<!-- 극신 (연) --> 
+	<person id="885">
+
+
+	</person>
+	
+	<!-- 방연 (위) --> 
+	<person id="886">
+
+
+	</person>
+	
+	<!-- 범려 (월) --> 
+	<person id="887">
+
+
+	</person>
+	
+	<!-- 소진 (조) --> 
+	<person id="888">
+
+
+	</person>
+	
+	<!-- 순관 (서진) --> 
+	<person id="889">
+
+
+	</person>
+	
+	<!-- 양홍옥 (송) --> 
+	<person id="890">
+
+	
+	</person>
+	
+	<!-- 여불위 (진) --> 
+	<person id="891">
+
+
+			
+	</person>
+	
+	<!-- 염파 (조) --> 
+	<person id="892">
+
+
+	</person>
+	
+	<!-- 우희 (초한지, 항우의 女人) --> 
+	<person id="893">
+
+	
+	</person>
+	
+	<!-- 웅의 (초) --> 
+	<person id="894">
+
+		
+	</person>
+	
+	<!-- Liuche --> 
+	<person id="895">
+
+		
+	</person>
+ 
+	<!-- 위앵 (위) --> 
+	<person id="896">
+	
+		
+	</person>
+	
+	<!-- 이목 (조) --> 
+	<person id="897">
+
+		
+	</person>
+	
+	<!-- 이신 (진, 만화 KINGDOM의 주인공) --> 
+	<person id="898">
+
+
+	</person>
+	
+	<!-- 전기 (제) --> 
+	<person id="899">
+
+
+	</person>
+	
+	<!-- 전단 (제) -->  
+	<!-- Longju --> 	
+	<person id="900">
+
+		
+	</person>
+	
+	<!-- 전문 (제) --> 
+	<person id="901">
+
+
+	</person>
+	
+	<!-- 전인제 (제) --> 
+	<person id="902">
+
+
+	</person>
+	
+	<!-- 조승 (조) --> 
+	<person id="903">
+
+
+	</person>
+	
+	<!-- 조옹 (조) --> 
+	<person id="904">
+
+
+	</person>
+	
+	<!-- 추기 (제) --> 
+	<person id="905">
+
+
+	</person>
+	
+	<!-- 한무 (한) --> 
+	<person id="906">
+
+
+	</person>
+	
+	<!-- 한비 (한) --> 
+	<person id="907">
+
+
+	</person>
+	
+	<!-- 한세충 (송, 眞만인적) --> 
+	<person id="908">
+
+
+	</person>
+	
+	<!-- 항연 (초) --> 
+	<person id="909">
+
+
+	</person>
+	
+	<!-- 황헐 (초) --> 
+	<person id="910">
+
+
+	</person>
+	
+	<!-- 희평 (연) --> 
+	<person id="911">
+
+
+	</person>
+	
+	<!-- 가비능 (선비족) --> 
+	<person id="912">
+
+
+	</person>
+	
+	<!-- 강단 (서강족) --> 
+	<person id="913">
+
+
+	</person>
+	
+	<!-- 구력거 (오환족) --> 
+	<person id="914">
+
+
+	</person>
+	
+	<!-- 누반 (오환족) --> 
+	<person id="915">
+
+
+	</person>
+	
+	<!-- 답돈 (오환족) --> 
+	<person id="916">
+
+
+	</person>
+	
+	<!-- 미당대왕 (서강족) --> 
+	<person id="917">
+
+
+	</person>
+	
+	<!-- 반림 (산월족) --> 
+	<person id="918">
+
+
+	</person>
+	
+	<!-- 보도근 (선비족) --> 
+	<person id="919">
+
+
+	</person>
+	
+	<!-- 비잔 (산월족) --> 
+	<person id="920">
+
+
+	</person>
+	
+	<!-- 아단 (서강족) --> 
+	<person id="921">
+
+		
+	</person>
+	
+	<!-- 아하소과 (서강족) --> 
+	<person id="922">
+
+
+	</person>
+	
+	<!-- 어부라 (흉노족) --> 
+	<person id="923">
+
+		
+	</person>
+	
+	<!-- 월길 (서강족) --> 
+	<person id="924">
+
+
+	</person>
+	
+	<!-- 유주 (남만족) --> 
+	<person id="925">
+
+
+	</person>
+	
+	<!-- 유표 (흉노족) --> 
+	<person id="926">
+
+
+	</person>
+	
+	<!-- 철리길 (서강족) --> 
+	<person id="927">
+
+
+	</person>
+	
+	<!-- 사안 (남만족) --> 
+	<person id="928">
+
+
+	</person>
+	
+	<!-- 해니 (남만족) --> 
+	<person id="929">
+
+
+	</person>
+	
+	<!-- 호주천 (흉노족) --> 
+	<person id="930">
+
+
+	</person>
+	
+	<!-- 황란 (산월족) --> 
+	<person id="931">
+
+
+	</person>
+	
+	<!-- 히미코 (왜, 女王) --> 
+	<person id="932">
+
+	
+	</person>
+	
+	<!-- 나시메 (왜) --> 
+	<person id="933">
+
+
+	</person>
+	
+	<!-- 츠시고리 (왜) --> 
+	<person id="934">
+
+
+	</person>
+	<person id="956">
+
+		
+	</person>
+	<!-- Zhuyuanzhang --> 
+	<person id="995">
+
+
+	</person>	
+	
+ 	<person id="1000">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1001">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1002">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1003">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1004">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1005">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1006">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1007">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1008">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1009">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1010">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1011">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1012">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1013">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1014">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1015">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1016">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1017">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1018">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1019">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1020">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1021">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1022">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1023">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1024">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1025">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1026">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1027">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1028">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1029">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1030">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1031">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1032">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1033">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1034">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1035">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1036">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1037">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1038">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1039">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1040">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1041">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1042">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1043">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1044">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1045">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1046">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1047">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1048">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1049">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1050">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1051">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1052">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1053">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1054">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1055">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1056">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1057">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1058">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1059">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1060">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1061">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1062">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1063">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1064">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1065">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1066">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1067">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1068">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1069">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1070">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1071">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1072">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1073">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1074">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1075">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1076">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1077">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1078">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1079">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1080">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1081">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1082">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1083">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1084">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1085">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1086">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1087">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1088">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1089">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1090">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1091">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1092">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1093">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1094">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1095">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1096">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1097">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1098">
+		<hidden_skill value="강운"/>
+	</person>
+ 	<person id="1099">
+		<hidden_skill value="강운,长驱,疾驰"/>
+	</person>
+</pk>

@@ -1,0 +1,229 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<pk trace="false" utf8="true">
+  <!--AUTHOR: keehl102-->
+  <!--TOOL: pkHH 1.11.0.1(by 氕氘氚)-->
+  <terrain id="0">
+    <ambush value="false" />
+    <movabale value="false" />
+    <firable value="true" />
+    <required_nanshokougun value="false" />
+    <damage value="0" />
+  </terrain>
+  <terrain id="1">
+    <ambush value="false" />
+    <movabale value="false" />
+    <firable value="true" />
+    <required_nanshokougun value="false" />
+    <damage value="0" />
+  </terrain>
+  <terrain id="2">
+    <ambush value="false" />
+    <movabale value="false" />
+    <firable value="true" />
+    <required_nanshokougun value="false" />
+    <damage value="0" />
+  </terrain>
+  <terrain id="3">
+    <ambush value="false" />
+    <movabale value="false" />
+    <firable value="true" />
+    <required_nanshokougun value="false" />
+    <damage value="0" />
+  </terrain>
+  <terrain id="4">
+    <ambush value="false" />
+    <movabale value="false" />
+    <firable value="false" />
+    <required_nanshokougun value="false" />
+    <damage value="1" />
+  </terrain>
+  <terrain id="5">
+    <ambush value="true" />
+    <movabale value="false" />
+    <firable value="true" />
+    <required_nanshokougun value="false" />
+    <damage value="0" />
+  </terrain>
+  <terrain id="6">
+    <ambush value="false" />
+    <movabale value="false" />
+    <firable value="false" />
+    <required_nanshokougun value="false" />
+    <damage value="0" />
+  </terrain>
+  <terrain id="7">
+    <ambush value="false" />
+    <movabale value="false" />
+    <firable value="false" />
+    <required_nanshokougun value="false" />
+    <damage value="0" />
+  </terrain>
+  <terrain id="8">
+    <ambush value="false" />
+    <movabale value="false" />
+    <firable value="false" />
+    <required_nanshokougun value="false" />
+    <damage value="0" />
+  </terrain>
+  <terrain id="9">
+    <ambush value="false" />
+    <movabale value="false" />
+    <firable value="true" />
+    <required_nanshokougun value="false" />
+    <damage value="0" />
+  </terrain>
+  <terrain id="10">
+    <ambush value="false" />
+    <movabale value="false" />
+    <firable value="true" />
+    <required_nanshokougun value="false" />
+    <damage value="0" />
+  </terrain>
+  <terrain id="11">
+    <ambush value="false" />
+    <movabale value="false" />
+    <firable value="true" />
+    <required_nanshokougun value="false" />
+    <damage value="2" />
+  </terrain>
+  <terrain id="12">
+    <ambush value="false" />
+    <movabale value="false" />
+    <firable value="true" />
+    <required_nanshokougun value="false" />
+    <damage value="0" />
+  </terrain>
+  <terrain id="13">
+    <ambush value="false" />
+    <movabale value="false" />
+    <firable value="false" />
+    <required_nanshokougun value="true" />
+    <damage value="0" />
+  </terrain>
+  <terrain id="14">
+    <ambush value="false" />
+    <movabale value="false" />
+    <firable value="false" />
+    <required_nanshokougun value="false" />
+    <damage value="0" />
+  </terrain>
+  <terrain id="15">
+    <ambush value="false" />
+    <movabale value="false" />
+    <firable value="true" />
+    <required_nanshokougun value="false" />
+    <damage value="2" />
+  </terrain>
+  <terrain id="16">
+    <ambush value="false" />
+    <movabale value="false" />
+    <firable value="true" />
+    <required_nanshokougun value="false" />
+    <damage value="0" />
+  </terrain>
+  <terrain id="17">
+    <ambush value="false" />
+    <movabale value="false" />
+    <firable value="true" />
+    <required_nanshokougun value="false" />
+    <damage value="0" />
+  </terrain>
+  <terrain id="18">
+    <ambush value="false" />
+    <movabale value="false" />
+    <firable value="true" />
+    <required_nanshokougun value="false" />
+    <damage value="0" />
+  </terrain>
+  <terrain id="19">
+    <ambush value="false" />
+    <movabale value="false" />
+    <firable value="false" />
+    <required_nanshokougun value="true" />
+    <damage value="0" />
+  </terrain>
+  <terrain id="20">
+    <ambush value="false" />
+    <movabale value="false" />
+    <firable value="false" />
+    <required_nanshokougun value="false" />
+    <damage value="0" />
+  </terrain>
+  <terrain id="21">
+    <ambush value="false" />
+    <movabale value="false" />
+    <firable value="false" />
+    <required_nanshokougun value="false" />
+    <damage value="0" />
+  </terrain>
+  <terrain id="22">
+    <ambush value="false" />
+    <movabale value="false" />
+    <firable value="false" />
+    <required_nanshokougun value="false" />
+    <damage value="0" />
+  </terrain>
+  <terrain id="23">
+    <ambush value="false" />
+    <movabale value="false" />
+    <firable value="false" />
+    <required_nanshokougun value="false" />
+    <damage value="0" />
+  </terrain>
+  <terrain id="24">
+    <ambush value="false" />
+    <movabale value="false" />
+    <firable value="false" />
+    <required_nanshokougun value="false" />
+    <damage value="0" />
+  </terrain>
+  <terrain id="25">
+    <ambush value="false" />
+    <movabale value="false" />
+    <firable value="false" />
+    <required_nanshokougun value="false" />
+    <damage value="0" />
+  </terrain>
+  <terrain id="26">
+    <ambush value="false" />
+    <movabale value="false" />
+    <firable value="false" />
+    <required_nanshokougun value="false" />
+    <damage value="0" />
+  </terrain>
+  <terrain id="27">
+    <ambush value="false" />
+    <movabale value="false" />
+    <firable value="false" />
+    <required_nanshokougun value="false" />
+    <damage value="0" />
+  </terrain>
+  <terrain id="28">
+    <ambush value="false" />
+    <movabale value="false" />
+    <firable value="false" />
+    <required_nanshokougun value="false" />
+    <damage value="0" />
+  </terrain>
+  <terrain id="29">
+    <ambush value="false" />
+    <movabale value="false" />
+    <firable value="false" />
+    <required_nanshokougun value="false" />
+    <damage value="0" />
+  </terrain>
+  <terrain id="30">
+    <ambush value="false" />
+    <movabale value="false" />
+    <firable value="false" />
+    <required_nanshokougun value="false" />
+    <damage value="0" />
+  </terrain>
+  <terrain id="31">
+    <ambush value="false" />
+    <movabale value="false" />
+    <firable value="false" />
+    <required_nanshokougun value="false" />
+    <damage value="0" />
+  </terrain>
+</pk>

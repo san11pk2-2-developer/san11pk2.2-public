@@ -1,0 +1,800 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<pk trace = "false">
+  <string key="LOAD_SCENARIO" value="加载剧本"/>
+  <string key="SELECT_SCENARIO" value="选择剧本"/>
+  <string key="SCENARIO" value="剧本"/>
+  <string key="SCENARIO_AUTHOR" value="制作者"/>
+  <string key="SCENARIO_TYPE" value="类型"/>
+  <string key="SCENARIO_NAME" value="名称"/>
+  <string key="SCENARIO_PATH" value="文件路径"/>
+  <string key="SCRIPT" value="脚本"/>
+  <string key="SCRIPT_NAME" value="脚本名"/>
+  <string key="SCRIPT_AUTHOR" value="作者"/>
+  <string key="SCRIPT_DESC" value="描述"/>
+  <string key="SCRIPT_VERSION" value="版本"/>
+  <string key="SCRIPT_ERROR" value="错误"/>
+  <string key="SCRIPT_BUILD_FAILED" value="游戏&#x1B;[22x出错&#x1B;[0x啦.&#x0a;&#x1B;[1x截图&#x1B;[0x发到&#x1B;[22x交流群&#x1B;[0x，&#x0a;大神们一看就懂~"/>
+  <string key="GAME_INIT_ERROR" value=
+  "游戏初始化过程中发现问题.&#x0a;请检查pk2.1文件夹下core2.log文件,&#x0a; 并搜索error项以了解详细信息."/>
+  <string key="CONSOLE" value="控制台"/>
+  <string key="CONSOLE_CLEAR" value="删除"/>
+  <string key="CONSOLE_COPY" value="复制"/>
+  <string key="DEBUG" value="调试"/>
+  <string key="DEBUG_DESC" value="这里是进行调试和测试的地方.&#x0a;如果没有特别的原因，请不要点击."/>
+  <string key="FORCE_QUIT_ASK" value="检测到错误.&#x0a;返回主屏幕."/>
+  <string key="SIRE" value="SIRE"/>
+  <string key="SIRE_TOTAL_COUNT" value="共{}个"/>
+  <string key="SIRE_NAME" value="名称"/>
+  <string key="SIRE_AUTHOR" value="作者"/>
+  <string key="SIRE_DESC" value="说明"/>
+  <string key="SIRE_ENABLED" value="激活"/>
+  <string key="SETTINGS" value="设置"/>
+  <string key="GAME" value="游戏"/>
+  <string key="FPS" value="FPS"/>
+  <string key="SORT_BY_NAME" value="按名称排序"/>
+  <string key="SHADER" value="着色器"/>
+  <string key="MODEL" value="造型"/>
+  <string key="CAMERA" value="地图视野"/>
+  <string key="CAMERA_FOV" value="FOV"/>
+  <string key="CAMERA_NEAR" value="Near"/>
+  <string key="CAMERA_FAR" value="Far"/>
+  <string key="CAMERA_MIN_X" value="最小X坐标"/>
+  <string key="CAMERA_MAX_X" value="最大X坐标"/>
+  <string key="CAMERA_MIN_Y" value="最小Y坐标"/>
+  <string key="CAMERA_MAX_Y" value="最大Y坐标"/>
+  <string key="CAMERA_MIN_ANGLE" value="最小角度"/>
+  <string key="CAMERA_MAX_ANGLE" value="最大角度"/>
+  <string key="CAMERA_ZOOM_IN" value="放大距离"/>
+  <string key="CAMERA_ZOOM_OUT" value="缩小距离"/>
+  <string key="CAMERA_THROUGH" value="穿过地形"/>
+  <string key="CAMERA_FOG" value="雾"/>
+  <string key="CAMERA_FREE" value="自由移动"/>
+  <string key="CAMERA_REVERSE_X" value="反转X轴"/>
+  <string key="CAMERA_REVERSE_Y" value="反转Y轴"/>
+  <string key="CONTROL" value="控制"/>
+  <string key="CONTROL_IGNORE_INACTIVE_INPUT" value="忽略非活动状态输入"/>
+  <string key="CONTROL_HEX_BASED" value="选择基础单元格"/>
+  <string key="STRATEGY_CUTIN" value="计略显示暴击图"/>
+  <string key="SOUND" value="音效"/>
+  <string key="SOUND_SYNC_VOICE_VOLUME" value="同步语音音量"/>
+  <string key="SOUND_SYNC_SE_VOLUME" value="同步效果音音量"/>
+	<string key="SPACEBAR_LCLICK" value="使用空格键单击"/>
+  <string key="MAP_EDITOR" value="编辑"/>
+  <string key="MAP_EDITOR_FILE" value="文件"/>
+  <string key="MAP_EDITOR_FILE_NAME" value="名称"/>
+  <string key="MAP_EDITOR_FILE_SIZE" value="文件大小"/>
+  <string key="MAP_EDITOR_PANEL" value="面板"/>
+  <string key="MAP_EDITOR_EDIT" value="编辑"/>
+  <string key="MAP_EDITOR_VIEW" value="查看"/>
+  <string key="MAP_EDITOR_EXPERT_MODE" value="专家模式"/>
+  <string key="MAP_EDITOR_EXPERT_MODE_TIP" value="对象，效果生成限制消失，据点邻居可以单独设置.&#x0a;如果出现问题，很难修复，如果不是特殊情况，不建议改动."/>
+  <string key="MAP_EDITOR_SHORTCUT" value="快捷键"/>
+  <string key="MAP_EDITOR_LOAD_HEIGHT_MAP" value="加载地图高度"/>
+  <string key="MAP_EDITOR_LOAD_HEIGHT_MAP_FILTER" value="图像文件"/>
+  <string key="MAP_EDITOR_SAVE" value="保存"/>
+  <string key="MAP_EDITOR_SAVE_ERROR_ASK" value="出现错误.&#x0a;是否强制保存?"/>
+  <string key="MAP_EDITOR_SAVE_WAIT" value="正在保存.&#x0a;请稍等."/>
+  <string key="MAP_EDITOR_SAVE_OK" value="保存成功."/>
+  <string key="MAP_EDITOR_SAVE_FAILED" value="保存失败.&#x0a;请检查日志文件."/>
+  <string key="MAP_EDITOR_ERROR_LIST" value="错误列表"/>
+  <string key="MAP_EDITOR_KEY" value="地图名称"/>
+  <string key="MAP_EDITOR_KEY_ERROR_EMPTY" value="未设置地图名称."/>
+  <string key="MAP_EDITOR_HEIGHT" value="高度"/>
+  <string key="MAP_EDITOR_HEIGHT_SET" value="设置"/>
+  <string key="MAP_EDITOR_HEIGHT_RAISE" value="提升"/>
+  <string key="MAP_EDITOR_HEIGHT_LOWER" value="降低"/>
+  <string key="MAP_EDITOR_HEIGHT_SMOOTH" value="平滑"/>
+  <string key="MAP_EDITOR_HEIGHT_MANUAL" value="手动"/>
+  <string key="MAP_EDITOR_WATER" value="水"/>
+  <string key="MAP_EDITOR_POISON" value="毒泉"/>
+  <string key="MAP_EDITOR_WATER_TYPE" value="种类"/>
+  <string key="MAP_EDITOR_WATER_LEVEL" value="水平高度"/>
+  <string key="MAP_EDITOR_WATER_FILL" value="填充"/>
+  <string key="MAP_EDITOR_WATER_DRAIN" value="清除"/>
+  <string key="MAP_EDITOR_WATER_MANUAL" value="手动"/>
+  <string key="MAP_EDITOR_WATER_RESET" value="水位初始化"/>
+  <string key="MAP_EDITOR_WATER_RESET_ASK" value="是否要初始化水位高度?"/>
+  <string key="MAP_EDITOR_TEXTURE" value="纹理"/>
+  <string key="MAP_EDITOR_TEXTURE_ERASE" value="清除"/>
+  <string key="MAP_EDITOR_TEXTURE_LAYER" value="图层"/>
+  <string key="MAP_EDITOR_TEXTURE_LAYER_AUTO" value="自动"/>
+  <string key="MAP_EDITOR_TEXTURE_LAYER_SELECT" value="选择图层"/>
+  <string key="MAP_EDITOR_TEXTURE_LAYER_TOGGLE_VISIBILITY" value="切换图层视图"/>
+  <string key="MAP_EDITOR_TEXTURE_ERROR_FULL" value="没有空图层."/>
+  <string key="MAP_EDITOR_TEXTURE_FILLED" value="填充"/>
+  <string key="MAP_EDITOR_TEXTURE_RELOAD" value="重新载入纹理"/>
+  <string key="MAP_EDITOR_TEXTURE_RESET" value="纹理初始化"/>
+  <string key="MAP_EDITOR_TEXTURE_RESET_ASK" value="是否要初始化纹理?"/>
+  <string key="MAP_EDITOR_COLOR" value="颜色"/>
+  <string key="MAP_EDITOR_COLOR_NOISE" value="COLOR NOISE"/>
+  <string key="MAP_EDITOR_COLOR_ALL_SEASONS" value="四季通用"/>
+  <string key="MAP_EDITOR_COLOR_PALETTE" value="调色板"/>
+  <string key="MAP_EDITOR_COLOR_PALETTE_TOTAL" value="调色板总数"/>
+  <string key="MAP_EDITOR_COLOR_PALETTE_ADD" value="添加"/>
+  <string key="MAP_EDITOR_COLOR_PALETTE_REMOVE" value="删除"/>
+  <string key="MAP_EDITOR_COLOR_PALETTE_REMOVE_ASK" value="是否确定要删除?"/>
+  <string key="MAP_EDITOR_COLOR_PALETTE_POS" value="坐标"/>
+  <string key="MAP_EDITOR_COLOR_PALETTE_TERRAIN" value="地形"/>
+  <string key="MAP_EDITOR_COLOR_PALETTE_TEXTURE" value="纹理"/>
+  <string key="MAP_EDITOR_COLOR_SORT" value="排序"/>
+  <string key="MAP_EDITOR_COLOR_SORT_BY_COLOR" value="按颜色"/>
+  <string key="MAP_EDITOR_COLOR_SORT_BY_TERRAIN" value="按地形"/>
+  <string key="MAP_EDITOR_COLOR_RESET" value="颜色初始化"/>
+  <string key="MAP_EDITOR_COLOR_RESET_ASK" value="是否要初始化颜色?"/>
+  <string key="MAP_EDITOR_SELECTION_TOOL" value="选择工具"/>
+  <string key="MAP_EDITOR_SELECTION_TOOL_COPY" value="复制"/>
+  <string key="MAP_EDITOR_SELECTION_TOOL_PASTE" value="粘贴"/>
+  <string key="MAP_EDITOR_SELECTION_TOOL_MOVE" value="移动"/>
+  <string key="MAP_EDITOR_SELECTION_TOOL_ROTATE" value="旋转"/>
+  <string key="MAP_EDITOR_SELECTION_TOOL_ROTATE_LEFT" value="向左旋转90°"/>
+  <string key="MAP_EDITOR_SELECTION_TOOL_ROTATE_RIGHT" value="向右旋转90°"/>
+  <string key="MAP_EDITOR_SELECTION_TOOL_ROTATE_180" value="旋转180°"/>
+  <string key="MAP_EDITOR_SELECTION_TOOL_FLIP" value="翻转"/>
+  <string key="MAP_EDITOR_SELECTION_TOOL_FLIP_HORIZONTAL" value="水平翻转"/>
+  <string key="MAP_EDITOR_SELECTION_TOOL_FLIP_VERTICAL" value="垂直翻转"/>
+  <string key="MAP_EDITOR_SELECTION_TOOL_AREA" value="所选区域"/>
+  <string key="MAP_EDITOR_SELECTION_TOOL_HEIGHT" value="高度"/>
+  <string key="MAP_EDITOR_SELECTION_TOOL_COLOR" value="颜色"/>
+  <string key="MAP_EDITOR_SELECTION_TOOL_FACE" value="面部"/>
+  <string key="MAP_EDITOR_SELECTION_TOOL_TEXTURE" value="纹理"/>
+  <string key="MAP_EDITOR_SELECTION_TOOL_WATER" value="水"/>
+  <string key="MAP_EDITOR_SELECTION_TOOL_UNSAVED_CHANGES" value="正在处理的区域."/>
+  <string key="MAP_EDITOR_DIST" value="远景"/>
+  <string key="MAP_EDITOR_DIST_RADIUS" value="半径"/>
+  <string key="MAP_EDITOR_DIST_HEIGHT" value="高度"/>
+  <string key="MAP_EDITOR_DIST_SIDES" value="分割面"/>
+  <string key="MAP_EDITOR_DIST_HEIGHT_SEGMENTS" value="分割高度"/>
+  <string key="MAP_EDITOR_ENV" value="环境"/>
+  <string key="MAP_EDITOR_SEASON" value="季节"/>
+  <string key="MAP_EDITOR_SEASON_AUTUMN" value="秋季"/>
+  <string key="MAP_EDITOR_SEASON_SPRING" value="春季"/>
+  <string key="MAP_EDITOR_SEASON_SUMMER" value="夏季"/>
+  <string key="MAP_EDITOR_SEASON_WINTER" value="冬季"/>
+  <string key="MAP_EDITOR_WEATHER" value="天气"/>
+  <string key="MAP_EDITOR_WEATHER_0" value="基本"/>
+  <string key="MAP_EDITOR_WEATHER_1" value="未定1"/>
+  <string key="MAP_EDITOR_WEATHER_2" value="未定2"/>
+  <string key="MAP_EDITOR_WEATHER_3" value="未定3"/>
+  <string key="MAP_EDITOR_WEATHER_4" value="未定4"/>
+  <string key="MAP_EDITOR_WEATHER_5" value="未定5"/>
+  <string key="MAP_EDITOR_LIGHT" value="光照"/>
+  <string key="MAP_EDITOR_LIGHT_DIRECTION" value="方向"/>
+  <string key="MAP_EDITOR_LIGHT_AMBIENT_COLOR" value="周围光照"/>
+  <string key="MAP_EDITOR_COORD_CARTESIAN" value="正交坐标系"/>
+  <string key="MAP_EDITOR_COORD_SPHERICAL" value="球面坐标系"/>
+  <string key="MAP_EDITOR_COORD_SPHERICAL_INCLINATION" value="倾斜度"/>
+  <string key="MAP_EDITOR_COORD_SPHERICAL_AZIMUTH" value="方位角"/>
+  <string key="MAP_EDITOR_FOG" value="雾"/>
+  <string key="MAP_EDITOR_FOG_COLOR" value="颜色"/>
+  <string key="MAP_EDITOR_FOG_START" value="开始"/>
+  <string key="MAP_EDITOR_FOG_END" value="结束"/>
+  <string key="MAP_EDITOR_FOG_DENSITY" value="密度"/>
+  <string key="MAP_EDITOR_FOG_TRANSPARENCY" value="透明度"/>
+  <string key="MAP_EDITOR_BACKGROUND" value="背景"/>
+  <string key="MAP_EDITOR_BACKGROUND_COLOR_HIGH" value="高"/>
+  <string key="MAP_EDITOR_BACKGROUND_COLOR_LOW" value="低"/>
+  <string key="MAP_EDITOR_OBJECT" value="对象"/>
+  <string key="MAP_EDITOR_OBJECT_ID" value="ID"/>
+  <string key="MAP_EDITOR_OBJECT_MODEL" value="模型"/>
+  <string key="MAP_EDITOR_OBJECT_MODEL_18" value="落石效果"/>
+  <string key="MAP_EDITOR_OBJECT_MODEL_45" value="开发地"/>
+  <string key="MAP_EDITOR_OBJECT_MODEL_46" value="樱花树"/>
+  <string key="MAP_EDITOR_OBJECT_MODEL_47" value="树"/>
+  <string key="MAP_EDITOR_OBJECT_MODEL_48" value="小树"/>
+  <string key="MAP_EDITOR_OBJECT_MODEL_49" value="树"/>
+  <string key="MAP_EDITOR_OBJECT_MODEL_55" value="定制"/>
+  <string key="MAP_EDITOR_OBJECT_MODEL_61" value="保留"/>
+  <string key="MAP_EDITOR_OBJECT_POS" value="坐标"/>
+  <string key="MAP_EDITOR_OBJECT_HEIGHT" value="高度"/>
+  <string key="MAP_EDITOR_OBJECT_TERRAIN_HEIGHT" value="地形高度"/>
+  <string key="MAP_EDITOR_OBJECT_ROTATION" value="旋转"/>
+  <string key="MAP_EDITOR_OBJECT_STATUS" value="状态"/>
+  <string key="MAP_EDITOR_OBJECT_WALL" value="外墙"/>
+  <string key="MAP_EDITOR_OBJECT_TOTAL" value="对象总数"/>
+  <string key="MAP_EDITOR_OBJECT_ADD" value="添加"/>
+  <string key="MAP_EDITOR_OBJECT_ADD_TIP" value="49 - 61号是pk3专用."/>
+  <string key="MAP_EDITOR_OBJECT_ADD_ERROR_NO_EMPTY_SPACE" value="没有空位置."/>
+  <string key="MAP_EDITOR_OBJECT_ADD_ERROR_UNKNOWN" value="创建对象失败."/>
+  <string key="MAP_EDITOR_OBJECT_REMOVE" value="删除"/>
+  <string key="MAP_EDITOR_OBJECT_REMOVE_ASK" value="是否确定要删除?"/>
+  <string key="MAP_EDITOR_OBJECT_REMOVE_ALL" value="删除所有对象"/>
+  <string key="MAP_EDITOR_OBJECT_REMOVE_ALL_ASK" value="删除所有对象(都市，关隘，港口除外)?"/>
+  <string key="MAP_EDITOR_OBJECT_AUTO_HEIGHT_ALL" value="将所有对象与地形高度对齐"/>
+  <string key="MAP_EDITOR_OBJECT_AUTO_HEIGHT_ALL_ASK" value="是否要将所有对象与地形高度对齐？"/>
+  <string key="MAP_EDITOR_LEVEE" value="堤坝"/>
+  <string key="MAP_EDITOR_LEVEE_DIRECTION" value="方向"/>
+  <string key="MAP_EDITOR_LEVEE_EFFECT_ID" value="效果"/>
+  <string key="MAP_EDITOR_LEVEE_TEST" value="测试"/>
+  <string key="MAP_EDITOR_LEVEE_ERROR_INVALID_DIRECTION" value="{:#0x} 堤坝的方向不正确."/>
+  <string key="MAP_EDITOR_EFFECT" value="动画效果"/>
+  <string key="MAP_EDITOR_EFFECT_0" value="春季"/>
+  <string key="MAP_EDITOR_EFFECT_1" value="夏季"/>
+  <string key="MAP_EDITOR_EFFECT_2" value="秋季"/>
+  <string key="MAP_EDITOR_EFFECT_3" value="冬季"/>
+  <string key="MAP_EDITOR_EFFECT_4" value="鸟"/>
+  <string key="MAP_EDITOR_EFFECT_5" value="瘟疫"/>
+  <string key="MAP_EDITOR_EFFECT_6" value="蝗虫"/>
+  <string key="MAP_EDITOR_EFFECT_7" value="丰收"/>
+  <string key="MAP_EDITOR_EFFECT_8" value="波浪"/>
+  <string key="MAP_EDITOR_EFFECT_9" value="海岸"/>
+  <string key="MAP_EDITOR_EFFECT_10" value=""/>
+  <string key="MAP_EDITOR_EFFECT_11" value=""/>
+  <string key="MAP_EDITOR_EFFECT_12" value=""/>
+  <string key="MAP_EDITOR_EFFECT_13" value=""/>
+  <string key="MAP_EDITOR_EFFECT_14" value=""/>
+  <string key="MAP_EDITOR_EFFECT_15" value=""/>
+  <string key="MAP_EDITOR_EFFECT_16" value="瀑布"/>
+  <string key="MAP_EDITOR_EFFECT_17" value="瀑布"/>
+  <string key="MAP_EDITOR_EFFECT_18" value="瀑布"/>
+  <string key="MAP_EDITOR_EFFECT_19" value="瀑布"/>
+  <string key="MAP_EDITOR_EFFECT_20" value="瀑布"/>
+  <string key="MAP_EDITOR_EFFECT_21" value=""/>
+  <string key="MAP_EDITOR_EFFECT_22" value=""/>
+  <string key="MAP_EDITOR_EFFECT_23" value="毒泉"/>
+  <string key="MAP_EDITOR_EFFECT_24" value="获得技巧"/>
+  <string key="MAP_EDITOR_EFFECT_25" value=""/>
+  <string key="MAP_EDITOR_EFFECT_26" value=""/>
+  <string key="MAP_EDITOR_EFFECT_27" value=""/>
+  <string key="MAP_EDITOR_EFFECT_28" value=""/>
+  <string key="MAP_EDITOR_EFFECT_29" value=""/>
+  <string key="MAP_EDITOR_EFFECT_30" value=""/>
+  <string key="MAP_EDITOR_EFFECT_31" value="扰乱"/>
+  <string key="MAP_EDITOR_EFFECT_32" value="伪报"/>
+  <string key="MAP_EDITOR_EFFECT_33" value=""/>
+  <string key="MAP_EDITOR_EFFECT_34" value=""/>
+  <string key="MAP_EDITOR_EFFECT_35" value=""/>
+  <string key="MAP_EDITOR_EFFECT_36" value=""/>
+  <string key="MAP_EDITOR_EFFECT_37" value=""/>
+  <string key="MAP_EDITOR_EFFECT_38" value=""/>
+  <string key="MAP_EDITOR_EFFECT_39" value=""/>
+  <string key="MAP_EDITOR_EFFECT_40" value=""/>
+  <string key="MAP_EDITOR_EFFECT_41" value=""/>
+  <string key="MAP_EDITOR_EFFECT_42" value=""/>
+  <string key="MAP_EDITOR_EFFECT_43" value=""/>
+  <string key="MAP_EDITOR_EFFECT_44" value=""/>
+  <string key="MAP_EDITOR_EFFECT_45" value=""/>
+  <string key="MAP_EDITOR_EFFECT_46" value=""/>
+  <string key="MAP_EDITOR_EFFECT_47" value=""/>
+  <string key="MAP_EDITOR_EFFECT_48" value=""/>
+  <string key="MAP_EDITOR_EFFECT_49" value=""/>
+  <string key="MAP_EDITOR_EFFECT_50" value=""/>
+  <string key="MAP_EDITOR_EFFECT_51" value=""/>
+  <string key="MAP_EDITOR_EFFECT_52" value=""/>
+  <string key="MAP_EDITOR_EFFECT_53" value=""/>
+  <string key="MAP_EDITOR_EFFECT_54" value=""/>
+  <string key="MAP_EDITOR_EFFECT_55" value=""/>
+  <string key="MAP_EDITOR_EFFECT_56" value=""/>
+  <string key="MAP_EDITOR_EFFECT_57" value=""/>
+  <string key="MAP_EDITOR_EFFECT_58" value=""/>
+  <string key="MAP_EDITOR_EFFECT_59" value=""/>
+  <string key="MAP_EDITOR_EFFECT_60" value=""/>
+  <string key="MAP_EDITOR_EFFECT_61" value=""/>
+  <string key="MAP_EDITOR_EFFECT_62" value=""/>
+  <string key="MAP_EDITOR_EFFECT_63" value=""/>
+  <string key="MAP_EDITOR_EFFECT_64" value=""/>
+  <string key="MAP_EDITOR_EFFECT_65" value=""/>
+  <string key="MAP_EDITOR_EFFECT_66" value=""/>
+  <string key="MAP_EDITOR_EFFECT_67" value=""/>
+  <string key="MAP_EDITOR_EFFECT_68" value=""/>
+  <string key="MAP_EDITOR_EFFECT_69" value=""/>
+  <string key="MAP_EDITOR_EFFECT_70" value=""/>
+  <string key="MAP_EDITOR_EFFECT_71" value=""/>
+  <string key="MAP_EDITOR_EFFECT_72" value=""/>
+  <string key="MAP_EDITOR_EFFECT_73" value=""/>
+  <string key="MAP_EDITOR_EFFECT_74" value=""/>
+  <string key="MAP_EDITOR_EFFECT_75" value=""/>
+  <string key="MAP_EDITOR_EFFECT_76" value=""/>
+  <string key="MAP_EDITOR_EFFECT_77" value=""/>
+  <string key="MAP_EDITOR_EFFECT_78" value=""/>
+  <string key="MAP_EDITOR_EFFECT_79" value=""/>
+  <string key="MAP_EDITOR_EFFECT_80" value=""/>
+  <string key="MAP_EDITOR_EFFECT_81" value=""/>
+  <string key="MAP_EDITOR_EFFECT_82" value=""/>
+  <string key="MAP_EDITOR_EFFECT_83" value=""/>
+  <string key="MAP_EDITOR_EFFECT_84" value=""/>
+  <string key="MAP_EDITOR_EFFECT_85" value=""/>
+  <string key="MAP_EDITOR_EFFECT_86" value=""/>
+  <string key="MAP_EDITOR_EFFECT_87" value=""/>
+  <string key="MAP_EDITOR_EFFECT_88" value=""/>
+  <string key="MAP_EDITOR_EFFECT_89" value=""/>
+  <string key="MAP_EDITOR_EFFECT_90" value=""/>
+  <string key="MAP_EDITOR_EFFECT_91" value=""/>
+  <string key="MAP_EDITOR_EFFECT_92" value=""/>
+  <string key="MAP_EDITOR_EFFECT_93" value=""/>
+  <string key="MAP_EDITOR_EFFECT_94" value=""/>
+  <string key="MAP_EDITOR_EFFECT_95" value=""/>
+  <string key="MAP_EDITOR_EFFECT_96" value=""/>
+  <string key="MAP_EDITOR_EFFECT_97" value=""/>
+  <string key="MAP_EDITOR_EFFECT_98" value=""/>
+  <string key="MAP_EDITOR_EFFECT_99" value=""/>
+  <string key="MAP_EDITOR_EFFECT_100" value=""/>
+  <string key="MAP_EDITOR_EFFECT_101" value=""/>
+  <string key="MAP_EDITOR_EFFECT_102" value=""/>
+  <string key="MAP_EDITOR_EFFECT_103" value=""/>
+  <string key="MAP_EDITOR_EFFECT_104" value=""/>
+  <string key="MAP_EDITOR_EFFECT_105" value=""/>
+  <string key="MAP_EDITOR_EFFECT_106" value=""/>
+  <string key="MAP_EDITOR_EFFECT_107" value=""/>
+  <string key="MAP_EDITOR_EFFECT_108" value=""/>
+  <string key="MAP_EDITOR_EFFECT_109" value=""/>
+  <string key="MAP_EDITOR_EFFECT_110" value=""/>
+  <string key="MAP_EDITOR_EFFECT_111" value=""/>
+  <string key="MAP_EDITOR_EFFECT_112" value=""/>
+  <string key="MAP_EDITOR_EFFECT_113" value=""/>
+  <string key="MAP_EDITOR_EFFECT_114" value=""/>
+  <string key="MAP_EDITOR_EFFECT_115" value=""/>
+  <string key="MAP_EDITOR_EFFECT_116" value=""/>
+  <string key="MAP_EDITOR_EFFECT_117" value=""/>
+  <string key="MAP_EDITOR_EFFECT_118" value=""/>
+  <string key="MAP_EDITOR_EFFECT_119" value=""/>
+  <string key="MAP_EDITOR_EFFECT_120" value=""/>
+  <string key="MAP_EDITOR_EFFECT_121" value=""/>
+  <string key="MAP_EDITOR_EFFECT_122" value=""/>
+  <string key="MAP_EDITOR_EFFECT_123" value=""/>
+  <string key="MAP_EDITOR_EFFECT_124" value=""/>
+  <string key="MAP_EDITOR_EFFECT_125" value=""/>
+  <string key="MAP_EDITOR_EFFECT_126" value=""/>
+  <string key="MAP_EDITOR_EFFECT_127" value=""/>
+  <string key="MAP_EDITOR_EFFECT_128" value=""/>
+  <string key="MAP_EDITOR_EFFECT_129" value=""/>
+  <string key="MAP_EDITOR_EFFECT_130" value=""/>
+  <string key="MAP_EDITOR_EFFECT_131" value=""/>
+  <string key="MAP_EDITOR_EFFECT_132" value=""/>
+  <string key="MAP_EDITOR_EFFECT_133" value=""/>
+  <string key="MAP_EDITOR_EFFECT_134" value=""/>
+  <string key="MAP_EDITOR_EFFECT_135" value=""/>
+  <string key="MAP_EDITOR_EFFECT_136" value=""/>
+  <string key="MAP_EDITOR_EFFECT_137" value=""/>
+  <string key="MAP_EDITOR_EFFECT_138" value="根据地内建设施正在建设中"/>
+  <string key="MAP_EDITOR_EFFECT_139" value="太鼓台,军乐台正在建设中"/>
+  <string key="MAP_EDITOR_EFFECT_140" value="石兵八阵正在建筑中"/>
+  <string key="MAP_EDITOR_EFFECT_141" value="市场"/>
+  <string key="MAP_EDITOR_EFFECT_142" value="农场"/>
+  <string key="MAP_EDITOR_EFFECT_143" value="兵营"/>
+  <string key="MAP_EDITOR_EFFECT_144" value="锻造厂"/>
+  <string key="MAP_EDITOR_EFFECT_145" value="马厩"/>
+  <string key="MAP_EDITOR_EFFECT_146" value="工房"/>
+  <string key="MAP_EDITOR_EFFECT_147" value="造船"/>
+  <string key="MAP_EDITOR_EFFECT_148" value="造币"/>
+  <string key="MAP_EDITOR_EFFECT_149" value="粮仓"/>
+  <string key="MAP_EDITOR_EFFECT_150" value="根据地2"/>
+  <string key="MAP_EDITOR_EFFECT_151" value="根据地1"/>
+  <string key="MAP_EDITOR_EFFECT_152" value="符节台"/>
+  <string key="MAP_EDITOR_EFFECT_153" value="军事府"/>
+  <string key="MAP_EDITOR_EFFECT_154" value="人才府"/>
+  <string key="MAP_EDITOR_EFFECT_155" value="外交府"/>
+  <string key="MAP_EDITOR_EFFECT_156" value="计略府"/>
+  <string key="MAP_EDITOR_EFFECT_157" value="练兵所"/>
+  <string key="MAP_EDITOR_EFFECT_158" value="大市场"/>
+  <string key="MAP_EDITOR_EFFECT_159" value="鱼市"/>
+  <string key="MAP_EDITOR_EFFECT_160" value="黑市"/>
+  <string key="MAP_EDITOR_EFFECT_161" value="军屯农"/>
+  <string key="MAP_EDITOR_EFFECT_162" value="2级市场"/>
+  <string key="MAP_EDITOR_EFFECT_163" value="3级市场"/>
+  <string key="MAP_EDITOR_EFFECT_164" value="2级农场"/>
+  <string key="MAP_EDITOR_EFFECT_165" value="3级市场"/>
+  <string key="MAP_EDITOR_EFFECT_166" value="2级兵营"/>
+  <string key="MAP_EDITOR_EFFECT_167" value="3级兵营"/>
+  <string key="MAP_EDITOR_EFFECT_168" value="2级锻造厂"/>
+  <string key="MAP_EDITOR_EFFECT_169" value="三级锻造厂"/>
+  <string key="MAP_EDITOR_EFFECT_170" value="2级马厩"/>
+  <string key="MAP_EDITOR_EFFECT_171" value="3级马厩"/>
+  <string key="MAP_EDITOR_EFFECT_172" value="吸收合并"/>
+  <string key="MAP_EDITOR_EFFECT_POS" value="坐标"/>
+  <string key="MAP_EDITOR_EFFECT_HEIGHT" value="高度"/>
+  <string key="MAP_EDITOR_EFFECT_ROTATION" value="旋转"/>
+  <string key="MAP_EDITOR_EFFECT_TOTAL" value="全部动画效果"/>
+  <string key="MAP_EDITOR_EFFECT_ADD" value="添加"/>
+  <string key="MAP_EDITOR_EFFECT_REMOVE" value="删除"/>
+  <string key="MAP_EDITOR_EFFECT_REMOVE_ASK" value="是否确定要删除"/>
+  <string key="MAP_EDITOR_EFFECT_REMOVE_ALL" value="删除所有动画效果"/>
+  <string key="MAP_EDITOR_EFFECT_REMOVE_ALL_ASK" value="是否确定要删除所有动画效果"/>
+  <string key="MAP_EDITOR_HEX" value="HEX"/>
+  <string key="MAP_EDITOR_HEX_TERRAIN" value="地形"/>
+  <string key="MAP_EDITOR_HEX_AREA" value="区域"/>
+  <string key="MAP_EDITOR_HEX_AREA_TIP" value="87-92号区域未使用."/>
+  <string key="MAP_EDITOR_HEX_OBSTACLE" value="陷阱"/>
+  <string key="MAP_EDITOR_HEX_DIRECTION" value="方向"/>
+  <string key="MAP_EDITOR_HEX_DEVELOPMENT" value="开发地"/>
+  <string key="MAP_EDITOR_HEX_DEFENSE" value="防御"/>
+  <string key="MAP_EDITOR_HEX_DEN" value="根据地"/>
+  <string key="MAP_EDITOR_HEX_FLOOD" value="水灾"/>
+  <string key="MAP_EDITOR_HEX_VIEW" value="远景"/>
+  <string key="MAP_EDITOR_HEX_RUINS" value="废墟"/>
+  <string key="MAP_EDITOR_HEX_ERROR_BUILDABLE_TERRAIN" value="x{}、y{}坐标必须是不可建设的地形."/>
+  <string key="MAP_EDITOR_HEX_ERROR_AREA_NOT_MATCH" value="{}区域与据点不一致."/>
+  <string key="MAP_EDITOR_HEX_ERROR_LEVEE_NOT_SET" value="需要在x{}、y{}坐标中设置堤坝."/>
+  <string key="MAP_EDITOR_OBSTACLE_LEVEE" value="堤坝"/>
+  <string key="MAP_EDITOR_OBSTACLE_ROCKFALL" value="落石"/>
+  <string key="MAP_EDITOR_KYOTEN" value="据点"/>
+  <string key="MAP_EDITOR_PARENT_CITY" value="所属城市"/>
+  <string key="MAP_EDITOR_CHILD_GATE" value="所属港口,关隘"/>
+  <string key="MAP_EDITOR_CHILD_GATE_ADD" value="添加港口,关隘"/>
+  <string key="MAP_EDITOR_CHILD_GATE_ADD_ERROR_ALREADY_HAS_PARENT" value="隶属于其他城市.&#x0a;是否更改所属城市?"/>
+  <string key="MAP_EDITOR_CHILD_GATE_ADD_ERROR_ALREADY_EXSITS" value="已经在所属位置."/>
+  <string key="MAP_EDITOR_CHILD_GATE_EMPTY" value="清空"/>
+  <string key="MAP_EDITOR_CHILD_GATE_TIP" value="最多拥有5个港口关隘."/>
+  <string key="MAP_EDITOR_NEIGHBOR_KYOTEN" value="相邻据点"/>
+  <string key="MAP_EDITOR_NEIGHBOR_KYOTEN_ADD" value="追加相邻据点 "/>
+  <string key="MAP_EDITOR_NEIGHBOR_KYOTEN_ADD_ERROR_SELF" value="无法将自己添加为相邻."/>
+  <string key="MAP_EDITOR_NEIGHBOR_KYOTEN_ADD_ERROR_ALREADY_EXSITS" value="已经被追加为相邻的据点了."/>
+  <string key="MAP_EDITOR_NEIGHBOR_KYOTEN_ADD_ERROR_FULL" value="该据点没有空余位置."/>
+  <string key="MAP_EDITOR_NEIGHBOR_KYOTEN_TIP" value="白色实线.&#x0a;用于AI计算.&#x0a;"/>
+  <string key="MAP_EDITOR_NEIGHBOR_CITY" value="相邻城池"/>
+  <string key="MAP_EDITOR_NEIGHBOR_CITY_ADD" value="添加相邻城池"/>
+  <string key="MAP_EDITOR_NEIGHBOR_CITY_ADD_ERROR_SELF" value="无法将自己作为邻城."/>
+  <string key="MAP_EDITOR_NEIGHBOR_CITY_ADD_ERROR_ALREADY_EXSITS" value="已经被追加为相邻的城池了."/>
+  <string key="MAP_EDITOR_NEIGHBOR_CITY_ADD_ERROR_FULL" value="该城池没有空余位置."/>
+  <string key="MAP_EDITOR_NEIGHBOR_CITY_TIP" value="黑色虚线.&#x0a;用于计算武将的移动距离."/>
+  <string key="MAP_EDITOR_NEIGHBOR_RESET_ALL" value="初始化所有据点相邻信息"/>
+  <string key="MAP_EDITOR_NEIGHBOR_RESET_ALL_ASK" value="是否重置所有据点相邻信息"/>
+  <string key="MAP_EDITOR_ROUTE" value="路径"/>
+  <string key="MAP_EDITOR_ROUTE_GROUND" value="一般"/>
+  <string key="MAP_EDITOR_ROUTE_CLIFFROAD" value="悬崖"/>
+  <string key="MAP_EDITOR_ROUTE_SHORTCUT" value="间道"/>
+  <string key="MAP_EDITOR_ROUTE_SEA" value="海"/>
+  <string key="MAP_EDITOR_ROUTE_RAPIDS" value="浅滩"/>
+  <string key="MAP_EDITOR_ROUTE_POISON" value="毒泉"/>
+  <string key="MAP_EDITOR_PARAM" value="参数"/>
+  <string key="MAP_EDITOR_PARAM_SCEN" value="剧本"/>
+  <string key="MAP_EDITOR_PARAM_TUTORIAL_COMPATIBLE" value="兼容教程"/>
+  <string key="MAP_EDITOR_PARAM_KESSENSEIHA_COMPATIBLE" value="决战称霸模式"/>
+  <string key="MAP_EDITOR_PARAM_KYOTEN_USED" value="是否使用AI"/>
+  <string key="MAP_EDITOR_PARAM_CITY_TOKUSAN" value="城市特色"/>
+  <string key="MAP_EDITOR_PARAM_CITY_TOKUSAN_TIP" value="所有城市都为取消特色的大城市."/>
+  <string key="MAP_EDITOR_PARAM_RELATED_STAT" value="相关能力"/>
+  <string key="MAP_EDITOR_PARAM_RELATED_SKILL" value="相关技巧"/>
+  <string key="MAP_EDITOR_PARAM_DEV" value="开发"/>
+  <string key="MAP_EDITOR_PARAM_DEV_MIN" value="最小设施数量"/>
+  <string key="MAP_EDITOR_PARAM_DEV_MIN_TIP" value="AI必须建设的设施数量.&#x0a;'攻击-最低设施需求'项目受到影响.&#x0a;&#x0a;默认值:&#x0a;市场: 3&#x0a;农场: 3&#x0a;兵营: 1&#x0a;锻造厂: 1&#x0a;马厩, 工房, 造船: 根据特色1&#x0a;剩余: 0"/>
+  <string key="MAP_EDITOR_PARAM_DEV_MIN_WEIGHT" value="权重"/>
+  <string key="MAP_EDITOR_PARAM_DEV_MIN_WEIGHT_TIP" value="'最小设施数量'项目的权重值.&#x0a;'最少设施数'值超过1时,权重值也必须在1以上."/>
+  <string key="MAP_EDITOR_PARAM_DEV_MAX" value="最大设施数"/>
+  <string key="MAP_EDITOR_PARAM_DEV_MAX_TIP" value="AI可以建设的最大设施数量.&#x0a;-1表示没有限制.&#x0a;黑市根据'建造的黑市'值,工房根据'强制攻防' 的值, 可以忽略'最大设施数量'的值进行建设."/>
+  <string key="MAP_EDITOR_PARAM_DEV_MAX_WEIGHT" value="权重"/>
+  <string key="MAP_EDITOR_PARAM_DEV_MAX_WEIGHT_TIP" value="'最大设施数量'项目的权重."/>
+  <string key="MAP_EDITOR_PARAM_DEV_SUM" value="合计"/>
+  <string key="MAP_EDITOR_PARAM_DEV_ENABLED" value="允许建设    "/>
+  <string key="MAP_EDITOR_PARAM_DEV_ENABLED_TIP" value=""/>
+  <string key="MAP_EDITOR_PARAM_DEV_TOKUSAN_WEIGHT" value="特色权重"/>
+<string key="MAP_EDITOR_PARAM_DEV_TOKUSAN_WEIGHT_TIP" value="如果符合特色，则覆盖'最大设施权重'值。&#x0a;&#x0a;兵营: 大城市(默认值: 12)&#x0a;铁匠铺: 枪、戟、弩(默认值: 10)&#x0a;马厩: 军马(默认值: 6)&#x0a;工坊: 兵器(默认值: 10)&#x0a;造船厂: 水军(默认值: 9)"/>
+<string key="MAP_EDITOR_PARAM_DEV_SPECIAL_WEIGHT" value="条件加权"/>
+<string key="MAP_EDITOR_PARAM_DEV_SPECIAL_WEIGHT_TIP" value="根据条件增加或减少'最大设施权重'值。&#x0a;&#x0a;府节泰: 有俘虏(默认值: 9)&#x0a;人才部: 有具备指挥特技的武将(默认值: 9)&#x0a;外交部: 有政治力最高的武将(默认值: 8)&#x0a;计略部: 智力70以上的武将存在(默认值: 2)&#x0a;练兵所: 存在造船厂(默认值: 3)"/>
+<string key="MAP_EDITOR_PARAM_DEV_USE_BLACK_MARKET" value="使用黑市"/>
+<string key="MAP_EDITOR_PARAM_DEV_USE_BLACK_MARKET_TIP" value="如果金不足，则建设黑市。&#x0a;默认值: true"/>
+<string key="MAP_EDITOR_PARAM_DEV_FORCE_WORKSHOP" value="强制工坊"/>
+<string key="MAP_EDITOR_PARAM_DEV_FORCE_WORKSHOP_TIP" value="势力至少建设一个工坊。&#x0a;默认值: true"/>
+<string key="MAP_EDITOR_PARAM_DEV_LEVEL3" value="三级建设"/>
+<string key="MAP_EDITOR_PARAM_DEV_LEVEL3_TIP" value="默认值: false"/>
+<string key="MAP_EDITOR_PARAM_RECRUIT" value="征兵"/>
+<string key="MAP_EDITOR_PARAM_RECRUIT_STAT_TIP" value="默认值: 魅力"/>
+<string key="MAP_EDITOR_PARAM_RECRUIT_SKILL_TIP" value="默认值: 名声"/>
+<string key="MAP_EDITOR_PARAM_RECRUIT_MIN_POWER" value="国力标准"/>
+<string key="MAP_EDITOR_PARAM_RECRUIT_MIN_POWER_TIP" value="低于此值时，只有65%的概率进行征兵，并且最低要求兵力数减少至60%(减少40%p)。&#x0a;默认值: 50"/>
+<string key="MAP_EDITOR_PARAM_RECRUIT_MIN_PUBLIC_ORDER" value="治安标准"/>
+<string key="MAP_EDITOR_PARAM_RECRUIT_MIN_PUBLIC_ORDER_TIP" value="低于此值时不进行征兵。&#x0a;默认值: 90"/>
+<string key="MAP_EDITOR_PARAM_PRODUCE" value="生产"/>
+<string key="MAP_EDITOR_PARAM_PRODUCE_STAT_TIP" value="默认值: 智力"/>
+<string key="MAP_EDITOR_PARAM_PRODUCE_SMITH_SKILL_TIP" value="默认值: 技艺"/>
+<string key="MAP_EDITOR_PARAM_PRODUCE_STABLE_SKILL_TIP" value="默认值: 繁殖"/>
+<string key="MAP_EDITOR_PARAM_PRODUCE_WORKSHOP_SKILL_TIP" value="默认值: 发明"/>
+<string key="MAP_EDITOR_PARAM_PRODUCE_SHIPYARD_SKILL_TIP" value="默认值: 造船"/>
+<string key="MAP_EDITOR_PARAM_PRODUCE_COST_REDUCTION" value="特色成本削减率"/>
+<string key="MAP_EDITOR_PARAM_PRODUCE_COST_REDUCTION_TIP" value="默认值: 0.8"/>
+<string key="MAP_EDITOR_PARAM_PATROL" value="巡逻"/>
+<string key="MAP_EDITOR_PARAM_PATROL_STAT_TIP" value="默认值: 统率"/>
+<string key="MAP_EDITOR_PARAM_PATROL_MIN_POWER" value="国力标准"/>
+<string key="MAP_EDITOR_PARAM_PATROL_MIN_POWER_TIP" value="低于此值时，难度不同会导致治安标准下降：初级80%，高级40%，特级0%。&#x0a;下降后的标准值是君主智力小于75时为87，大于等于75时为'(智力 - 75) / 5 + 87'的结果值。&#x0a;难度越低，征兵减少效果越明显。&#x0a;默认值: 50"/>
+<string key="MAP_EDITOR_PARAM_PATROL_MIN_PUBLIC_ORDER" value="治安标准"/>
+<string key="MAP_EDITOR_PARAM_PATROL_MIN_PUBLIC_ORDER_TIP" value="低于此值时进行巡逻。&#x0a;默认值: 92"/>
+<string key="MAP_EDITOR_PARAM_DRILL" value="训练"/>
+<string key="MAP_EDITOR_PARAM_DRILL_STAT_TIP" value="默认值: 武力"/>
+<string key="MAP_EDITOR_PARAM_ATTACK" value="攻击"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_WEAK_FORCE_FIRST" value="从弱势力开始攻击"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_WEAK_FORCE_FIRST_TIP" value="城市数量 * 0.3 + 1 的结果值决定从弱势力开始攻击的数量。&#x0a;简单来说，如果你不喜欢囤积兵力，建议设置为false。&#x0a;默认值: true"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_SON_YANG_FIRST" value="孙坚、孙策、孙权优先攻击扬州（建业、吴、会稽）"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_SON_YANG_FIRST_TIP" value="默认值: true"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_HOSTILITY_RELATIONS" value="AI间敌对友好度标准"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_HOSTILITY_RELATIONS_TIP" value="AI间友好度计算基准。(对玩家的计算根据难度不同而变化，不在此范围内。)&#x0a;友好度 + (同盟时 - 20) + (君主喜爱武将时 - 5) + (君主厌恶武将时 + 5) 的结果值低于势力间友好度时不进行攻击。&#x0a;默认值: 60"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_REQUIRE_DEV_MIN" value="最小设施需求"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_REQUIRE_DEV_MIN_TIP" value="未达到'开发 - 最小设施数'值前不进行攻击。&#x0a;默认值: true"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_KEEP_TARGET" value="保持攻击目标"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_KEEP_TARGET_TIP" value="继续攻击正在攻击的据点。&#x0a;默认值: true"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_MIN_ENERGY" value="气力标准"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_MIN_ENERGY_TIP" value="气力低于此值时不进行攻击。&#x0a;默认值: 80"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_MIN_POWER" value="国力标准"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_MIN_POWER_TIP" value="国力低于此值时只有5%的概率进行攻击。&#x0a;默认值: 50"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_SAME_PROVINCE_FIRST" value="优先攻击同一州"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_SAME_PROVINCE_FIRST_TIP" value="默认值: true"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_PLAYER_FIRST" value="特级难度优先攻击玩家"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_PLAYER_FIRST_TIP" value="特级难度下，无论兵力多少优先攻击玩家。&#x0a;默认值: true"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_ROUTE_WEIGHT" value="路径权重"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_ROUTE_WEIGHT_TIP" value=""/>
+<string key="MAP_EDITOR_PARAM_ATTACK_ROUTE_WEIGHT_GROUND" value="陆路"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_ROUTE_WEIGHT_GROUND_TIP" value="默认值: 4"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_ROUTE_WEIGHT_SEA" value="海路"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_ROUTE_WEIGHT_SEA_TIP" value="默认值: 2"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_ROUTE_WEIGHT_ETC" value="其他"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_ROUTE_WEIGHT_ETC_TIP" value="默认值: 1"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_LOW_RELATIONS_TARGET" value="友好度加权标准"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_LOW_RELATIONS_TARGET_TIP" value="友好度低于此值时，'友好度加权'值增加。&#x0a;默认值: 20"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_LOW_RELATIONS_WEIGHT" value="友好度加权"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_LOW_RELATIONS_WEIGHT_TIP" value="默认值: 8"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_EMPTY_CITY_WEIGHT" value="空城加权"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_EMPTY_CITY_WEIGHT_TIP" value="默认值: 2"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_EMPTY_GATE_WEIGHT" value="空关卡、港口加权"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_EMPTY_GATE_WEIGHT_TIP" value="默认值: 0"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_LIMIT_FOOD" value="兵粮限制"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_LIMIT_FOOD_TIP" value="预计攻击所需的兵粮超过50000（部队能携带的最大兵粮）时不出击。&#x0a;解决了高官职将领远距离攻城（如建宁 <-> 成都）的问题。&#x0a;实际很少出现不足的情况，因此推荐设置为false。&#x0a;默认值: true"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_USE_ATTACK_ORDER" value="使用攻击任务"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_USE_ATTACK_ORDER_TIP" value="一定概率派出只攻击据点的部队。&#x0a;该部队的任务称为'攻击'，而不同的是攻击周边部队的任务称为'征服'。&#x0a;根据武器、副将性格等条件决定概率，但最终约占出战总部队的一半。&#x0a;此设置可以通过脚本挂钩计算机攻击命令实现。&#x0a;默认值: true"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_USE_IRREGULAR_UNIT" value="能力优先部队出击"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_USE_IRREGULAR_UNIT_TIP" value="一定概率派出不分兵种以智力或武力为中心编成的部队。&#x0a;默认值: true"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_CITY_CAPTURE_TARGETED_FORCE_ONLY" value="仅攻击城市攻略目标势力"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_CITY_CAPTURE_TARGETED_FORCE_ONLY_TIP" value="委托军团的城市攻略方针确认目标势力。&#x0a;当需要经过不属于目标势力的据点时，不攻击这些据点。&#x0a;城市攻略无法顺利进行的原因在于此部分，因此推荐设置为false。&#x0a;默认值: true"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_ALERT" value="敌军出击通知"/>
+<string key="MAP_EDITOR_PARAM_ATTACK_ALERT_TIP" value="默认值: true"/>
+<string key="MAP_EDITOR_PARAM_BUILD" value="建设"/>
+<string key="MAP_EDITOR_PARAM_BUILD_MIN_POWER" value="国力标准"/>
+<string key="MAP_EDITOR_PARAM_BUILD_MIN_POWER_TIP" value="低于此值时不建设。&#x0a;默认值: 50"/>
+<string key="MAP_EDITOR_PARAM_BUILD_MIN_GOLD" value="金标准"/>
+<string key="MAP_EDITOR_PARAM_BUILD_MIN_GOLD_TIP" value="持有金高于此值时才建设。&#x0a;默认值: 4000"/>
+<string key="MAP_EDITOR_PARAM_BUILD_BORDERS_ONLY" value="仅限边境"/>
+<string key="MAP_EDITOR_PARAM_BUILD_BORDERS_ONLY_TIP" value="仅在与其他势力城市相邻的据点建设。&#x0a;默认值: true"/>
+<string key="MAP_EDITOR_PARAM_TRANSPORT" value="运输"/>
+<string key="MAP_EDITOR_PARAM_TRANSPORT_SAFE_KYOTENS_ONLY" value="仅限非战斗据点"/>
+<string key="MAP_EDITOR_PARAM_TRANSPORT_SAFE_KYOTENS_ONLY_TIP" value="仅在非战斗据点进行运输。&#x0a;默认值: true"/>
+<string key="MAP_EDITOR_PARAM_SEARCH" value="搜索"/>
+<string key="MAP_EDITOR_PARAM_SEARCH_ABOVE_MIN" value="始终搜索至最少人数"/>
+<string key="MAP_EDITOR_PARAM_SEARCH_ABOVE_MIN_TIP" value="武将人数低于此值时始终执行。（玩家委任军团始终为3人，AI根据难度值不同。）&#x0a;默认值: true"/>
+<string key="MAP_EDITOR_PARAM_SEARCH_BELOW_REQUIRED" value="搜索至所需人数"/>
+<string key="MAP_EDITOR_PARAM_SEARCH_BELOW_REQUIRED_TIP" value="武将人数达到此值时不执行。（此值根据周边敌方势力据点数量计算。）&#x0a;默认值: true"/>
+<string key="MAP_EDITOR_PARAM_EMPLOY" value="招募武将"/>
+<string key="MAP_EDITOR_PARAM_EMPLOY_ENEMY" value="招募敌方势力武将"/>
+<string key="MAP_EDITOR_PARAM_EMPLOY_ENEMY_BELOW_REQUIRED_TIP" value="武将人数达到此值时不执行。（此值根据周边敌方势力据点数量计算。）&#x0a;若设置为false，可能导致人才过多时只专注于招募人才，需谨慎使用。&#x0a;默认值: true"/>
+<string key="MAP_EDITOR_PARAM_RESEARCH" value="研究技能"/>
+<string key="MAP_EDITOR_PARAM_RESEARCH_SHAJIKUKYOUKA_FIRST" value="优先研究强化轴"/>
+<string key="MAP_EDITOR_PARAM_RESEARCH_SHAJIKUKYOUKA_FIRST_TIP" value="势力拥有兵器时优先研究强化轴技能。&#x0a;默认值: true"/>
+<string key="MAP_EDITOR_PARAM_DIPLOMACY" value="外交"/>
+<string key="MAP_EDITOR_PARAM_DIPLOMACY_START_TURN" value="AI起始回合"/>
+<string key="MAP_EDITOR_PARAM_DIPLOMACY_START_TURN_TIP" value="默认值: 9"/>
+<string key="MAP_EDITOR_PARAM_DIPLOMACY_ENABLE_COM_RONKYAKU" value="启用AI辩论家"/>
+<string key="MAP_EDITOR_PARAM_DIPLOMACY_ENABLE_COM_RONKYAKU_TIP" value="AI与玩家之间的结盟、停战协议、俘虏交换、援军请求中，若AI武将具备辩论家特技，则会发生论战。&#x0a;默认值: false"/>
+<string key="MAP_EDITOR_PARAM_MERGE" value="吸收合并"/>
+<string key="MAP_EDITOR_PARAM_MERGE_ENABLED" value="启用"/>
+<string key="MAP_EDITOR_PARAM_MERGE_ENABLED_TIP" value="默认值: true"/>
+<string key="MAP_EDITOR_PARAM_MERGE_MIN_DEVS" value="市场、农田合并条件"/>
+<string key="MAP_EDITOR_PARAM_MERGE_MIN_DEVS_TIP" value="整体开发指数乘以此值后，内政设施建成数量达到此值时合并市场和农田。&#x0a;例如，默认值情况下，10个开发地中8个建成内政设施时。&#x0a;默认值: 0.8"/>
+<string key="MAP_EDITOR_PARAM_SKILL" value="特技"/>
+<string key="MAP_EDITOR_PARAM_BATTLE" value="战斗"/>
+<string key="MAP_EDITOR_PARAM_MEDIATE" value="调解"/>
+<string key="MAP_EDITOR_BRUSH" value="画笔"/>
+<string key="MAP_EDITOR_BRUSH_SIZE" value="大小"/>
+<string key="MAP_EDITOR_BRUSH_STRENGTH" value="强度"/>
+<string key="MAP_EDITOR_BRUSH_HARDNESS" value="硬度"/>
+<string key="MAP_EDITOR_INCREASE_BRUSH_SIZE" value="增大画笔"/>
+<string key="MAP_EDITOR_DECREASE_BRUSH_SIZE" value="减小画笔"/>
+<string key="MAP_EDITOR_INCREASE_BRUSH_STRENGTH" value="增强画笔强度"/>
+<string key="MAP_EDITOR_DECREASE_BRUSH_STRENGTH" value="减弱画笔强度"/>
+<string key="MAP_EDITOR_INCREASE_BRUSH_HARDNESS" value="增强画笔硬度"/>
+<string key="MAP_EDITOR_DECREASE_BRUSH_HARDNESS" value="减弱画笔硬度"/>
+<string key="MAP_EDITOR_HISTORY" value="操作记录"/>
+<string key="MAP_EDITOR_HISTORY_COUNT" value="数量"/>
+<string key="MAP_EDITOR_HISTORY_TIP" value="仅保存高度、水、纹理、颜色、瓦片的操作。"/>
+<string key="MAP_EDITOR_SHOW_GROUND_WIREFRAME" value="显示地形线框"/>
+<string key="MAP_EDITOR_SHOW_COLOR_ONLY" value="仅显示地形颜色"/>
+<string key="MAP_EDITOR_UNDO" value="撤销"/>
+<string key="MAP_EDITOR_REDO" value="重做"/>
+<string key="MAP_EDITOR_SCROLL_SCREEN" value="滚动屏幕"/>
+<string key="ERROR_MAP_DOES_NOT_MATCH" value="地图不符"/>
+<string key="ERROR_MULTIPLE_MAP_SETTINGS" value="地图设置只能有一个"/>
+<string key="ERROR_FILE_NOT_EXISTS" value="文件不存在"/>
+<string key="ERROR_PATH_CONTAINS_NON_ANSI_CHARACTERS" value="路径包含无法转换的字符"/>
+  <string key="VSYNC" value="垂直同步"/>
+  <string key="ANTI_ALIASING" value="抗锯齿"/>
+  <string key="DLG0"  value=""/>
+  <string key="DLG1"  value="菜单背景"/>
+  <string key="DLG2"  value="所有菜单共用"/>
+  <string key="DLG3"  value="设定右上角"/>
+  <string key="DLG4"  value="设定左上角"/>
+  <string key="DLG5"  value=""/>
+  <string key="DLG6"  value=""/>
+  <string key="DLG7"  value="剧本选择"/>
+  <string key="DLG8"  value=""/>
+  <string key="DLG9"  value=""/>
+  <string key="DLG10"  value="剧本势力选择"/>
+  <string key="DLG11"  value="设定确认窗"/>
+  <string key="DLG12"  value="环境设定"/>
+  <string key="DLG13"  value="游戏设定"/>
+  <string key="DLG14"  value="假象设定"/>
+  <string key="DLG15"  value="其他设定"/>
+  <string key="DLG16"  value=""/>
+  <string key="DLG17"  value=""/>
+  <string key="DLG18"  value="初始设定底部"/>
+  <string key="DLG19"  value="存读档-开始界面"/>
+  <string key="DLG20"  value=""/>
+  <string key="DLG21"  value=""/>
+  <string key="DLG22"  value=""/>
+  <string key="DLG23"  value="教学模式"/>
+  <string key="DLG24"  value="登录新武将"/>
+  <string key="DLG25"  value="创作新武将-信息窗"/>
+  <string key="DLG26"  value="创作新武将-基本设定"/>
+  <string key="DLG27"  value="创作新武将-能力设定"/>
+  <string key="DLG28"  value="创作新武将-头像选择"/>
+  <string key="DLG29"  value=""/>
+  <string key="DLG30"  value="新武将管理"/>
+  <string key="DLG31"  value=""/>
+  <string key="DLG32"  value="建立新势力"/>
+  <string key="DLG33"  value="建立新势力"/>
+  <string key="DLG34"  value="新武将部署"/>
+  <string key="DLG35"  value="选择势力色"/>
+  <string key="DLG36"  value=""/>
+  <string key="DLG37"  value="鉴赏事件图片"/>
+  <string key="DLG38"  value=""/>
+  <string key="DLG39"  value="年表记事详细"/>
+  <string key="DLG40"  value="武将事典"/>
+  <string key="DLG41"  value="语句事典"/>
+  <string key="DLG42"  value="推荐剧本"/>
+  <string key="DLG43"  value=""/>
+  <string key="DLG44"  value="环境设定"/>
+  <string key="DLG45"  value=""/>
+  <string key="DLG46"  value=""/>
+  <string key="DLG47"  value=""/>
+  <string key="DLG48"  value="listview"/>
+  <string key="DLG49"  value="numberpad"/>
+  <string key="DLG50"  value="决战制霸模式"/>
+  <string key="DLG51"  value="编辑武将资料"/>
+  <string key="DLG52"  value="武将能力设定"/>
+  <string key="DLG53"  value="武将基本资料"/>
+  <string key="DLG54"  value="设置国号"/>
+  <string key="DLG55"  value="补给"/>
+  <string key="DLG56"  value="成功率"/>
+  <string key="DLG57"  value="设置"/>
+  <string key="DLG58"  value=""/>
+  <string key="DLG59"  value=""/>
+  <string key="DLG60"  value="单挑上方"/>
+  <string key="DLG61"  value="单挑左下"/>
+  <string key="DLG62"  value="单挑左信息"/>
+  <string key="DLG63"  value="单挑右信息"/>
+  <string key="DLG64"  value="单挑右下"/>
+  <string key="DLG65"  value="单挑底部"/>
+  <string key="DLG66"  value="舌战左下"/>
+  <string key="DLG67"  value="舌战右下"/>
+  <string key="DLG68"  value="舌战左下灰"/>
+  <string key="DLG69"  value="舌战右下灰"/>
+  <string key="DLG70"  value="舌战上"/>
+  <string key="DLG71"  value=""/>
+  <string key="DLG72"  value=""/>
+  <string key="DLG73"  value="对话框带头像"/>
+  <string key="DLG74"  value="对话框无头像"/>
+  <string key="DLG75"  value="是否选择"/>
+  <string key="DLG76"  value="部队信息小"/>
+  <string key="DLG77"  value="都市信息小"/>
+  <string key="DLG78"  value="列表一览"/>
+  <string key="DLG79"  value="气泡窗"/>
+  <string key="DLG80"  value="势力科技"/>
+  <string key="DLG81"  value="耐久"/>
+  <string key="DLG82"  value=""/>
+  <string key="DLG83"  value="势力能力"/>
+  <string key="DLG84"  value="势力能力"/>
+  <string key="DLG85"  value="用语事典"/>
+  <string key="DLG86"  value="提示集"/>
+  <string key="DLG87"  value="武将诊断"/>
+  <string key="DLG88"  value="版本情报"/>
+  <string key="DLG89"  value="游戏教学/决战制霸"/>
+  <string key="DLG90"  value="科技研究"/>
+  <string key="DLG91"  value="兵装生产"/>
+  <string key="DLG92"  value="商人界面"/>
+  <string key="DLG93"  value="征兵"/>
+  <string key="DLG94"  value="巡查"/>
+  <string key="DLG95"  value="授予没收"/>
+  <string key="DLG96"  value="武装登用"/>
+  <string key="DLG97"  value="发现武将/仕官武将"/>
+  <string key="DLG98"  value="训练"/>
+  <string key="DLG99"  value="请求援军"/>
+  <string key="DLG100"  value="同盟"/>
+  <string key="DLG101"  value="停战协定"/>
+  <string key="DLG102"  value="交换俘虏"/>
+  <string key="DLG103"  value="二虎竞食"/>
+  <string key="DLG104"  value="驱虎吞狼"/>
+  <string key="DLG105"  value="遗嘱"/>
+  <string key="DLG106"  value="军团委任"/>
+  <string key="DLG107"  value="委任细节"/>
+  <string key="DLG108"  value="军师选择"/>
+  <string key="DLG109"  value=""/>
+  <string key="DLG110"  value=""/>
+  <string key="DLG111"  value=""/>
+  <string key="DLG112"  value=""/>
+  <string key="DLG113"  value="数字键盘"/>
+  <string key="DLG114"  value="左上菜单栏"/>
+  <string key="DLG115"  value="tab切换栏"/>
+  <string key="DLG116"  value="tab切换栏扩展"/>
+  <string key="DLG117"  value="游戏下方栏"/>
+  <string key="DLG118"  value="小地图"/>
+  <string key="DLG119"  value="底部说明"/>
+  <string key="DLG120"  value="其他设定"/>
+  <string key="DLG121"  value="存档-游戏内"/>
+  <string key="DLG122"  value="读档-游戏内"/>
+  <string key="DLG123"  value="读档确认"/>
+  <string key="DLG124"  value="基本设定"/>
+  <string key="DLG125"  value="环境设定"/>
+  <string key="DLG126"  value="势力情报"/>
+  <string key="DLG127"  value="势力情报tab1"/>
+  <string key="DLG128"  value="军团情报"/>
+  <string key="DLG129"  value="都市情报"/>
+  <string key="DLG130"  value="港关情报"/>
+  <string key="DLG131"  value="武将情报1"/>
+  <string key="DLG132"  value="武将情报-状态"/>
+  <string key="DLG133"  value="武将情报-个人"/>
+  <string key="DLG134"  value="武将情报-关系"/>
+  <string key="DLG135"  value="武将情报-列传"/>
+  <string key="DLG136"  value="部队情报"/>
+  <string key="DLG137"  value="道具情报"/>
+  <string key="DLG138"  value="兵装tab"/>
+  <string key="DLG139"  value="势力资源tab"/>
+  <string key="DLG140"  value="城市资源tab"/>
+  <string key="DLG141"  value="城市资源tab2"/>
+  <string key="DLG142"  value="战斗队tab"/>
+  <string key="DLG143"  value="运输队tab"/>
+  <string key="DLG144"  value="内政设施tab"/>
+  <string key="DLG145"  value="城市兵装tab"/>
+  <string key="DLG146"  value="都市悬浮信息"/>
+  <string key="DLG147"  value="部队悬浮窗"/>
+  <string key="DLG148"  value="设施悬浮窗-建设中"/>
+  <string key="DLG149"  value="港关悬浮窗"/>
+  <string key="DLG150"  value="设施悬浮窗"/>
+  <string key="DLG151"  value=""/>
+  <string key="DLG152"  value="都市左侧信息"/>
+  <string key="DLG153"  value="港关左侧信息"/>
+  <string key="DLG154"  value="部队信息"/>
+  <string key="DLG155"  value="中地图"/>
+  <string key="DLG156"  value="中地图右侧据点信息窗"/>
+  <string key="DLG157"  value="军团凡例"/>
+  <string key="DLG158"  value="中地图，显示栏"/>
+  <string key="DLG159"  value="中地图-外交状态"/>
+  <string key="DLG160"  value="出征对话框"/>
+  <string key="DLG161"  value="输送对话框"/>
+  <string key="DLG162"  value="运输"/>
+  <string key="DLG163"  value="开发小窗"/>
+  <string key="DLG164"  value="开发对话框"/>
+  <string key="DLG165"  value="移动"/>
+  <string key="DLG166"  value="人才探索"/>
+  <string key="DLG167"  value="褒奖"/>
+  <string key="DLG168"  value="召唤"/>
+  <string key="DLG169"  value=""/>
+  <string key="DLG170"  value=""/>
+  <string key="DLG171"  value=""/>
+  <string key="DLG172"  value=""/>
+  <string key="DLG173"  value=""/>
+  <string key="DLG174"  value="同盟"/>
+  <string key="DLG175"  value="撕毁同盟"/>
+  <string key="DLG176"  value="官职窗口"/>
+  <string key="DLG177"  value="底部消息窗"/>
+  <string key="DLG178"  value="history_log"/>
+  <string key="DLG179"  value=""/>
+  <string key="DLG180"  value="武将能力小"/>
+  <string key="DLG181"  value="武将能力中"/>
+  <string key="DLG182"  value="武将能力大"/>
+  <string key="DLG183"  value="部队能力"/>
+  <string key="DLG184"  value="部队能力"/>
+  <string key="DLG185"  value="编辑武将1"/>
+  <string key="DLG186"  value="编辑武将2"/>
+  <string key="DLG187"  value="编辑势力"/>
+  <string key="DLG188"  value="编辑势力技巧"/>
+  <string key="DLG189"  value="编辑据点"/>
+  <string key="DLG190"  value="编辑部队"/>
+  <string key="DLG191"  value="研究能力"/>
+  <string key="DLG192"  value="培育基础能力"/>
+  <string key="DLG193"  value="培育兵种适性"/>
+  <string key="DLG194"  value="培育特技"/>
+  <string key="DLG195"  value="吸收合并"/>
+  <string key="DLG196"  value="合并"/>
+  <string key="DLG197"  value="列表浮窗"/>
+  <string key="DLG198"  value="列表浮窗"/>
+
+  <!-- 额外添加 -->
+   <string key="SPEC_CAN_NOT_DESTROY"  value="县城无法主动拆除"/>
+   
+   <string key="SCRIPT_BUILD_FAILED2" value="脚本构建失败"/>
+   <string key="SCRIPT_CHECK_CONSTOM_PACKAGE" value="请检查自定义包"/>
+</pk>

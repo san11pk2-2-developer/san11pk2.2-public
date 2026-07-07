@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<pk utf8="true" trace="false">
+	<!-- default 값이 true일 경우 pk::u8encode, pk::u8decode 인코딩의 기본값으로 사용합니다. -->
+	<enc lang="1" font16="mediaEX/wft/font/raw/16-乾隆行书.wft" font24="mediaEX/wft/font/raw/24-乾隆行书.wft"/>
+	<enc lang="2" font16="mediaEX/wft/font/raw/16-隶书.wft" font24="mediaEX/wft/font/raw/24-隶书.wft" />
+	<enc lang="3" font16="mediaEX/wft/font/raw/16-小赖.wft" font24="mediaEX/wft/font/raw/24-小赖.wft" default="true"/>
+</pk>

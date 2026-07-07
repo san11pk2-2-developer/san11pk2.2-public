@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<pk trace="false" utf8="true">
+<fow>
+  <!-- 游戏开始时，战场迷雾是否开启. -->
+  <game_start_state value="false"/>
+  <!---->
+  <default_explored value="true"/>
+  <!-- 每个对象的视野距离。0以上10以下 -->
+  <sight city="4" gate="3" port="3" government="1" military="1" unit="2"/>
+</fow>
+</pk>

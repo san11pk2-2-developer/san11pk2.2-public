@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<pk trace="false" utf8="true">
+
+<启用msg修复 value="false"/>
+<msg起始模式.新武将 value="true"/>
+<msg起始.小兵 value="10000"/>
+<msg起始.0号剧本 value="10000"/>
+<msg起始.1号剧本 value="10000"/>
+<msg起始.2号剧本 value="10000"/>
+<msg起始.3号剧本 value="10000"/>
+<msg起始.4号剧本 value="10000"/>
+<msg起始.5号剧本 value="10000"/>
+<msg起始.6号剧本 value="10000"/>
+<msg起始.7号剧本 value="10000"/>
+<msg起始.8号剧本 value="10000"/>
+<msg起始.9号剧本 value="10000"/>
+<msg起始.10号剧本 value="10000"/>
+<msg起始.11号剧本 value="10000"/>
+<msg起始.12号剧本 value="10000"/>
+<msg起始.13号剧本 value="10000"/>
+<msg起始.14号剧本 value="10000"/>
+<msg起始.15号剧本 value="10000"/>
+<msg起始.16号剧本 value="10000"/>
+<msg起始.17号剧本 value="10000"/>
+<msg起始.18号剧本 value="10000"/>
+<msg起始.19号剧本 value="10000"/>
+<msg起始.20号剧本 value="10000"/>
+<msg起始.21号剧本 value="10000"/>
+<msg起始.22号剧本 value="10000"/>
+<msg起始.23号剧本 value="10000"/>
+
+</pk>

@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="utf-8"?>
+<pk utf8="true" trace="false">
+	<!--
+	如果有脚本，则脚本优先。
+	默认: false
+	-->
+	<ai.develop.improved value="false"/>
+
+	<!--
+	无条件地给自己势力建1个以上的工坊
+	默认: true
+	-->
+	<ai.develop.one_workshop value="true"/>
+
+	<!--
+	禁止ai建设的设施.
+	默认: <襄平 市场="false" 黑市="true"/> 
+	default: <양평 시장="false" 농장="false" 병영="false" 대장간="false" 마구간="false" 공방="false" 조선="false" 조폐="false" 곡창="false" 부절태="false" 군사부="false" 인재부="false" 외교부="false" 계략부="false" 연병소="false" 대시장="false" 어시장="false" 암시장="false" 군둔농="false"/>
+	-->
+	<ai.develop.disabled>	
+	</ai.develop.disabled>
+
+	<!--
+	黄金不足时，建立黑市。
+	默认: true
+	-->
+	<ai.develop.use_blackmarket value="true"/>
+
+	<!--
+	“ai.develop.max_facility”项目的权重值。
+	默认: <양평 시장="10" 농장="10" 병영="10" 대장간="4" 마구간="4" 공방="4" 조선="6" 조폐="1" 곡창="1" 부절태="0" 군사부="1" 인재부="1" 외교부="0" 계략부="0" 연병소="2" 대시장="10" 어시장="10" 암시장="0" 군둔농="10"/>
+	-->
+	<ai.develop.max_facility_weight>
+	</ai.develop.max_facility_weight>
+
+	<!--
+	电脑最大可以建设的内政设施数量。如果是-1的话，是没有限制的。黑市除了这个项目之外，还受“ai.develop.use_blackmarket”项目影响。
+	컴퓨터가 최대로 건설할 수 있는 내정 시설 개수 입니다. -1일 경우 제한 없음을 나타냅니다. 암시장은 이 항목과 별개로 '인공지능.개발.암시장사용' value에 따라 건설할 수 있습니다.
+	默认: <양평 시장="-1" 농장="-1" 병영="2" 대장간="2" 마구간="2" 공방="1" 조선="1" 조폐="1" 곡창="1" 부절태="1" 군사부="1" 인재부="1" 외교부="1" 계략부="1" 연병소="1" 대시장="1" 어시장="1" 암시장="0" 군둔농="1"/>
+	-->
+	<ai.develop.max_facility>
+	</ai.develop.max_facility>
+
+	<!--
+	这是“ai.develop.min_facility”项的权重。 对应设施的min_facility大于1时，权重也必须为1或更大。
+	'인공지능.개발.최소시설수' 항목에 대한 가중치입니다. 최소시설수 value이 1이상일 때 가중치도 반드시 1이상 이어야 합니다.
+	默认: <양평 시장="8" 농장="8" 병영="10" 대장간="4" 마구간="1" 공방="1" 조선="1" 조폐="0" 곡창="0" 부절태="0" 군사부="0" 인재부="0" 외교부="0" 계략부="0" 연병소="0" 대시장="0" 어시장="0" 암시장="0" 군둔농="0"/>
+	-->
+	<ai.develop.min_facility_weight>
+	</ai.develop.min_facility_weight>
+
+	<!--
+	必须建设的设施，"ai.attack.dev_check"要检查的项目
+	필수로 건설해야 하는 시설입니다. '인공지능.공격.최소시설필요' 항목이 영향을 받습니다.
+	默认: <양평 시장="3" 농장="3" 병영="1" 대장간="1" 마구간="[군마 특색일 경우1]" 공방="[병기 특색일 경우1]" 조선="[수군 특색일 경우 1]" 조폐="0" 곡창="0" 부절태="0" 군사부="0" 인재부="0" 외교부="0" 계략부="0" 연병소="0" 대시장="0" 어시장="0" 암시장="0" 군둔농="0"/>
+	-->
+	<ai.develop.min_facility>
+	</ai.develop.min_facility>
+
+	<!--
+	按特色分类的“ai.develop.max_facility”初始值。如果符合特色的话，就是“ai.develop.tokusan_weight”。
+	兵营:大都市
+	锻冶厂:枪，戟，弩特色
+	厩舍:军马特色
+	工坊:兵器特色
+	造船:水军特色
+	默认: <ai.develop.tokusan_weight 兵舍="12" 锻冶厂="10" 厩舍="6" 工房="10" 造船厂="9"/>
+	-->
+	<ai.develop.tokusan_weight 兵舍="12" 锻冶厂="10" 厩舍="6" 工房="10" 造船厂="9"/>
+
+	<!--
+	这是按条件增减“ai.develop.max_facilityt”。
+	符节台:有俘虏
+	人材府:有指导特技。
+	外交府:1军团有政治最高的武将
+	计略府:有智力70以上的武将
+	练兵所:拥有造船
+	默认: <ai.develop.special_weight 符节台="9" 人材府="9" 外交府="8" 计略府="2" 练兵所="3"/>
+	-->
+	<ai.develop.special_weight 符节台="9" 人材府="9" 外交府="8" 计略府="2" 练兵所="3"/>
+
+	<!-- 陆地路径进攻的权重值 -->
+	<ai.attack.weight.route.land value="50"/>
+
+	<!-- 陆地路径进攻的权重值 -->
+	<ai.attack.weight.route.sea value="0"/>
+
+	<!-- 陆地路径进攻的权重值 -->
+	<ai.attack.weight.route.other value="0"/>
+
+	<!-- 友好值低于ai.attack.weight.relations_target时,增加的进攻权重值 -->
+	<ai.attack.weight.relations value="10"/>
+
+	<!--如果友好度小于本值值，则增加“ai.attack.weight.relations”的值。-->
+	<ai.attack.weight.relations_target value="20"/>
+
+	<!-- 对空城市的权重值-->
+	<ai.attack.weight.empty_city_weight value="20"/>
+
+	<!-- 对空据点的权重值-->
+	<ai.attack.weight.empty_gate_weight value="20"/>
+
+	<!--优先攻占同一个省份的城市-->
+	<ai.attack.same_province_first value="false"/>
+
+	<!--
+	一定的概率，只攻击据点出来的部队。  
+	这个部队的任务叫“攻击”，与此不同的是，攻击周边部队的任务叫“征服”。  
+	虽然以武器、主将性格等条件来决定概率，但最终还是占全部部队数的近一半。  
+	这个设置可以在脚本中通过计算机攻击命令后的操作来实现。  
+	일정 확률로 거점만 공격하는 부대를 출진시킵니다.
+	이 부대의 임무를 '공격'이라고 하며 이와 다르게 주변 부대도 공격하는 부대의 임무를 '정복'이라고 합니다.
+	무기, 부장 성격등의 조건으로 확률이 결정되지만 결국 출진한 전체 부대 수의 절반 가까이 차지합니다.
+	이 설정은 스크립트에서 컴퓨터 공격 명령 후킹을 통해 구현할 수도 있습니다.
+	默认: true
+	-->
+	<ai.attack.use_attack_order value="false"/>
+
+	<!--
+	不足标准时，攻击的概率仅为5%。
+	默认: 50
+	-->
+	<ai.attack.power_stander value="50"/>
+
+	<!--
+	如果气力不够标准，不攻击。
+	默认: 80
+	-->
+	<ai.attack.energy value="80"/>
+
+	<!--
+	一定的概率是，不论兵种，以智力或武力为主编成的部队出战。
+	일정 확률로 병과에 상관없이 지력이나 무력을 중심으로 편성한 부대를 출진합니다.
+	默认: false
+	-->
+	<ai.attack.stat_priority value="false"/>
+
+	<!--
+	委任军团的攻城方针会确认势力。
+	“如果有攻击目标城市所需的据点，且该据点和目标城市的所属势力不一致，就不进行攻击。
+	这是ai对城市攻击不到位的部分原因，建议设置为false。
+	默认: true
+	-->
+	<ai.attack.city_capture_bug_fix value="false"/>
+
+	<!--
+	继续攻击正在进攻的城市。
+	공격중이던 도시를 계속 공격합니다.
+	默认: true
+	-->
+	<ai.attack.keep_target value="true"/>
+
+	<!--
+	攻击所需预计兵粮超过50000时(部队能携带的最大兵粮)，则ai将不会出征。
+	解决不攻城(如建宁(一)成都)的问题。
+	由于这是预期值，且很少出现缺口，故建议直接给false值。
+	默认: true
+	-->
+	<ai.attack.food_check value="false"/>
+
+	<!--
+	城市数量* 0.3 +1是来自下层派系进攻的结果。
+	简而言之，如果您不想看到您的部队堆积如山，我们建议您使用false值。
+	도시 수 * 0.3 + 1 의 결과value만큼 하위 세력부터 공격합니다.
+	쉽게 말해 병력 쌓아두는거 보기 싫으시면 false value을 권장합니다.
+	默认: true
+	-->
+	<ai.attack.city_count_check value="true"/>
+
+	<!--
+	孙坚，孙策，孙权以建业，吴，会暨为优先。
+	默认: true
+	-->
+	<ai.attack.son_yang_first value="false"/>
+
+	<!--
+	如果气力不够标准，不攻击。（有熟练兵的情况）
+	默认: 80
+	-->
+	<ai.attack.energy2 value="100"/>
+
+	<!--
+	计算机对计算机的友好度是计算。(对玩家的计算根据难度而不同，且不属于此值)
+	友好度+(如果是同盟—20)+(如果君主是亲爱武装—5)+(如果君主是厌恶的武装+5)，结果结果低于势力间友好度的话，就不攻击。
+	默认: 60
+	-->
+	<ai.attack.min_relations value="60"/>
+
+	<!--
+	在达到“ai.develop.min_facility”的设定值前，ai不会发动进攻。
+	默认: true
+	-->
+	<ai.attack.dev_check value="false"/>
+
+	<!--
+	如果是特级难度，则不论兵力数量优先攻击玩家。
+	특급 난이도일 경우 병력 수 상관없이 플레이어를 우선 공격합니다.
+	默认: true
+	-->
+	<ai.attack.player_first value="false"/>
+
+	<!--
+	势力拥有攻具时优先研究加强车轴
+	默认: true
+	-->
+	<ai.research.shajikukyouka_first value="true"/>
+
+	<!--
+	只在边境城市进行建设。
+	默认: true
+	-->
+	<ai.build.border_only value="true"/>
+
+	<!--
+	低于基准值则不建设
+	默认: 50
+	-->
+	<ai.build.req_energy value="80"/>
+
+	<!--
+	只在保有资金超出标准时才进行建设.
+	默认: 4000
+	-->
+	<ai.build.req_gold value="6000"/>
+
+	<!--
+	只往非战斗据点运输
+	默认: true
+	-->
+	<ai.transport.safe_base_only value="true"/>
+
+	<!--
+	低于标准值时，根据难易程度初级:80%，上级:40%，特级:0%的概率可以减少标准治安。
+	减少的基准值为:君主的智力不足75时为87;智力在75以上时为‘(智力- 75) / 5 + 87’。
+	难度越低，征兵就越减少。
+	默认: 50
+	-->
+	<ai.inspection.power value="50"/>
+
+	<!--
+	如果没有达到设定标准值，ai就会巡查。
+	默认: 92
+	-->
+	<ai.inspection.public_order value="92"/>
+
+	<!--
+	如果低于阈值，则只有65％的机会被招募，而所需的最低人数将降至60％（40％p）。
+	기준value 미만일 경우 65% 확률로만 징병하며 최소 요구 병력 수가 60%로(40%p) 감소합니다.
+	默认: 50
+	-->
+	<ai.recruit.power value="50"/>
+
+	<!--
+	不足治安标准不征兵
+	默认: 90
+	-->
+	<ai.recruit.public_order value="90"/>
+
+	<!--
+	在全部开发指数乘上价格后，如果内政设施建成，就合并市场和农场。
+	例，当10个开发区中有8个已内定的开发区时，
+	전체 개발지수에 value을 곱한만큼 내정시설이 건설되었다면 시장, 농장을 합병합니다.
+	예: 10개의 개발지 중 8개의 개발지에 내정시설이 건설되었을 때
+	默认: 0.8
+	-->
+	<ai.merge.required_devs value="0.8"/>
+	
+	<!--
+	武将数量超过基准值的，不执行登用。(基准值是以周边势力据点为基准计算的。)
+	人才探索，敌势力武将提拔等项也是一样。
+	默认: true
+	-->
+	<ai.employ.person_count_limit value="false"/>
+
+	<!--
+	通常情况下，武将数量未到标准时，才执行登用命令。(玩家委任军团的情况经常是3名，计算机的情况是根据难度大小决定。)
+	人才探索，敌势力武将提拔等项也是一样
+	默认: true
+	-->
+	<ai.employ.min_person_count value="true"/>
+
+	<!-- 默认: true -->
+	<ai.employ_enemy.person_count_limit value="false"/>
+
+	<!--
+	如果为false，则存在一个问题，即人才越多，ai就越专注于登用，因此在使用时请小心。
+	默认: true
+	-->
+	<ai.employ_enemy.min_person_count value="true"/>
+
+	<!-- 默认: true -->
+	<ai.search.person_count_limit value="false"/>
+
+	<!-- 默认: true -->
+	<ai.search.min_person_count value="true"/>
+	
+</pk>

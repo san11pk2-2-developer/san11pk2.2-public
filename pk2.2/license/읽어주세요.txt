@@ -1,0 +1,20 @@
+* AngelScript 2.32.0 (zlib)
+  www.angelcode.com/angelscript
+
+* DirectXMath-jun2016 (MIT)
+  https://github.com/Microsoft/DirectXMath
+
+* FFmpeg 3.1.1 (LGPLv2.1)
+  www.ffmpeg.org
+
+* fmt 4.1.0 (BSD)
+  https://github.com/fmtlib/fmt
+
+* spdlog 0.16.2 (MIT)
+  https://github.com/gabime/spdlog
+
+* TinyXML-2 6.0.0 (zlib)
+  https://github.com/leethomason/tinyxml2
+
+* æ∆¿Ãƒ‹
+  raindropmemory.deviantart.com

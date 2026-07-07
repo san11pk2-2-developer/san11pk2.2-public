@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomModifyPackage>
+	<PackageName>快速查找</PackageName>
+	<PackageAuthor>龙哥</PackageAuthor>
+	<PackageDiscription>先加载简体中文包，快速查找情报列信息</PackageDiscription>
+	<CustomModifyItems>
+		<CustomModifyItem>
+			<Caption>开启</Caption>
+			<Enabled>FALSE</Enabled>
+			<Codes>
+				
+				<Code>
+					<Description>代码</Description>
+					<Address>0x64f86a</Address><!--长度:5-->
+					<EnableCode>E9 99 6C 23 07</EnableCode> <!-- jmp 07886508 -->
+					<DisableCode>E8 A1 B5 E8 FF</DisableCode>
+				</Code>	
+				<Code>
+					<Description>代码</Description>
+					<Address>0x64fde3</Address><!--长度:5-->
+					<EnableCode>E9 4A 68 23 07</EnableCode> <!--  jmp 07886632 -->
+					<DisableCode>E8 78 5A E9 FF</DisableCode>
+				</Code>	
+				<Code>
+					<Description>代码</Description>
+					<Address>0x4e4329</Address><!--长度:6-->
+					<EnableCode>E9 8D 19 3A 07 90</EnableCode>
+					<DisableCode>FF 92 E0 01 00 00</DisableCode>
+				</Code>	
+				<Code>
+					<Description>代码</Description>
+					<Address>0x4dbf10</Address><!--长度:7-->
+					<EnableCode>E9 BB 9B 3A 07 90 90</EnableCode> <!-- jmp 07885AD0 -->
+					<DisableCode>51 8B 81 E0 00 00 00</DisableCode>
+				</Code>	
+
+				<!-- 原版过长，要拆分多个 -->
+				<Code>
+					<Description>代码</Description>
+					<Address>07885000</Address><!--长度:67 end 07885042-->
+					<EnableCode>AC 64 A7 E4 00 00 00 00 E8 93 54 C5 F8 6A 00 68 10 55 88 07 68 F6 05 00 00 8B CE BA C8 D3 83 00 FF 92 B8 01 00 00 B8 08 00 00 00 A2 2F 57 53 00 A2 31 57 53 00 6A 00 68 F8 54 88 07 68 1C 02 00 00 8B CE</EnableCode>
+					<DisableCode>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</DisableCode>
+				</Code>	
+
+				<Code>
+					<Description>代码</Description>
+					<Address>07885043</Address><!--长度:5 end 07885047-->
+					<EnableCode>E8 48 13 CB F8</EnableCode> <!-- E8 98 05 CB F8 call 005355E0 更改为 call 0x536390-->
+					<DisableCode>00 00 00 00 00</DisableCode>
+				</Code>
+
+				<Code>
+					<Description>代码</Description>
+					<Address>07885048</Address><!--长度:37 end 0788506C-->
+					<EnableCode>6A 00 68 28 55 88 07 68 0D 06 00 00 8B CE BA C8 D3 83 00 FF 92 B8 01 00 00 68 00 50 88 07 68 0D 06 00 00 8B CE</EnableCode> 
+					<DisableCode>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</DisableCode>
+				</Code>
+				<Code>
+					<Description>代码</Description>
+					<Address>0788506D</Address><!--长度:5 end 07885071-->
+					<EnableCode>E8 BE 4D C5 F8</EnableCode> <!-- E8 4E 44 C5 F8 call 004D94C0 更改为 call 0x4d9e30-->
+					<DisableCode>00 00 00 00 00</DisableCode>
+				</Code>
+				<Code>
+					<Description>代码</Description>
+					<Address>07885072</Address><!--长度:56 end 078850A9-->
+					<EnableCode>68 1C 02 00 00 8B CE E8 22 7F C5 F8 8D 80 84 00 00 00 A3 8E 51 88 07 68 5B 0B 00 00 8B CE E8 0B 7F C5 F8 A3 96 51 88 07 8D 80 B0 00 00 00 A3 92 51 88 07 E9 C5 A7 DC F8</EnableCode> <!-- call 004DC620(call 004DCFA0)  call 004DC620((call 004DCFA0))  jmp 0064E36F(jmp 0064F86F)-->
+					<DisableCode>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</DisableCode>
+				</Code>
+				<Code>
+					<Description>代码</Description>
+					<Address>078850AA</Address><!--长度:156 end 07885145-->
+					<EnableCode>EC F1 96 00 01 00 00 00 4A 00 00 00 44 00 00 00 45 00 00 00 46 00 00 00 47 00 00 00 48 00 00 00 74 00 00 00 75 00 00 00 76 00 00 00 77 00 00 00 78 00 00 00 79 00 00 00 2A 00 00 00 23 00 00 00 24 00 00 00 18 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 00 00 50 8B 44 24 08 A3 2E 51 88 07 8B 44 24 04 A3 AA 50 88 07 58</EnableCode> 
+					<DisableCode>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</DisableCode>
+				</Code>
+				<Code>
+					<Description>代码</Description>
+					<Address>07885146</Address><!--长度:10 end 0788514F-->
+					<EnableCode>E8 15 07 C6 F8 E9 98 AC DC F8</EnableCode>  <!-- call 004E4F00(call 0x4e5860) jmp 0064E8E8改为(jmp 0064FDE8) -->
+					<DisableCode>00 00 00 00 00 00 00 00 00 00</DisableCode>
+				</Code>
+				<Code>
+					<Description>代码</Description>
+					<Address>07885150</Address><!--长度:14 end 0788515D-->
+					<EnableCode>60 56 8B CF E8 07 07 C6 F8 3D 0D 06 00 00</EnableCode>  <!-- call 004DB7E0(call 0x4e5860)  -->
+					<DisableCode>00 00 00 00 00 00 00 00 00 00 00 00 00 00</DisableCode>
+				</Code>
+				<Code>
+					<Description>代码</Description>
+					<Address>0788515E</Address><!--长度:43 end 07885188-->
+					<EnableCode>0F 85 1D 00 00 00 A1 AA 50 88 07 8B 0D 2E 51 88 07 6B C9 04 FC 8B F0 BF AE 50 88 07 F3 A4 E8 81 00 00 00 61 51 8B 81 E0 00 00 00</EnableCode>
+					<DisableCode>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</DisableCode>
+				</Code>
+
+
+				<Code>
+					<Description>代码</Description>
+					<Address>07885189</Address><!--长度:5 end 0788518D-->
+					<EnableCode>E9 87 6D C5 F8</EnableCode>  <!-- jmp 004DB595(jmp 0x4dbf15) -->
+					<DisableCode>00 00 00 00 00</DisableCode>
+				</Code>
+
+				<Code>
+					<Description>代码</Description>
+					<Address>0788518E</Address><!--长度: 144 end 0788521D-->
+					<EnableCode>A4 34 0D 05 80 B5 0C 05 D0 B4 0C 05 E8 44 83 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 00 00 00 00 00 00 D0 12 7F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 00 00 00 00 00 00 D0 12 7F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0A 00 00 00 00 00 00 00 34 7A 24 07 15 E5 19 00 A1 8E 51 88 07 85 C0 0F 84 2D 01 00 00 C7 05 4B 53 88 07 01 00 00 00 B9 9A 51 88 07</EnableCode>  <!--  -->
+					<DisableCode>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</DisableCode>
+				</Code>
+				<!-- add eax,050CB580  -->
+				<Code>
+					<Description>代码</Description>
+					<Address>0788521E</Address><!--长度: 5 end 07885222-->
+					<EnableCode>E8 0D 71 BF F8</EnableCode>  <!--  call 0047BE50(call 0047C330)-->
+					<DisableCode>00 00 00 00 00</DisableCode>
+				</Code>
+				<Code>
+					<Description>代码</Description>
+					<Address>07885223</Address><!--长度: 41 end 0788524B-->
+					<EnableCode>FF 35 92 51 88 07 B9 9A 51 88 07 E8 7D AE C1 F8 81 EC 8F 00 00 00 8B C4 A3 FE 51 88 07 6A 7F 8D 40 0C 50 8B 0D FE 51 88 07</EnableCode>
+					<DisableCode>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</DisableCode>
+				</Code>
+				<Code>
+					<Description>代码</Description>
+					<Address>0788524C</Address><!--长度: 5 end 07885250-->
+					<EnableCode>E8 EF CA BE F8</EnableCode><!-- call 004719B0(call 00471D40) -->
+					<DisableCode>00 00 00 00 00</DisableCode>
+				</Code>
+				<Code>
+					<Description>代码</Description>
+					<Address>07885251</Address><!--长度: 10 end 0788525A-->
+					<EnableCode>B9 9A 51 88 07 E8 F5 43 C2 F8</EnableCode><!-- call 004A8E10(call 0x4a9650) -->
+					<DisableCode>00 00 00 00 00 00 00 00 00 00</DisableCode>
+				</Code>
+				<Code>
+					<Description>代码</Description>
+					<Address>0788525B</Address><!--长度: 113 end 078852CB-->
+					<EnableCode>85 C0 0F 84 88 00 00 00 8B 00 A3 FA 51 88 07 BB 00 00 00 00 3B 1D 2E 51 88 07 0F 83 5B 00 00 00 53 FF 34 9D AE 50 88 07 6A 00 FF 35 FA 51 88 07 FF 35 FE 51 88 07 8B 15 53 53 88 07 8B 0D 96 51 88 07 FF 92 E0 01 00 00 A1 FE 51 88 07 8B 38 8B 35 8E 51 88 07 E8 F8 00 00 00 5B 43 85 C0 0F 85 02 00 00 00 EB AE FF 35 FA 51 88 07 B9 BA 51 88 07</EnableCode>
+					<DisableCode>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</DisableCode>
+				</Code>
+				<Code>
+					<Description>代码</Description>
+					<Address>078852CC</Address><!--长度: 5 end 078852D0-->
+					<EnableCode>E8 BF 73 BF F8</EnableCode><!-- call 004A8E10(call 0x47c690) -->
+					<DisableCode>00 00 00 00 00 </DisableCode>
+				</Code>
+				<Code>
+					<Description>代码</Description>
+					<Address>078852D1</Address><!--长度: 16 end 078852E0-->
+					<EnableCode>E9 7B FF FF FF FF 35 FA 51 88 07 B9 DA 51 88 07</EnableCode>
+					<DisableCode>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</DisableCode>
+				</Code>
+				<Code>
+					<Description>代码</Description>
+					<Address>078852E1</Address><!--长度: 5 end 078852E5-->
+					<EnableCode>E8 AA 73 BF F8</EnableCode><!-- E8 CA 6E BF F8 call 0047C1B0(call 0x47c690) -->
+					<DisableCode>00 00 00 00 00 </DisableCode>
+				</Code>
+
+				<Code>
+					<Description>代码</Description>
+					<Address>078852E6</Address><!--长度: 17 end 078852F6-->
+					<EnableCode>E9 66 FF FF FF 81 C4 8F 00 00 00 8B 0D 92 51 88 07</EnableCode>
+					<DisableCode>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</DisableCode>
+				</Code>
+				<Code>
+					<Description>代码</Description>
+					<Address>078852F7</Address><!--长度: 5 end 078852FB-->
+					<EnableCode>E8 34 70 BF F8</EnableCode><!--E8 54 6B BF F8 call 0047BE50(call 0x47c330) -->
+					<DisableCode>00 00 00 00 00 </DisableCode>
+				</Code>
+				<Code>
+					<Description>代码</Description>
+					<Address>078852FC</Address><!--长度: 75 end 07885346-->
+					<EnableCode>B9 BA 51 88 07 E8 4A 43 C2 F8 85 C0 0F 84 0E 00 00 00 50 8B 0D 96 51 88 07 E8 F6 86 C5 F8 EB E0 B9 DA 51 88 07 E8 2A 43 C2 F8 85 C0 0F 84 0E 00 00 00 50 8B 0D 96 51 88 07 E8 D6 86 C5 F8 EB E0 C7 05 4B 53 88 07 00 00 00 00 C3</EnableCode><!-- call 004A8E10(call 0x4a9650) , call 004DD0B0(call 0x4dda10) ,call 004A8E10(call 0x4a9650)  , call 004DD0B0(call 0x4dda10)  -->
+					<DisableCode>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</DisableCode>
+				</Code>
+				<Code>
+					<Description>代码</Description>
+					<Address>07885347</Address><!--长度: 97 end 078853A7-->
+					<EnableCode>F0 E1 19 00 00 00 00 00 00 00 00 00 30 3C 83 00 31 38 33 31 50 8B 44 24 04 A3 47 53 88 07 89 15 53 53 88 07 58 FF 92 E0 01 00 00 60 A1 8E 51 88 07 85 C0 0F 84 27 00 00 00 8B F0 8B 00 84 C0 0F 84 1B 00 00 00 A1 47 53 88 07 8B 38 E8 32 01 00 00 C7 05 4F 53 88 07 00 00 00 00 E8 06 00 00 00 61</EnableCode>
+					<DisableCode>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</DisableCode>
+				</Code>
+				<Code>
+					<Description>代码</Description>
+					<Address>078853A8</Address><!--长度: 5 end 078853AC-->
+					<EnableCode>E9 81 EF C5 F8</EnableCode><!-- jmp 004E39CE(jmp 0x4e432e) -->
+					<DisableCode>00 00 00 00 00</DisableCode>
+				</Code>
+				<Code>
+					<Description>代码</Description>
+					<Address>078853AD</Address><!--长度: 218 end 07885486-->
+					<EnableCode>8B 07 84 C0 B8 00 00 00 00 0F 84 8E 00 00 00 8B 1E 8B 07 38 D8 0F 85 4A 00 00 00 E8 7E 00 00 00 85 C0 0F 84 3D 00 00 00 A1 4B 53 88 07 85 C0 0F 85 68 00 00 00 A1 4F 53 88 07 85 C0 0F 85 0F 00 00 00 FF 35 57 53 88 07 57 E8 8C 00 00 00 83 C7 05 C7 05 4F 53 88 07 01 00 00 00 8B 46 FC 01 C7 E9 33 00 00 00 A1 4F 53 88 07 85 C0 0F 84 0F 00 00 00 FF 35 59 53 88 07 57 E8 5C 00 00 00 83 C7 05 C7 05 4F 53 88 07 00 00 00 00 8B 1F 80 FB 7F 0F 86 01 00 00 00 47 47 E8 63 FF FF FF C3 8B 4E FC 83 F9 01 B8 01 00 00 00 0F 84 2A 00 00 00 83 E9 02 83 F9 00 B8 01 00 00 00 0F 8C 19 00 00 00 8B 04 31 8B 1C 39 66 39 D8 B8 00 00 00 00 0F 85 05 00 00 00 83 E9 02 EB D9 C3</EnableCode>
+					<DisableCode>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</DisableCode>
+				</Code>
+				<Code>
+					<Description>代码</Description>
+					<Address>07885487</Address><!--长度: 7 end 0788548D-->
+					<EnableCode>56 57 51 FF 74 24 10</EnableCode>
+					<DisableCode>00 00 00 00 00 00 00</DisableCode>
+				</Code>
+				<Code>
+					<Description>代码</Description>
+					<Address>0788548E</Address><!--长度: 5 end 07885492-->
+					<EnableCode>E8 6D D2 BE F8</EnableCode><!-- call 00472370(call 0x472700) -->
+					<DisableCode>00 00 00 00 00</DisableCode>
+				</Code>
+				<Code>
+					<Description>代码</Description>
+					<Address>07885493</Address><!--长度: 173 end 0788553F-->
+					<EnableCode>83 C4 04 8B C8 8B 44 24 10 FD 8D 74 08 FF 8D 7C 08 04 F3 A4 FC 8B 7C 24 10 B8 1B 5B 00 00 66 89 07 8B 44 24 14 66 89 47 02 B8 78 00 00 00 88 47 04 59 5F 5E C2 08 00 8B 07 BB 1B 5B 00 00 66 39 D8 0F 85 1D 00 00 00 A1 57 53 88 07 8B 5F 02 66 39 D8 0F 85 09 00 00 00 A1 59 53 88 07 66 89 47 02 83 C7 05 C3 4E 00 00 00 1C 02 07 00 F6 05 FF FF 00 00 86 02 54 00 46 00 16 00 00 00 4E 00 00 00 F6 05 02 00 FF FF 9B 01 09 00 84 02 50 00 48 00 18 00 00 00 4E 00 00 00 0D 06 08 00 FF FF EE 00 18 00 D0 02 50 00 42 00 18 00 00 00 </EnableCode>
+					<DisableCode>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</DisableCode>
+				</Code>			
+			</Codes>
+		</CustomModifyItem>
+	</CustomModifyItems>
+</CustomModifyPackage>

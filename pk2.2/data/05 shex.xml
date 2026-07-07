@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<pk utf8="true" trace="false">
+	<!--
+	/x: int 
+
+	/y: int
+
+	/terrain: string
+		"草地","土","砂地","湿地","毒泉","森","川","河","海","荒地","官道","栈道","渡","浅滩","岸","崖","都市","关所","港","间道","地20","地21","地22","地23","地24","地25","地26","地27","地28","地29","地30","地31"
+		如果您想要更改纹理，请使用地形编辑菜单。
+
+	/area: int
+		参考 area.xml
+
+	/obstacle: string
+		'无', '堤坝', '落石' 
+
+	/defense: bool
+		按区域最多16个防御区(使用SHIFT右键菜单查看)
+
+	/development: bool
+		一个城市最多30
+
+		- 例1
+			<hex x="120" y="120" development="false"/>
+			<hex x="120" y="119" development="true"/>
+
+			将x120y120 的内政用地坐标改为x120y119 
+
+	/den: bool
+
+	/flood: bool
+		在破坏堤坝时会会受到损害的区域（请参考SHIFT右键单击“地形信息”）。
+
+	/ruins: bool
+	-->
+	
+	<!-- 
+		[기본 Template]
+		
+		<hex x="" y="" terrain="" area="" obstacle="" defense="" development="" den="" flood="" ruins=""/>
+	-->
+	<!-- <hex x="80" y="123" ruins="true"/> -->
+	
+	
+<!-- 0襄平  -->
+<!-- <hex x="175" y="21" terrain="土" development="true"/> -->
+
+
+<!-------------------------------->
+<!-- 1北平  -->
+
+
+<!-------------------------------->
+<!-- 2蓟  -->
+
+
+
+<!-------------------------------->
+<!-- 3南皮  -->
+
+
+
+<!-------------------------------->
+<!-- 4平原  -->
+
+
+
+<!-------------------------------->
+<!-- 5晋阳  -->
+
+
+<!-------------------------------->
+<!-- 6邺  -->
+
+
+
+<!-------------------------------->
+<!-- 7北海  -->
+
+
+
+<!-------------------------------->
+<!-- 8广陵（下邳）  -->
+
+
+<!-------------------------------->
+<!-- 9下邳（小沛）  -->
+
+
+<!-------------------------------->
+<!-- 10寿春  -->
+
+
+<!-------------------------------->
+<!-- 11濮阳  -->
+
+
+<!-------------------------------->
+<!-- 12陈留  -->
+
+
+<!-------------------------------->
+<!-- 13许昌  -->
+
+
+
+<!-------------------------------->
+<!-- 14汝南  -->
+
+<!-------------------------------->
+<!-- 15洛阳  -->
+
+
+<!-------------------------------->
+<!-- 16宛  -->
+
+
+
+<!-------------------------------->
+<!-- 17长安  -->
+
+
+
+<!-------------------------------->
+<!-- 18上庸(朔方)  -->
+
+
+
+
+<!-------------------------------->
+<!-- 19安定  -->
+
+
+<!-------------------------------->
+<!-- 20天水  -->
+
+
+<!-------------------------------->
+<!-- 21武威  -->
+
+
+<!-------------------------------->
+<!-- 22建业  -->
+
+
+<!-------------------------------->
+<!-- 23吴  -->
+
+
+
+<!-------------------------------->
+<!-- 24建安  -->
+
+
+
+<!-------------------------------->
+<!-- 25庐江  -->
+
+
+<!-------------------------------->
+<!-- 26柴桑  -->
+
+
+<!-- 27江夏  -->
+
+<!-------------------------------->
+<!-- 28云中  -->
+
+<!-------------------------------->
+<!-- 29襄阳  -->
+
+
+<!-------------------------------->
+<!-- 30江陵  -->
+
+
+<!-------------------------------->
+<!-- 31长沙  -->
+
+
+<!-------------------------------->
+<!-- 32武陵  -->
+
+
+<!-------------------------------->
+<!-- 33桂阳  -->
+
+
+<!-------------------------------->
+<!-- 34零陵  -->
+
+
+<!-------------------------------->
+<!-- 35巴东  -->
+
+
+<!-------------------------------->
+<!-- 36汉中  -->
+
+
+<!-------------------------------->
+<!-- 37梓潼  -->
+
+
+<!-------------------------------->
+<!-- 38江州  -->
+
+
+<!-------------------------------->
+<!-- 39成都  -->
+
+
+<!-------------------------------->
+<!-- 40建宁  -->
+
+
+<!-------------------------------->
+<!-- 41云南  -->
+
+
+<!-----------在此处取消预备升级地块的内政用地属性，以防止载入时信息重置错误--------------->
+<!---------------------------地形设置为荒地以限制建筑建设--------------------------------->	
+<!--辽东 级别1 --><hex x ="179" y = "21" terrain = "荒地" development="false"/><hex x ="179" y = "20" terrain = "荒地" development="false"/>	<!--辽东 级别2 --><hex x ="178" y = "20" terrain = "荒地" development="false"/><hex x ="179" y = "19" terrain = "荒地" development="false"/>	<!--辽东 级别3 --><hex x ="173" y = "24" terrain = "荒地" development="false"/><hex x ="173" y = "23" terrain = "荒地" development="false"/>	<!--辽东 级别4 --><hex x ="173" y = "22" terrain = "荒地" development="false"/><hex x ="172" y = "25" terrain = "荒地" development="false"/>			
+<!--北平 级别1 --><hex x ="145" y = "28" terrain = "荒地" development="false"/><hex x ="145" y = "27" terrain = "荒地" development="false"/>	<!--北平 级别2 --><hex x ="146" y = "27" terrain = "荒地" development="false"/><hex x ="147" y = "26" terrain = "荒地" development="false"/>	<!--北平 级别3 --><hex x ="145" y = "26" terrain = "荒地" development="false"/><hex x ="146" y = "26" terrain = "荒地" development="false"/>	<!--北平 级别4 --><hex x ="144" y = "27" terrain = "荒地" development="false"/><hex x ="144" y = "28" terrain = "荒地" development="false"/>			
+<!--蓟 级别1 --><hex x ="127" y = "11" terrain = "荒地" development="false"/><hex x ="128" y = "11" terrain = "荒地" development="false"/>	<!--蓟 级别2 --><hex x ="129" y = "11" terrain = "荒地" development="false"/><hex x ="130" y = "12" terrain = "荒地" development="false"/>	<!--蓟 级别3 --><hex x ="127" y = "15" terrain = "荒地" development="false"/><hex x ="128" y = "16" terrain = "荒地" development="false"/>	<!--蓟 级别4 --><hex x ="129" y = "16" terrain = "荒地" development="false"/><hex x ="130" y = "16" terrain = "荒地" development="false"/>			
+<!--渤海 级别1 --><hex x ="140" y = "33" terrain = "荒地" development="false"/><hex x ="141" y = "33" terrain = "荒地" development="false"/>	<!--渤海 级别2 --><hex x ="139" y = "31" terrain = "荒地" development="false"/><hex x ="140" y = "32" terrain = "荒地" development="false"/>	<!--渤海 级别3 --><hex x ="139" y = "32" terrain = "荒地" development="false"/><hex x ="139" y = "33" terrain = "荒地" development="false"/>	<!--渤海 级别4 --><hex x ="138" y = "32" terrain = "荒地" development="false"/><hex x ="138" y = "33" terrain = "荒地" development="false"/>			
+<!--平原 级别1 --><hex x ="122" y = "57" terrain = "荒地" development="false"/><hex x ="123" y = "56" terrain = "荒地" development="false"/>	<!--平原 级别2 --><hex x ="124" y = "57" terrain = "荒地" development="false"/><hex x ="125" y = "57" terrain = "荒地" development="false"/>	<!--平原 级别3 --><hex x ="126" y = "57" terrain = "荒地" development="false"/><hex x ="126" y = "58" terrain = "荒地" development="false"/>	<!--平原 级别4 --><hex x ="125" y = "61" terrain = "荒地" development="false"/><hex x ="126" y = "61" terrain = "荒地" development="false"/>			
+<!--太原 级别1 --><hex x ="77" y = "34" terrain = "荒地" development="false"/><hex x ="78" y = "34" terrain = "荒地" development="false"/>	<!--太原 级别2 --><hex x ="77" y = "33" terrain = "荒地" development="false"/><hex x ="78" y = "33" terrain = "荒地" development="false"/>	<!--太原 级别3 --><hex x ="77" y = "32" terrain = "荒地" development="false"/><hex x ="78" y = "32" terrain = "荒地" development="false"/>	<!--太原 级别4 --><hex x ="77" y = "31" terrain = "荒地" development="false"/><hex x ="78" y = "31" terrain = "荒地" development="false"/>			
+<!--邺 级别1 --><hex x ="116" y = "38" terrain = "荒地" development="false"/><hex x ="116" y = "39" terrain = "荒地" development="false"/>	<!--邺 级别2 --><hex x ="116" y = "40" terrain = "荒地" development="false"/><hex x ="115" y = "38" terrain = "荒地" development="false"/>	<!--邺 级别3 --><hex x ="115" y = "39" terrain = "荒地" development="false"/><hex x ="115" y = "40" terrain = "荒地" development="false"/>	<!--邺 级别4 --><hex x ="115" y = "41" terrain = "荒地" development="false"/><hex x ="115" y = "42" terrain = "荒地" development="false"/>			
+<!--北海 级别1 --><hex x ="169" y = "48" terrain = "荒地" development="false"/><hex x ="169" y = "49" terrain = "荒地" development="false"/>	<!--北海 级别2 --><hex x ="169" y = "50" terrain = "荒地" development="false"/><hex x ="169" y = "51" terrain = "荒地" development="false"/>	<!--北海 级别3 --><hex x ="171" y = "51" terrain = "荒地" development="false"/><hex x ="171" y = "50" terrain = "荒地" development="false"/>	<!--北海 级别4 --><hex x ="172" y = "50" terrain = "荒地" development="false"/><hex x ="173" y = "49" terrain = "荒地" development="false"/>			
+<!--广陵 级别1 --><hex x ="181" y = "93" terrain = "荒地" development="false"/><hex x ="181" y = "94" terrain = "荒地" development="false"/>	<!--广陵 级别2 --><hex x ="181" y = "95" terrain = "荒地" development="false"/><hex x ="181" y = "96" terrain = "荒地" development="false"/>	<!--广陵 级别3 --><hex x ="185" y = "96" terrain = "荒地" development="false"/><hex x ="186" y = "96" terrain = "荒地" development="false"/>	<!--广陵 级别4 --><hex x ="186" y = "95" terrain = "荒地" development="false"/><hex x ="187" y = "95" terrain = "荒地" development="false"/>			
+<!--下邳 级别1 --><hex x ="171" y = "88" terrain = "荒地" development="false"/><hex x ="172" y = "89" terrain = "荒地" development="false"/>	<!--下邳 级别2 --><hex x ="173" y = "88" terrain = "荒地" development="false"/><hex x ="173" y = "87" terrain = "荒地" development="false"/>	<!--下邳 级别3 --><hex x ="173" y = "86" terrain = "荒地" development="false"/><hex x ="174" y = "87" terrain = "荒地" development="false"/>	<!--下邳 级别4 --><hex x ="174" y = "88" terrain = "荒地" development="false"/><hex x ="175" y = "87" terrain = "荒地" development="false"/>			
+<!--寿春 级别1 --><hex x ="148" y = "101" terrain = "荒地" development="false"/><hex x ="149" y = "101" terrain = "荒地" development="false"/>	<!--寿春 级别2 --><hex x ="150" y = "102" terrain = "荒地" development="false"/><hex x ="151" y = "101" terrain = "荒地" development="false"/>	<!--寿春 级别3 --><hex x ="152" y = "101" terrain = "荒地" development="false"/><hex x ="153" y = "101" terrain = "荒地" development="false"/>	<!--寿春 级别4 --><hex x ="149" y = "98" terrain = "荒地" development="false"/><hex x ="150" y = "98" terrain = "荒地" development="false"/>			
+<!--濮阳 级别1 --><hex x ="139" y = "71" terrain = "荒地" development="false"/><hex x ="139" y = "72" terrain = "荒地" development="false"/>	<!--濮阳 级别2 --><hex x ="140" y = "71" terrain = "荒地" development="false"/><hex x ="140" y = "72" terrain = "荒地" development="false"/>	<!--濮阳 级别3 --><hex x ="141" y = "70" terrain = "荒地" development="false"/><hex x ="141" y = "71" terrain = "荒地" development="false"/>	<!--濮阳 级别4 --><hex x ="142" y = "70" terrain = "荒地" development="false"/><hex x ="142" y = "71" terrain = "荒地" development="false"/>			
+<!--陈留 级别1 --><hex x ="113" y = "76" terrain = "荒地" development="false"/><hex x ="113" y = "77" terrain = "荒地" development="false"/>	<!--陈留 级别2 --><hex x ="112" y = "78" terrain = "荒地" development="false"/><hex x ="113" y = "78" terrain = "荒地" development="false"/>	<!--陈留 级别3 --><hex x ="111" y = "78" terrain = "荒地" development="false"/><hex x ="112" y = "79" terrain = "荒地" development="false"/>	<!--陈留 级别4 --><hex x ="111" y = "79" terrain = "荒地" development="false"/><hex x ="112" y = "80" terrain = "荒地" development="false"/>			
+<!--许昌 级别1 --><hex x ="105" y = "91" terrain = "荒地" development="false"/><hex x ="105" y = "92" terrain = "荒地" development="false"/>	<!--许昌 级别2 --><hex x ="104" y = "91" terrain = "荒地" development="false"/><hex x ="105" y = "90" terrain = "荒地" development="false"/>	<!--许昌 级别3 --><hex x ="103" y = "89" terrain = "荒地" development="false"/><hex x ="103" y = "90" terrain = "荒地" development="false"/>	<!--许昌 级别4 --><hex x ="104" y = "89" terrain = "荒地" development="false"/><hex x ="104" y = "90" terrain = "荒地" development="false"/>			
+<!--汝南 级别1 --><hex x ="107" y = "109" terrain = "荒地" development="false"/><hex x ="107" y = "110" terrain = "荒地" development="false"/>	<!--汝南 级别2 --><hex x ="108" y = "110" terrain = "荒地" development="false"/><hex x ="109" y = "110" terrain = "荒地" development="false"/>	<!--汝南 级别3 --><hex x ="109" y = "109" terrain = "荒地" development="false"/><hex x ="110" y = "110" terrain = "荒地" development="false"/>	<!--汝南 级别4 --><hex x ="111" y = "110" terrain = "荒地" development="false"/><hex x ="112" y = "111" terrain = "荒地" development="false"/>			
+<!--洛阳 级别1 --><hex x ="76" y = "74" terrain = "荒地" development="false"/><hex x ="77" y = "73" terrain = "荒地" development="false"/>	<!--洛阳 级别2 --><hex x ="81" y = "73" terrain = "荒地" development="false"/><hex x ="82" y = "74" terrain = "荒地" development="false"/>	<!--洛阳 级别3 --><hex x ="78" y = "72" terrain = "荒地" development="false"/><hex x ="78" y = "73" terrain = "荒地" development="false"/>	<!--洛阳 级别4 --><hex x ="80" y = "72" terrain = "荒地" development="false"/><hex x ="80" y = "73" terrain = "荒地" development="false"/>			
+<!--宛 级别1 --><hex x ="80" y = "98" terrain = "荒地" development="false"/><hex x ="80" y = "99" terrain = "荒地" development="false"/>	<!--宛 级别2 --><hex x ="79" y = "98" terrain = "荒地" development="false"/><hex x ="78" y = "99" terrain = "荒地" development="false"/>	<!--宛 级别3 --><hex x ="78" y = "100" terrain = "荒地" development="false"/><hex x ="79" y = "99" terrain = "荒地" development="false"/>	<!--宛 级别4 --><hex x ="78" y = "101" terrain = "荒地" development="false"/><hex x ="79" y = "100" terrain = "荒地" development="false"/>			
+<!--长安 级别1 --><hex x ="51" y = "70" terrain = "荒地" development="false"/><hex x ="52" y = "70" terrain = "荒地" development="false"/>	<!--长安 级别2 --><hex x ="51" y = "69" terrain = "荒地" development="false"/><hex x ="52" y = "69" terrain = "荒地" development="false"/>	<!--长安 级别3 --><hex x ="51" y = "68" terrain = "荒地" development="false"/><hex x ="52" y = "68" terrain = "荒地" development="false"/>	<!--长安 级别4 --><hex x ="49" y = "68" terrain = "荒地" development="false"/><hex x ="50" y = "68" terrain = "荒地" development="false"/>			
+<!--朔方 级别1 --><hex x ="37" y = "5" terrain = "荒地" development="false"/><hex x ="37" y = "6" terrain = "荒地" development="false"/>	<!--朔方 级别2 --><hex x ="37" y = "7" terrain = "荒地" development="false"/><hex x ="37" y = "8" terrain = "荒地" development="false"/>	<!--朔方 级别3 --><hex x ="36" y = "7" terrain = "荒地" development="false"/><hex x ="36" y = "8" terrain = "荒地" development="false"/>	<!--朔方 级别4 --><hex x ="36" y = "9" terrain = "荒地" development="false"/><hex x ="41" y = "6" terrain = "荒地" development="false"/>			
+<!--安定 级别1 --><hex x ="30" y = "48" terrain = "荒地" development="false"/><hex x ="30" y = "49" terrain = "荒地" development="false"/>	<!--安定 级别2 --><hex x ="29" y = "47" terrain = "荒地" development="false"/><hex x ="30" y = "47" terrain = "荒地" development="false"/>	<!--安定 级别3 --><hex x ="28" y = "49" terrain = "荒地" development="false"/><hex x ="29" y = "48" terrain = "荒地" development="false"/>	<!--安定 级别4 --><hex x ="28" y = "47" terrain = "荒地" development="false"/><hex x ="28" y = "48" terrain = "荒地" development="false"/>			
+<!--天水 级别1 --><hex x ="3" y = "67" terrain = "荒地" development="false"/><hex x ="2" y = "68" terrain = "荒地" development="false"/>	<!--天水 级别2 --><hex x ="1" y = "67" terrain = "荒地" development="false"/><hex x ="0" y = "67" terrain = "荒地" development="false"/>	<!--天水 级别3 --><hex x ="0" y = "66" terrain = "荒地" development="false"/><hex x ="0" y = "65" terrain = "荒地" development="false"/>	<!--天水 级别4 --><hex x ="0" y = "64" terrain = "荒地" development="false"/><hex x ="0" y = "63" terrain = "荒地" development="false"/>			
+<!--武威 级别1 --><hex x ="2" y = "26" terrain = "荒地" development="false"/><hex x ="2" y = "27" terrain = "荒地" development="false"/>	<!--武威 级别2 --><hex x ="2" y = "28" terrain = "荒地" development="false"/><hex x ="0" y = "28" terrain = "荒地" development="false"/>	<!--武威 级别3 --><hex x ="0" y = "29" terrain = "荒地" development="false"/><hex x ="1" y = "28" terrain = "荒地" development="false"/>	<!--武威 级别4 --><hex x ="0" y = "21" terrain = "荒地" development="false"/><hex x ="1" y = "20" terrain = "荒地" development="false"/>			
+<!--建业 级别1 --><hex x ="169" y = "128" terrain = "荒地" development="false"/><hex x ="170" y = "128" terrain = "荒地" development="false"/>	<!--建业 级别2 --><hex x ="167" y = "128" terrain = "荒地" development="false"/><hex x ="168" y = "128" terrain = "荒地" development="false"/>	<!--建业 级别3 --><hex x ="169" y = "127" terrain = "荒地" development="false"/><hex x ="170" y = "127" terrain = "荒地" development="false"/>	<!--建业 级别4 --><hex x ="171" y = "126" terrain = "荒地" development="false"/><hex x ="171" y = "127" terrain = "荒地" development="false"/>			
+<!--吴 级别1 --><hex x ="189" y = "138" terrain = "荒地" development="false"/><hex x ="189" y = "139" terrain = "荒地" development="false"/>	<!--吴 级别2 --><hex x ="189" y = "140" terrain = "荒地" development="false"/><hex x ="192" y = "141" terrain = "荒地" development="false"/>	<!--吴 级别3 --><hex x ="192" y = "137" terrain = "荒地" development="false"/><hex x ="193" y = "137" terrain = "荒地" development="false"/>	<!--吴 级别4 --><hex x ="192" y = "136" terrain = "荒地" development="false"/><hex x ="193" y = "136" terrain = "荒地" development="false"/>			
+<!--建安 级别1 --><hex x ="151" y = "170" terrain = "荒地" development="false"/><hex x ="152" y = "170" terrain = "荒地" development="false"/>	<!--建安 级别2 --><hex x ="153" y = "170" terrain = "荒地" development="false"/><hex x ="154" y = "171" terrain = "荒地" development="false"/>	<!--建安 级别3 --><hex x ="154" y = "172" terrain = "荒地" development="false"/><hex x ="154" y = "173" terrain = "荒地" development="false"/>	<!--建安 级别4 --><hex x ="155" y = "170" terrain = "荒地" development="false"/><hex x ="155" y = "171" terrain = "荒地" development="false"/>			
+<!--庐江 级别1 --><hex x ="136" y = "120" terrain = "荒地" development="false"/><hex x ="137" y = "120" terrain = "荒地" development="false"/>	<!--庐江 级别2 --><hex x ="138" y = "121" terrain = "荒地" development="false"/><hex x ="139" y = "121" terrain = "荒地" development="false"/>	<!--庐江 级别3 --><hex x ="138" y = "117" terrain = "荒地" development="false"/><hex x ="139" y = "117" terrain = "荒地" development="false"/>	<!--庐江 级别4 --><hex x ="140" y = "118" terrain = "荒地" development="false"/><hex x ="140" y = "119" terrain = "荒地" development="false"/>			
+<!--豫章级别1 --><hex x ="127" y = "157" terrain = "荒地" development="false"/><hex x ="127" y = "158" terrain = "荒地" development="false"/>	<!--豫章级别2 --><hex x ="127" y = "159" terrain = "荒地" development="false"/><hex x ="127" y = "160" terrain = "荒地" development="false"/>	<!--豫章级别3 --><hex x ="128" y = "160" terrain = "荒地" development="false"/><hex x ="128" y = "161" terrain = "荒地" development="false"/>	<!--豫章级别4 --><hex x ="128" y = "159" terrain = "荒地" development="false"/><hex x ="128" y = "158" terrain = "荒地" development="false"/>			
+<!--江夏 级别1 --><hex x ="102" y = "116" terrain = "荒地" development="false"/><hex x ="102" y = "117" terrain = "荒地" development="false"/>	<!--江夏 级别2 --><hex x ="100" y = "115" terrain = "荒地" development="false"/><hex x ="101" y = "114" terrain = "荒地" development="false"/>	<!--江夏 级别3 --><hex x ="100" y = "116" terrain = "荒地" development="false"/><hex x ="101" y = "115" terrain = "荒地" development="false"/>	<!--江夏 级别4 --><hex x ="100" y = "117" terrain = "荒地" development="false"/><hex x ="101" y = "116" terrain = "荒地" development="false"/>			
+<!--云中 级别1 --><hex x ="86" y = "7" terrain = "荒地" development="false"/><hex x ="87" y = "7" terrain = "荒地" development="false"/>	<!--云中 级别2 --><hex x ="86" y = "8" terrain = "荒地" development="false"/><hex x ="87" y = "8" terrain = "荒地" development="false"/>	<!--云中 级别3 --><hex x ="86" y = "9" terrain = "荒地" development="false"/><hex x ="87" y = "9" terrain = "荒地" development="false"/>	<!--云中 级别4 --><hex x ="86" y = "10" terrain = "荒地" development="false"/><hex x ="87" y = "10" terrain = "荒地" development="false"/>			
+<!--襄阳 级别1 --><hex x ="74" y = "125" terrain = "荒地" development="false"/><hex x ="71" y = "121" terrain = "荒地" development="false"/>	<!--襄阳 级别2 --><hex x ="71" y = "122" terrain = "荒地" development="false"/><hex x ="71" y = "123" terrain = "荒地" development="false"/>	<!--襄阳 级别3 --><hex x ="71" y = "124" terrain = "荒地" development="false"/><hex x ="71" y = "120" terrain = "荒地" development="false"/>	<!--襄阳 级别4 --><hex x ="72" y = "125" terrain = "荒地" development="false"/><hex x ="73" y = "125" terrain = "荒地" development="false"/>			
+<!--江陵 级别1 --><hex x ="85" y = "137" terrain = "荒地" development="false"/><hex x ="86" y = "137" terrain = "荒地" development="false"/>	<!--江陵 级别2 --><hex x ="83" y = "141" terrain = "荒地" development="false"/><hex x ="84" y = "142" terrain = "荒地" development="false"/>	<!--江陵 级别3 --><hex x ="85" y = "141" terrain = "荒地" development="false"/><hex x ="86" y = "142" terrain = "荒地" development="false"/>	<!--江陵 级别4 --><hex x ="84" y = "143" terrain = "荒地" development="false"/><hex x ="85" y = "142" terrain = "荒地" development="false"/>			
+<!--长沙 级别1 --><hex x ="107" y = "153" terrain = "荒地" development="false"/><hex x ="107" y = "154" terrain = "荒地" development="false"/>	<!--长沙 级别2 --><hex x ="107" y = "155" terrain = "荒地" development="false"/><hex x ="107" y = "156" terrain = "荒地" development="false"/>	<!--长沙 级别3 --><hex x ="106" y = "154" terrain = "荒地" development="false"/><hex x ="106" y = "155" terrain = "荒地" development="false"/>	<!--长沙 级别4 --><hex x ="106" y = "156" terrain = "荒地" development="false"/><hex x ="106" y = "157" terrain = "荒地" development="false"/>			
+<!--武陵 级别1 --><hex x ="55" y = "160" terrain = "荒地" development="false"/><hex x ="55" y = "159" terrain = "荒地" development="false"/>	<!--武陵 级别2 --><hex x ="55" y = "158" terrain = "荒地" development="false"/><hex x ="55" y = "157" terrain = "荒地" development="false"/>	<!--武陵 级别3 --><hex x ="55" y = "156" terrain = "荒地" development="false"/><hex x ="55" y = "155" terrain = "荒地" development="false"/>	<!--武陵 级别4 --><hex x ="55" y = "154" terrain = "荒地" development="false"/><hex x ="55" y = "153" terrain = "荒地" development="false"/>			
+<!--河东 级别1 --><hex x ="72" y = "55" terrain = "荒地" development="false"/><hex x ="73" y = "54" terrain = "荒地" development="false"/>	<!--河东 级别2 --><hex x ="71" y = "54" terrain = "荒地" development="false"/><hex x ="70" y = "53" terrain = "荒地" development="false"/>	<!--河东 级别3 --><hex x ="70" y = "52" terrain = "荒地" development="false"/><hex x ="70" y = "51" terrain = "荒地" development="false"/>	<!--河东 级别4 --><hex x ="70" y = "50" terrain = "荒地" development="false"/><hex x ="70" y = "49" terrain = "荒地" development="false"/>			
+<!--合浦 级别1 --><hex x ="81" y = "197" terrain = "荒地" development="false"/><hex x ="81" y = "198" terrain = "荒地" development="false"/>	<!--合浦 级别2 --><hex x ="82" y = "197" terrain = "荒地" development="false"/><hex x ="82" y = "198" terrain = "荒地" development="false"/>	<!--合浦 级别3 --><hex x ="83" y = "197" terrain = "荒地" development="false"/><hex x ="83" y = "198" terrain = "荒地" development="false"/>	<!--合浦 级别4 --><hex x ="84" y = "197" terrain = "荒地" development="false"/><hex x ="84" y = "198" terrain = "荒地" development="false"/>			
+<!--巴东 级别1 --><hex x ="38" y = "124" terrain = "荒地" development="false"/><hex x ="39" y = "124" terrain = "荒地" development="false"/>	<!--巴东 级别2 --><hex x ="40" y = "124" terrain = "荒地" development="false"/><hex x ="41" y = "124" terrain = "荒地" development="false"/>	<!--巴东 级别3 --><hex x ="41" y = "123" terrain = "荒地" development="false"/><hex x ="42" y = "123" terrain = "荒地" development="false"/>	<!--巴东 级别4 --><hex x ="42" y = "124" terrain = "荒地" development="false"/><hex x ="43" y = "122" terrain = "荒地" development="false"/>			
+<!--汉中 级别1 --><hex x ="32" y = "95" terrain = "荒地" development="false"/><hex x ="32" y = "96" terrain = "荒地" development="false"/>	<!--汉中 级别2 --><hex x ="29" y = "96" terrain = "荒地" development="false"/><hex x ="31" y = "96" terrain = "荒地" development="false"/>	<!--汉中 级别3 --><hex x ="28" y = "96" terrain = "荒地" development="false"/><hex x ="27" y = "95" terrain = "荒地" development="false"/>	<!--汉中 级别4 --><hex x ="27" y = "94" terrain = "荒地" development="false"/><hex x ="27" y = "93" terrain = "荒地" development="false"/>			
+<!--梓潼 级别1 --><hex x ="11" y = "107" terrain = "荒地" development="false"/><hex x ="12" y = "107" terrain = "荒地" development="false"/>	<!--梓潼 级别2 --><hex x ="9" y = "108" terrain = "荒地" development="false"/><hex x ="9" y = "109" terrain = "荒地" development="false"/>	<!--梓潼 级别3 --><hex x ="9" y = "110" terrain = "荒地" development="false"/><hex x ="9" y = "111" terrain = "荒地" development="false"/>	<!--梓潼 级别4 --><hex x ="8" y = "109" terrain = "荒地" development="false"/><hex x ="8" y = "110" terrain = "荒地" development="false"/>			
+<!--巴郡 级别1 --><hex x ="36" y = "145" terrain = "荒地" development="false"/><hex x ="36" y = "146" terrain = "荒地" development="false"/>	<!--巴郡 级别2 --><hex x ="36" y = "147" terrain = "荒地" development="false"/><hex x ="36" y = "148" terrain = "荒地" development="false"/>	<!--巴郡 级别3 --><hex x ="36" y = "149" terrain = "荒地" development="false"/><hex x ="36" y = "150" terrain = "荒地" development="false"/>	<!--巴郡 级别4 --><hex x ="36" y = "151" terrain = "荒地" development="false"/><hex x ="36" y = "152" terrain = "荒地" development="false"/>			
+<!--成都 级别1 --><hex x ="2" y = "139" terrain = "荒地" development="false"/><hex x ="2" y = "140" terrain = "荒地" development="false"/>	<!--成都 级别2 --><hex x ="2" y = "141" terrain = "荒地" development="false"/><hex x ="2" y = "142" terrain = "荒地" development="false"/>	<!--成都 级别3 --><hex x ="2" y = "143" terrain = "荒地" development="false"/><hex x ="2" y = "144" terrain = "荒地" development="false"/>	<!--成都 级别4 --><hex x ="2" y = "145" terrain = "荒地" development="false"/><hex x ="2" y = "146" terrain = "荒地" development="false"/>			
+<!--南海级别1 --><hex x ="127" y = "191" terrain = "荒地" development="false"/><hex x ="127" y = "192" terrain = "荒地" development="false"/>	<!--南海级别2 --><hex x ="127" y = "193" terrain = "荒地" development="false"/><hex x ="127" y = "194" terrain = "荒地" development="false"/>	<!--南海级别3 --><hex x ="127" y = "195" terrain = "荒地" development="false"/><hex x ="128" y = "192" terrain = "荒地" development="false"/>	<!--南海级别4 --><hex x ="128" y = "193" terrain = "荒地" development="false"/><hex x ="128" y = "194" terrain = "荒地" development="false"/>			
+<!--云南 级别1 --><hex x ="15" y = "194" terrain = "荒地" development="false"/><hex x ="16" y = "194" terrain = "荒地" development="false"/>	<!--云南 级别2 --><hex x ="14" y = "194" terrain = "荒地" development="false"/><hex x ="14" y = "195" terrain = "荒地" development="false"/>	<!--云南 级别3 --><hex x ="14" y = "196" terrain = "荒地" development="false"/><hex x ="14" y = "197" terrain = "荒地" development="false"/>	<!--云南 级别4 --><hex x ="14" y = "198" terrain = "荒地" development="false"/><hex x ="14" y = "199" terrain = "荒地" development="false"/>			
+				
+
+</pk>

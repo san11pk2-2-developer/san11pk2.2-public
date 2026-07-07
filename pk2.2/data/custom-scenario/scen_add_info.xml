@@ -1,0 +1,166 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<pk trace="false" utf8="true">
+  <!--AUTHOR: keehl102-->
+  <!--TOOL: pkHH 1.14.0(by 氕氘氚)-->
+  <exscen id="custom-scenario-scen000">
+    <name value="三军剿曹" />
+    <desc value="官渡前夕，刘备，刘表，孙策，袁绍，马腾联合率军偷&#xD;&#xA;袭曹操，刚稳定中原不久的曹操面临此劫，一代枭雄会&#xD;&#xA;就此陨落，还是奋勇向前，打破僵局呢？拭目以待吧。&#xD;&#xA;" />
+    <author value="茕茕,messi" />
+    <scen_type value="假想" />
+    <file value="三军剿曹.s11" />
+  </exscen>
+  <exscen id="custom-scenario-scen001">
+    <name value="世子相争" />
+    <desc value="曹操赤壁兵败，被乱军所杀，儿子为争大位，纷纷自立，&#xD;&#xA;其中曹丕，曹彰，曹植割据三方，曹丕坐拥中原，曹彰&#xD;&#xA;坐拥河北，曹植坐拥徐州，原各部尽归各属，自此曹操&#xD;&#xA;势力一分为三，而战胜的刘备则乘机夺回襄阳重地，孙&#xD;&#xA;权则夺回江陵。" />
+    <author value="茕茕,messi" />
+    <scen_type value="假想" />
+    <file value="世子之争.s11" />
+  </exscen>
+  <exscen id="custom-scenario-scen002">
+    <name value="严白虎的逆袭" />
+    <desc value="随着董卓死后，天下出现了群雄逐鹿的局面，公孙瓒与袁&#xD;&#xA;绍在河北的战争一触即发，中原的曹操与吕布也到了决战&#xD;&#xA;的时刻。在江东方面，孙策以玉玺向袁术借兵马，屯兵庐&#xD;&#xA;江准备出兵扬州。这时严白虎已经战胜刘繇和王朗，将其&#xD;&#xA;麾下和部队全部纳入囊中，并希望进一步的走出江东，以&#xD;&#xA;图天下。" />
+    <author value="messi" />
+    <scen_type value="假想" />
+    <file value="严白虎的逆袭.s11" />
+  </exscen>
+  <exscen id="custom-scenario-scen003">
+    <name value="关羽复仇" />
+    <desc value="假想剧本。假想攻城被流失所伤为刘备，刘禅反目成仇，&#xD;&#xA;一股气率领败军占领江州，永安，梓潼，围剿成都刘璋，&#xD;&#xA;关羽得知消息于江陵自立，并在军师凤雏指导下半年内&#xD;&#xA;夺取襄樊重地，而荆四郡旧部乘机自立，孙权虎视眈眈，&#xD;&#xA;曹操也因关羽勇猛暂时退回许昌" />
+    <author value="茕茕,messi" />
+    <scen_type value="假想" />
+    <file value="关羽复仇.s11" />
+  </exscen>
+  <exscen id="custom-scenario-scen004">
+    <name value="大成雄风" />
+    <desc value="曹操在拥戴献帝，扩大了其版图后，终于决定发兵东征。&#xD;&#xA;而袁术听取部下意见，并且如愿将孙策收为义子，同时&#xD;&#xA;迎娶吕布之女于丹阳，吕布也被收入大成里，而中原曹&#xD;&#xA;操和刘备则协力东征，袁术袁绍则都各自盼望对方出兵&#xD;&#xA;厮杀，自己保存实力。" />
+    <author value="茕茕,messi" />
+    <scen_type value="假想" />
+    <file value="大成雄风.s11" />
+  </exscen>
+  <exscen id="custom-scenario-scen005">
+    <name value="衣带诏之变" />
+    <desc value="建安五年，车骑将军董承等人奉密诏诛曹操。同年正月，&#xD;&#xA;曹操被天子诱杀于杨安殿。曹操余党措手不及下难以抵抗&#xD;&#xA;只能护送少主曹丕退军陈留。至此，天下震动！&#xD;&#xA;曹氏一脉实力尚存，他们将如何复仇？闻听此事的刘备，&#xD;&#xA;将采取何种行动？奋起的刘协又是否能重铸汉室荣光？&#xD;&#xA;各路英雄都即将登上这个历史的舞台。&#xD;&#xA;" />
+    <author value="江东老霸王-严白虎" />
+    <scen_type value="假想" />
+    <file value="衣带诏之变.s11" />
+  </exscen>
+  <exscen id="custom-scenario-scen006">
+    <name value="黄巾剧变" />
+    <desc value="黄巾军攻占了洛阳，汉朝灭亡。因张角安民有方，原诸侯&#xD;&#xA;分分投于帐下，但是随着发展，三巨头内部逐渐发生不可&#xD;&#xA;调节的矛盾，自此黄巾势力一分为三，而原汉室忠臣偷偷&#xD;&#xA;南下襄阳拥献帝自立，召集忠义之士讨伐黄巾，光复汉室。" />
+    <author value="茕茕,messi" />
+    <scen_type value="假想" />
+    <file value="黄巾剧变.s11" />
+  </exscen>
+  <exscen id="custom-scenario-scen007">
+    <name value="地域之争" />
+    <desc value="全国根据汉末13州以及司隶、京兆、南中被划分成12个地&#xD;&#xA;区，各自独立，所有人都按照出身分配到各个势力中去，&#xD;&#xA;一场地域之争，即将拉开序幕。。。" />
+    <author value="messi" />
+    <scen_type value="乱斗" />
+    <file value="地域之争.s11" />
+  </exscen>
+  <exscen id="custom-scenario-scen008">
+    <name value="地域之争2.0" />
+    <desc value="全国根据全部武将的出身地及周边地区分成39个势力，每&#xD;&#xA;个势力一个城池且各自独立，所有人都按照出身分配到各&#xD;&#xA;个势力中去，一场新的地域之争，即将拉开序幕。。。" />
+    <author value="messi" />
+    <scen_type value="乱斗" />
+    <file value="地域之争2.0.s11" />
+  </exscen>
+  <exscen id="custom-scenario-scen009">
+    <name value="姓氏争霸" />
+    <desc value="同姓氏人聚在一起，家族人齐聚后，在大陆会发生什么样&#xD;&#xA;的摩擦呢？又真的是大姓大势力能统一，还是小姓小势力&#xD;&#xA;同盟御敌后瓜分天下呢？拭目以待吧！" />
+    <author value="茕茕,messi" />
+    <scen_type value="乱斗" />
+    <file value="姓氏争霸.s11" />
+  </exscen>
+  <exscen id="custom-scenario-scen010">
+    <name value="相性之战" />
+    <desc value="所有人按照相性划分成多个势力，散布在全国各地一&#xD;&#xA;场相性之战，即将拉开序幕。。。" />
+    <author value="messi" />
+    <scen_type value="乱斗" />
+    <file value="相性之战.s11" />
+  </exscen>
+  <exscen id="custom-scenario-scen012">
+    <name value="随机三国志" />
+    <desc value="开局武将城池全靠抽的剧本;玩家与ai的人才选拔在该剧本&#xD;&#xA;均已关闭，但保留了武将生子和小兵拔擢，阵亡的虚拟武&#xD;&#xA;将将不会再出现，史实将领阵亡的则可以再抽出来。开局&#xD;&#xA;可自选是否执行随机特技与能力" />
+    <author value="闲卿,黑店小小二" />
+    <scen_type value="乱斗" />
+    <file value="随机三国志.s11" />
+  </exscen>
+  <exscen id="custom-scenario-scen013">
+    <name value="随机血色衣冠" />
+    <desc value="风雨华夏血春秋，今朝把酒忆还休。&#xD;&#xA;王侯业历碎竹简，将相功名残土丘。&#xD;&#xA;唐汉应悔廷中乱，宋明犹难塞外酋。&#xD;&#xA;千年故纸空读尽，恨把衣冠祭九州。【v5.0】&#xD;&#xA;【注:设定与随机三国志一致且去除了初始爵位】&#xD;&#xA;【145名三国时期的武将配属在该剧本并不会生效】" />
+    <author value="Ryan_knight_12等" />
+    <scen_type value="乱斗" />
+    <file value="随机血色衣冠.s11" />
+  </exscen>
+  <exscen id="custom-scenario-scen014">
+    <name value="夷陵之战" />
+    <desc value="刘备经汉中一战，收复汉中，上庸等地后，关羽奇袭&#xD;&#xA;樊城，致使曹操与孙权联手将关羽杀害于荆州，而随&#xD;&#xA;后曹操病逝，曹丕取东汉，建立魏朝，立都于洛阳，&#xD;&#xA;刘备因关羽之死而亲率大军东征孙权，自此夷陵之战&#xD;&#xA;掲幕。" />
+    <author value="茕茕,messi" />
+    <scen_type value="史实" />
+    <file value="夷陵之战.s11" />
+  </exscen>
+  <exscen id="custom-scenario-scen015">
+    <name value="汉水东流" />
+    <desc value="诸葛丞相去世后,蒋琬以大司马开府治事,掌管大汉军政，&#xD;&#xA;鉴于曹魏在雍凉地区防守严密,蒋琬遂率汉军主力出屯&#xD;&#xA;汉中,准备沿水路进攻上庸,开辟新的战场,期望取得一场&#xD;&#xA;大胜来稳定大汉的军民士气" />
+    <author value="茕茕,messi" />
+    <scen_type value="史实" />
+    <file value="汉水东流.s11" />
+  </exscen>
+  <exscen id="custom-scenario-scen016">
+    <name value="淮南三叛" />
+    <desc value="魏国曹丕从汉献帝夺取江山以来已历三代如今司马氏&#xD;&#xA;又要重演权臣禅让的故事，只有淮南的将领们不惧危&#xD;&#xA;难保持着忠心讨伐司马，曹魏江山还能延续吗" />
+    <author value="别部司马沓中督" />
+    <scen_type value="史实" />
+    <file value="淮南三叛.s11" />
+  </exscen>
+  <exscen id="custom-scenario-scen017">
+    <name value="荆南平定战" />
+    <desc value="赤壁之战后，曹操战败退回襄阳，刘备趁此用江夏换取江&#xD;&#xA;陵，进一步向荆南四郡发展，而历经大胜的孙权也准备北&#xD;&#xA;上攻取寿春，曹操则兵败回许昌，抵御来犯之敌马腾。" />
+    <author value="茕茕,messi" />
+    <scen_type value="史实" />
+    <file value="荆南平定战.s11" />
+  </exscen>
+  <exscen id="custom-scenario-scen018">
+    <name value="赤壁之战" />
+    <desc value="曹操发起南征后，在新野等地受敌于刘备，连折几阵后，&#xD;&#xA;决定亲率三军，刚好刘表病故，蔡夫人献城，曹操尽得&#xD;&#xA;荆襄之地，而刘备则逃往刘琦江夏驻军，另一方，在周&#xD;&#xA;瑜主持下，集齐水路大军誓抵曹操南征大军，由此赤壁&#xD;&#xA;之战掲幕" />
+    <author value="茕茕,messi" />
+    <scen_type value="史实" />
+    <file value="赤壁之战.s11" />
+  </exscen>
+  <exscen id="custom-scenario-scen019">
+    <name value="二分天下" />
+    <desc value="赤壁一战大胜后，孙权听从周瑜的建议，一举夺下了&#xD;&#xA;荆州地区。二分天下之计获得成功。而刘备在军师诸&#xD;&#xA;葛亮和庞统的帮助下攻陷了永安，下一步将要夺取西&#xD;&#xA;蜀。曹操大败后本想卷土重来，但被怒火中烧的马超&#xD;&#xA;夺取了长安。所以只能先把矛头放在马超身上，天下&#xD;&#xA;的局势依旧混乱不定。" />
+    <author value="阿户あ,messi" />
+    <scen_type value="IF线" />
+    <file value="二分天下.S11" />
+  </exscen>
+  <exscen id="custom-scenario-scen020">
+    <name value="志在千里" />
+    <desc value="曹操在赤壁之战中，战胜孙权、刘备联军把江南大部分&#xD;&#xA;纳入版图。孙权和刘备虽分别整顿残兵逃往南方持续抵&#xD;&#xA;抗，但曹操统一天下之时已近......" />
+    <author value="messi" />
+    <scen_type value="IF线" />
+    <file value="志在千里.s11" />
+  </exscen>
+  <exscen id="custom-scenario-scen021">
+    <name value="戮力同心" />
+    <desc value="魏蜀吴之戮力同心。玩家可扮演御三家，其余均为大BOSS&#xD;&#xA;司马懿所属，你们要尽可能的突破司马懿势力的包围，打&#xD;&#xA;破僵局，戮力同心才是王道。" />
+    <author value="茕茕,messi" />
+    <scen_type value="PVP合作" />
+    <file value="PVP戮力同心.s11" />
+  </exscen>
+  <exscen id="custom-scenario-scen022">
+    <name value="襄樊之战" />
+    <desc value="PVP之襄樊之战，仅有三方势力，曹仁，关羽，孙权分别在&#xD;&#xA;襄阳，江陵和柴桑，默认孙曹联军，可自主调控。" />
+    <author value="茕茕,messi" />
+    <scen_type value="PVP竞技" />
+    <file value="PVP襄樊之战.s11" />
+  </exscen>
+  <exscen id="custom-scenario-scen023">
+    <name value="赤壁决战" />
+    <desc value="PVP之赤壁之战，仅有三方势力，曹操，刘备，孙权分别&#xD;&#xA;在江陵，江夏和柴桑，默认孙刘联军，可自主调控" />
+    <author value="茕茕,messi" />
+    <scen_type value="PVP竞技" />
+    <file value="PVP赤壁决战.s11" />
+  </exscen>
+</pk>

@@ -1,0 +1,89 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<pk trace="false" utf8="true">
+  <!--AUTHOR: keehl102-->
+  <!--TOOL: pkHH 1.11.0.1(by 氕氘氚)-->
+  <tekisei id="0">
+    <name value="C" />
+    <exp value="0" />
+    <tactics_chance value="0" />
+    <unit_stat value="0.70" />
+  </tekisei>
+  <tekisei id="1">
+    <name value="B" />
+    <exp value="150" />
+    <tactics_chance value="0" />
+    <unit_stat value="0.80" />
+  </tekisei>
+  <tekisei id="2">
+    <name value="A" />
+    <exp value="200" />
+    <tactics_chance value="5" />
+    <unit_stat value="0.90" />
+  </tekisei>
+  <tekisei id="3">
+    <name value="S" />
+    <exp value="250" />
+    <tactics_chance value="10" />
+    <unit_stat value="1.00" />
+  </tekisei>
+  <tekisei id="4">
+    <name value="S1" />
+    <exp value="250" />
+    <tactics_chance value="15" />
+    <unit_stat value="1.10" />
+  </tekisei>
+  <tekisei id="5">
+    <name value="S2" />
+    <exp value="250" />
+    <tactics_chance value="20" />
+    <unit_stat value="1.20" />
+  </tekisei>
+  <tekisei id="6">
+    <name value="S3" />
+    <exp value="250" />
+    <tactics_chance value="25" />
+    <unit_stat value="1.30" />
+  </tekisei>
+  <tekisei id="7">
+    <name value="S4" />
+    <exp value="-1" />
+    <tactics_chance value="30" />
+    <unit_stat value="1.40" />
+  </tekisei>
+  <tekisei id="8">
+    <name value="S5" />
+    <exp value="250" />
+    <tactics_chance value="35" />
+    <unit_stat value="1.50" />
+  </tekisei>
+  <tekisei id="9">
+    <name value="S6" />
+    <exp value="250" />
+    <tactics_chance value="40" />
+    <unit_stat value="1.60" />
+  </tekisei>
+  <tekisei id="10">
+    <name value="S7" />
+    <exp value="250" />
+    <tactics_chance value="45" />
+    <unit_stat value="1.70" />
+  </tekisei>
+  <tekisei id="11">
+    <name value="S8" />
+    <exp value="250" />
+    <tactics_chance value="50" />
+    <unit_stat value="1.80" />
+  </tekisei>
+  <tekisei id="12">
+    <name value="S9" />
+    <exp value="250" />
+    <tactics_chance value="55" />
+    <unit_stat value="1.90" />
+  </tekisei>
+  <tekisei id="13">
+    <name value="S10" />
+    <exp value="250" />
+    <tactics_chance value="60" />
+    <unit_stat value="2.00" />
+  </tekisei>
+</pk>

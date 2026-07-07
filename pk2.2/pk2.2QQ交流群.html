@@ -1,0 +1,211 @@
+<!DOCTYPE>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<title>三国志11 PK2</title>
+<head>
+	<style>
+		body {
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			margin: 0;
+			padding-bottom: 50px;
+		}
+		.top {
+			background-image: url("https://s1.imagehub.cc/images/2025/09/02/d23d36ad15c41457139bc348e99f7ab9.png");
+			background-repeat: no-repeat;
+			background-size: cover;
+			background-position: center center;
+			width: 100%;
+			height: 95%;
+		}
+		.title {
+			font-size: 28px;
+			font-weight: bold;
+		}
+		.box {
+			display: flex;
+			flex-wrap: wrap;
+			width: 100%;
+
+		}
+		.box .item {
+			display: flex;
+			flex-direction: column;
+			width: 20%;
+			justify-content: center;
+			align-items: center;
+			box-shadow: 0 0 1px #c3c3c3;
+			padding: 10px;
+			box-sizing: border-box;
+			position: relative;
+
+		}
+		.box .item label {
+			position: absolute;
+			width: 100%;
+			text-align: center;
+			top: 10px;
+			font-size: 26px;
+		}
+		.box .item img {
+			width: 80%;
+		}
+		.box .item span {
+			width: 196px;
+	        height: 46px;
+	        background: #A06FFF;
+	        border-radius: 23px;
+	        text-align: center;
+	        line-height: 46px;
+	        font-family: PingFang SC;
+	        font-weight: 500;
+	        font-size: 24px;
+	        color: #FFFFFF;
+	        cursor: pointer;
+	        transition: all 0.1s;
+		}
+		.box .item span:hover {
+/* 			font-size: 26px; */
+			text-decoration: underline;
+			background: #A01FFF;
+		}
+	</style>
+</head>
+<body>
+
+<div class="top"></div>
+<p class="title">QQ扫码或者点击加入对应交流群↓↓↓</p>
+<div class="box">
+	<!-- <div class="item">
+		<label>1群</label>
+		<img src="https://s1.imagehub.cc/images/2024/12/17/c36aa8758badf25f90cd677ea6dd6789.png" alt="">
+		<span>点击进1群</span>
+	</div>
+	<div class="item">
+		<label>1群</label>
+		<img src="https://s1.imagehub.cc/images/2024/12/17/c36aa8758badf25f90cd677ea6dd6789.png" alt="">
+		<span>点击进2群</span>
+	</div>
+	<div class="item">
+		<label>1群</label>
+		<img src="https://s1.imagehub.cc/images/2024/12/17/c36aa8758badf25f90cd677ea6dd6789.png" alt="">
+		<span>点击进3群</span>
+	</div>
+	<div class="item">
+		<label>1群</label>
+		<img src="https://s1.imagehub.cc/images/2024/12/17/c36aa8758badf25f90cd677ea6dd6789.png" alt="">
+		<span>点击进4群</span>
+	</div>
+	<div class="item">
+		<label>1群</label>
+		<img src="https://s1.imagehub.cc/images/2024/12/17/c36aa8758badf25f90cd677ea6dd6789.png" alt="">
+		<span>点击进5群</span>
+	</div>
+	<div class="item">
+		<label>1群</label>
+		<img src="https://s1.imagehub.cc/images/2024/12/17/c36aa8758badf25f90cd677ea6dd6789.png" alt="">
+		<span>点击进6群</span>
+	</div>
+	<div class="item">
+		<label>1群</label>
+		<img src="https://s1.imagehub.cc/images/2024/12/17/c36aa8758badf25f90cd677ea6dd6789.png" alt="">
+		<span>点击进7群</span>
+	</div>
+	<div class="item">
+		<label>1群</label>
+		<img src="https://s1.imagehub.cc/images/2024/12/17/c36aa8758badf25f90cd677ea6dd6789.png" alt="">
+		<span>点击进8群</span>
+	</div>
+	<div class="item">
+		<label>1群</label>
+		<img src="https://s1.imagehub.cc/images/2024/12/17/c36aa8758badf25f90cd677ea6dd6789.png" alt="">
+		<span>点击进9群</span>
+	</div>
+	<div class="item">
+		<label>1群</label>
+		<img src="https://s1.imagehub.cc/images/2024/12/17/c36aa8758badf25f90cd677ea6dd6789.png" alt="">
+		<span onClick="goLink('https://qm.qq.com/q/RTLb6XFzaw')">点击进10群</span>
+	</div> -->
+</div>
+
+</body>
+<script type="text/javascript">
+	var goLink = function (index) {
+		console.log(index)
+	}
+	
+	var data = [
+		{
+			link: 'https://qm.qq.com/q/RTLb6XFzaw',
+			img: 'https://s1.imagehub.cc/images/2024/12/17/c36aa8758badf25f90cd677ea6dd6789.png',
+			name: '1群'
+		},
+		{
+			link: 'https://qm.qq.com/q/NDChzCZv6U',
+			img: 'https://s1.imagehub.cc/images/2024/12/17/080dc740bc3879baa00b065af1aed3f7.png',
+			name: '2群'
+		},
+		{
+			link: 'https://qm.qq.com/q/Gg7UKFyle8',
+			img: 'https://s1.imagehub.cc/images/2024/12/17/12b571b1ccb43bb551b737ddfb07caf1.png',
+			name: '3群'
+		},
+		{
+			link: 'https://qm.qq.com/q/VNApQBOcMM',
+			img: 'https://s1.imagehub.cc/images/2024/12/17/ead1980dfb031377b7ae86c2ce9379d8.png',
+			name: '4群'
+		},
+		{
+			link: 'https://qm.qq.com/q/MjPyjg9BiQ',
+			img: 'https://s1.imagehub.cc/images/2024/12/17/a24744ba00a9a1e2ab9b08dd5df78d7d.png',
+			name: '5群'
+		},
+		{
+			link: 'https://qm.qq.com/q/ewM4xq1f3i',
+			img: 'https://s1.imagehub.cc/images/2024/12/17/62aab6069dc21c94904d8b0d82479369.png',
+			name: '6群'
+		},
+		{
+			link: 'https://qm.qq.com/q/3BZzvWMK6Y',
+			img: 'https://s1.imagehub.cc/images/2024/12/17/929bd057a62e7bcf2cc71d968d161562.png',
+			name: '7群'
+		},
+		{
+			link: 'https://qm.qq.com/q/XCFwfIONSm',
+			img: 'https://s1.imagehub.cc/images/2024/12/17/6fe500b07c59c7249f12df34a86c1cbd.png',
+			name: '8群'
+		},
+		{
+			link: 'https://qm.qq.com/q/FEfr7QBMGs',
+			img: 'https://s1.imagehub.cc/images/2024/12/17/139db40f5e275040489c2d2406779024.png',
+			name: '9群'
+		},
+		{
+			link: 'https://qm.qq.com/q/gbIUWdGlgI',
+			img: 'https://s1.imagehub.cc/images/2024/12/17/3057ae4224eaacdcf76320facb7b8b91.png',
+			name: '10群'
+		}
+	]
+	var box = document.querySelector(".box")
+	if (box) {
+		data.forEach(item => {
+			var child = `
+				<div class="item">
+					<label>${item.name}</label>
+					<img src="${item.img}" alt="">
+					<span link="${item.link}">点击进${item.name}</span>
+				</div> 
+			`
+			box.innerHTML += child
+		})
+		document.querySelectorAll("span").forEach(dom => {
+			// window.open(dom.getAttribute("link"))
+			dom.addEventListener("click", function() {
+				window.open(dom.getAttribute("link"))
+			})
+
+		})
+	}
+	
+</script>
+</html>

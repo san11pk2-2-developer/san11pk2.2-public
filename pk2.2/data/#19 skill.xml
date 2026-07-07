@@ -1,0 +1,2817 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<pk trace="false" utf8="true">
+  <!--AUTHOR: keehl102-->
+  <!--TOOL: pkHH 1.12.2(by 氕氘氚)-->
+  <skill id="0">
+    <name value="&#x1B;[22x飞将" />
+    <desc value="无视陆上阻碍；敌部队武力低于己者，施展战法成功后暴击" />
+    <_desc value="无视陆上阻碍；敌部队武力低于己者，施展战法成功后暴击" />
+    <type value="0" />
+    <level value="4" />
+  </skill>
+  <skill id="1">
+    <name value="&#x1B;[23x遁走" />
+    <desc value="无视陆上阻碍" />
+    <_desc value="无视陆上阻碍" />
+    <type value="0" />
+    <level value="2" />
+  </skill>
+  <skill id="2">
+    <name value="&#x1B;[23x强行" />
+    <desc value="除兵器、输送队外的陆上部队移动力+&#x1B;[2x5&#x1B;[0x" />
+    <_desc value="除兵器、输送队外的陆上部队移动力+{0}" />
+    <type value="0" />
+    <level value="2" />
+    <constant _0="5" />
+    <c_label _0="移动力" />
+  </skill>
+  <skill id="3">
+    <name value="&#x1B;[00x长驱" />
+    <desc value="骑兵部队移动力+&#x1B;[2x3&#x1B;[0x" />
+    <_desc value="骑兵部队移动力+{0}" />
+    <type value="0" />
+    <level value="1" />
+    <constant _0="3" />
+    <c_label _0="骑移动力" />
+  </skill>
+  <skill id="4">
+    <name value="&#x1B;[23x推进" />
+    <desc value="无视水上阻碍" />
+    <_desc value="无视水上阻碍" />
+    <type value="0" />
+    <level value="2" />
+  </skill>
+  <skill id="5">
+    <name value="&#x1B;[23x操舵" />
+    <desc value="水上部队移动力+&#x1B;[2x4&#x1B;[0x" />
+    <_desc value="水上部队移动力+{0}" />
+    <type value="0" />
+    <level value="2" />
+    <constant _0="4" />
+    <c_label _0="水移动力" />
+  </skill>
+  <skill id="6">
+    <name value="&#x1B;[19x踏破" />
+    <desc value="栈道、山地、水岸、火烧地的通行伤害、受陷阱伤害为&#x1B;[2x10&#x1B;[0x％" />
+    <_desc value="栈道、山地、水岸、火烧地的通行伤害、受陷阱伤害为{0}％" />
+    <type value="0" />
+    <level value="3" />
+    <constant _0="10" />
+    <c_label _0="栈道陷阱伤害倍率" />
+  </skill>
+  <skill id="7">
+    <name value="&#x1B;[23x运输" />
+    <desc value="输送部队的移动力+&#x1B;[2x5&#x1B;[0x" />
+    <_desc value="输送部队的移动力+{0}" />
+    <type value="0" />
+    <level value="2" />
+    <constant _0="5" />
+    <c_label _0="运输加移量" />
+  </skill>
+  <skill id="8">
+    <name value="&#x1B;[23x用毒" />
+    <desc value="&#x1B;[1x毒泉&#x1B;[0x地形伤害免疫" />
+    <_desc value="&lt;毒泉&gt;地形伤害免疫" />
+    <type value="0" />
+    <level value="2" />
+  </skill>
+  <skill id="9">
+    <name value="&#x1B;[00x扫讨" />
+    <desc value="攻击敌部队时使其气力减&#x1B;[2x5&#x1B;[0x点" />
+    <_desc value="攻击敌部队时使其气力减{0}点" />
+    <type value="1" />
+    <level value="1" />
+    <constant _0="5" />
+    <c_label _0="攻击减气量" />
+  </skill>
+  <skill id="10">
+    <name value="&#x1B;[23x威风" />
+    <desc value="攻击敌部队时使其气力减&#x1B;[2x20&#x1B;[0x点" />
+    <_desc value="攻击敌部队时使其气力减{0}点" />
+    <type value="1" />
+    <level value="2" />
+    <constant _0="20" />
+    <c_label _0="攻击减气量" />
+  </skill>
+  <skill id="11">
+    <name value="&#x1B;[23x昂扬" />
+    <desc value="击破敌部队后回复气力&#x1B;[2x10&#x1B;[0x点" />
+    <_desc value="击破敌部队后回复气力{0}点" />
+    <type value="1" />
+    <level value="2" />
+    <constant _0="10" />
+    <c_label _0="灭队回气量" />
+  </skill>
+  <skill id="12">
+    <name value="&#x1B;[19x连战" />
+    <desc value="普通攻击时，&#x1B;[2x50&#x1B;[0x%概率二次攻击" />
+    <_desc value="普通攻击时，{0}%概率二次攻击" />
+    <type value="1" />
+    <level value="3" />
+    <constant _0="50" />
+    <c_label _0="攻击连击率" />
+  </skill>
+  <skill id="13">
+    <name value="&#x1B;[23x急袭" />
+    <desc value="陆上攻击时，&#x1B;[2x50&#x1B;[0x%概率不受反击" />
+    <_desc value="陆上攻击时，{0}%概率不受反击" />
+    <type value="1" />
+    <level value="2" />
+    <constant _0="50" />
+    <c_label _0="陆无反伤率" />
+  </skill>
+  <skill id="14">
+    <name value="&#x1B;[23x强袭" />
+    <desc value="水上攻击时，&#x1B;[2x50&#x1B;[0x%概率不受反击" />
+    <_desc value="水上攻击时，{0}%概率不受反击" />
+    <type value="1" />
+    <level value="2" />
+    <constant _0="50" />
+    <c_label _0="水无反伤率" />
+  </skill>
+  <skill id="15">
+    <name value="&#x1B;[00x乱战" />
+    <desc value="在森林地形攻击时必暴击" />
+    <_desc value="在森林地形攻击时必暴击" />
+    <type value="1" />
+    <level value="1" />
+  </skill>
+  <skill id="16">
+    <name value="&#x1B;[00x待伏" />
+    <desc value="「伏兵」计策成功时必暴击" />
+    <_desc value="「伏兵」计策成功时必暴击" />
+    <type value="3" />
+    <level value="1" />
+  </skill>
+  <skill id="17">
+    <name value="&#x1B;[23x攻城" />
+    <desc value="对城市、设施、建设物攻击时必暴击" />
+    <_desc value="对城市、设施、建设物攻击时必暴击" />
+    <type value="1" />
+    <level value="2" />
+  </skill>
+  <skill id="18">
+    <name value="&#x1B;[00x掎角" />
+    <desc value="一齐攻击时，&#x1B;[2x50&#x1B;[0x％概率使敌混乱" />
+    <_desc value="一齐攻击时，{0}％概率使敌混乱" />
+    <type value="1" />
+    <level value="1" />
+    <constant _0="50" />
+    <c_label _0="齐攻致晕率" />
+  </skill>
+  <skill id="19">
+    <name value="&#x1B;[19x擒拿" />
+    <desc value="击破敌方部队时，&#x1B;[2x30&#x1B;[0x％概率将敌方武将捕缚" />
+    <_desc value="击破敌方部队时，{0}％概率将敌方武将捕缚" />
+    <type value="1" />
+    <level value="3" />
+    <constant _0="30" />
+    <c_label _0="灭队抓将率" />
+  </skill>
+  <skill id="20">
+    <name value="&#x1B;[23x精妙" />
+    <desc value="击破敌部队获得双倍技巧值；战法成功率增加&#x1B;[2x10&#x1B;[0x%" />
+    <_desc value="击破敌部队获得双倍技巧值；战法成功率增加{0}%" />
+    <type value="1" />
+    <level value="2" />
+    <constant _0="10" />
+    <c_label _0="加战法成功率" />
+  </skill>
+  <skill id="21">
+    <name value="&#x1B;[00x强夺" />
+    <desc value="敌部队击破时，&#x1B;[2x10&#x1B;[0x％概率夺取敌将宝物一件" />
+    <_desc value="敌部队击破时，{0}％概率夺取敌将宝物一件" />
+    <type value="1" />
+    <level value="1" />
+    <constant _0="10" />
+    <c_label _0="灭队抢宝率" />
+  </skill>
+  <skill id="22">
+    <name value="&#x1B;[23x攻心" />
+    <desc value="近战攻击时，己方造成伤害的&#x1B;[2x15&#x1B;[0x％的敌士兵叛逃至己方阵营" />
+    <_desc value="近战攻击时，己方造成伤害的{0}％的敌士兵叛逃至己方阵营" />
+    <type value="1" />
+    <level value="2" />
+    <constant _0="15" />
+    <c_label _0="攻击吸兵比率" />
+  </skill>
+  <skill id="23">
+    <name value="&#x1B;[23x驱逐" />
+    <desc value="对武力低于己的敌部队普通攻击必暴击" />
+    <_desc value="对武力低于己的敌部队普通攻击必暴击" />
+    <type value="1" />
+    <level value="2" />
+  </skill>
+  <skill id="24">
+    <name value="&#x1B;[23x射程" />
+    <desc value="井阑、投石车射程增加&#x1B;[1x1&#x1B;[0x格" />
+    <_desc value="井阑、投石车射程增加&lt;1&gt;格" />
+    <type value="1" />
+    <level value="2" />
+  </skill>
+  <skill id="25">
+    <name value="&#x1B;[23x骑射" />
+    <desc value="技巧[骑射]未研究时便可使用骑射；骑射时暴击" />
+    <_desc value="技巧[骑射]未研究时便可使用骑射；骑射时暴击" />
+    <type value="1" />
+    <level value="2" />
+  </skill>
+  <skill id="26">
+    <name value="&#x1B;[00x辅佐" />
+    <desc value="较之普通关系武将，多&#x1B;[2x30&#x1B;[0x%概率可发生支援效果（厌恶除外）" />
+    <_desc value="较之普通关系武将，多{0}%概率可发生支援效果（厌恶除外）" />
+    <type value="1" />
+    <level value="1" />
+    <constant _0="30" />
+    <c_label _0="援助攻击概率" />
+  </skill>
+  <skill id="27">
+    <name value="&#x1B;[23x不屈" />
+    <desc value="己方部队士兵小于&#x1B;[2x3000&#x1B;[0x时，&#x1B;[2x50&#x1B;[0x％概率抵抗对方攻击" />
+    <_desc value="己方部队士兵小于{0}时，{1}％概率抵抗对方攻击" />
+    <type value="2" />
+    <level value="2" />
+    <constant _0="3000" _1="50" />
+    <c_label _0="己方兵量" _1="免伤概率" />
+  </skill>
+  <skill id="28">
+    <name value="&#x1B;[23x金刚" />
+    <desc value="敌部队伤害少于&#x1B;[2x500&#x1B;[0x时，&#x1B;[2x50&#x1B;[0x％概率抵抗对方攻击" />
+    <_desc value="敌部队伤害少于{0}时，{1}％概率抵抗对方攻击" />
+    <type value="2" />
+    <level value="2" />
+    <constant _0="500" _1="50" />
+    <c_label _0="伤害量" _1="免伤概率" />
+  </skill>
+  <skill id="29">
+    <name value="&#x1B;[23x铁壁" />
+    <desc value="敌一齐攻击无效，视为一次普通攻击" />
+    <_desc value="敌一齐攻击无效，视为一次普通攻击" />
+    <type value="2" />
+    <level value="2" />
+  </skill>
+  <skill id="30">
+    <name value="&#x1B;[00x怒发" />
+    <desc value="己方受到战法攻击后，气力回复&#x1B;[2x5&#x1B;[0x点" />
+    <_desc value="己方受到战法攻击后，气力回复{0}点" />
+    <type value="2" />
+    <level value="1" />
+    <constant _0="5" />
+    <c_label _0="被攻击加气" />
+  </skill>
+  <skill id="31">
+    <name value="&#x1B;[19x藤甲" />
+    <desc value="所受&#x1B;[1x非火&#x1B;[0x伤害为&#x1B;[2x50&#x1B;[0x%，所受&#x1B;[1x火&#x1B;[0x伤害为&#x1B;[2x200&#x1B;[0x%" />
+    <_desc value="所受&lt;非火&gt;伤害为{0}%，所受&lt;火&gt;伤害为{1}%" />
+    <type value="2" />
+    <level value="3" />
+    <constant _0="50" _1="200" />
+    <c_label _0="物理伤害倍率" _1="火伤倍率" />
+  </skill>
+  <skill id="32">
+    <name value="&#x1B;[22x幸运" />
+    <desc value="不会战死、被捕、负伤" />
+    <_desc value="不会战死、被捕、负伤" />
+    <type value="2" />
+    <level value="4" />
+  </skill>
+  <skill id="33">
+    <name value="&#x1B;[23x血路" />
+    <desc value="己方部队被击破后，同部队武将不会被捕缚" />
+    <_desc value="己方部队被击破后，同部队武将不会被捕缚" />
+    <type value="2" />
+    <level value="2" />
+  </skill>
+  <skill id="34">
+    <name value="&#x1B;[23x枪将" />
+    <desc value="对武力低于己者，施展枪兵战法成功时暴击" />
+    <_desc value="对武力低于己者，施展枪兵战法成功时暴击" />
+    <type value="1" />
+    <level value="2" />
+  </skill>
+  <skill id="35">
+    <name value="&#x1B;[23x戟将" />
+    <desc value="对武力低于己者，施展戟兵战法成功时暴击" />
+    <_desc value="对武力低于己者，施展戟兵战法成功时暴击" />
+    <type value="1" />
+    <level value="2" />
+  </skill>
+  <skill id="36">
+    <name value="&#x1B;[23x弓将" />
+    <desc value="对武力低于己者，施展弩兵战法成功时暴击" />
+    <_desc value="对武力低于己者，施展弩兵战法成功时暴击" />
+    <type value="1" />
+    <level value="2" />
+  </skill>
+  <skill id="37">
+    <name value="&#x1B;[23x骑将" />
+    <desc value="对武力低于己者，施展骑兵战法成功时暴击" />
+    <_desc value="对武力低于己者，施展骑兵战法成功时暴击" />
+    <type value="1" />
+    <level value="2" />
+  </skill>
+  <skill id="38">
+    <name value="&#x1B;[23x水将" />
+    <desc value="对武力低于己者，施展水军战法成功时暴击" />
+    <_desc value="对武力低于己者，施展水军战法成功时暴击" />
+    <type value="1" />
+    <level value="2" />
+  </skill>
+  <skill id="39">
+    <name value="&#x1B;[22x勇将" />
+    <desc value="对武力低于己者，施展全部战法成功时暴击" />
+    <_desc value="对武力低于己者，施展全部战法成功时暴击" />
+    <type value="1" />
+    <level value="4" />
+  </skill>
+  <skill id="40">
+    <name value="&#x1B;[22x神将" />
+    <desc value="对武力低于己者，普通攻击或战法成功时暴击" />
+    <_desc value="对武力低于己者，普通攻击或战法成功时暴击" />
+    <type value="1" />
+    <level value="4" />
+  </skill>
+  <skill id="41">
+    <name value="&#x1B;[22x斗神" />
+    <desc value="施展枪兵、戟兵战法成功时暴击" />
+    <_desc value="施展枪兵、戟兵战法成功时暴击" />
+    <type value="1" />
+    <level value="4" />
+  </skill>
+  <skill id="42">
+    <name value="&#x1B;[22x枪神" />
+    <desc value="施展枪兵战法成功时暴击" />
+    <_desc value="施展枪兵战法成功时暴击" />
+    <type value="1" />
+    <level value="4" />
+  </skill>
+  <skill id="43">
+    <name value="&#x1B;[22x戟神" />
+    <desc value="施展戟兵战法成功时暴击" />
+    <_desc value="施展戟兵战法成功时暴击" />
+    <type value="1" />
+    <level value="4" />
+  </skill>
+  <skill id="44">
+    <name value="&#x1B;[22x弓神" />
+    <desc value="施展弩兵战法成功时暴击" />
+    <_desc value="施展弩兵战法成功时暴击" />
+    <type value="1" />
+    <level value="4" />
+  </skill>
+  <skill id="45">
+    <name value="&#x1B;[22x骑神" />
+    <desc value="施展骑兵战法成功时暴击" />
+    <_desc value="施展骑兵战法成功时暴击" />
+    <type value="1" />
+    <level value="4" />
+  </skill>
+  <skill id="46">
+    <name value="&#x1B;[22x工神" />
+    <desc value="施展兵器战法成功时暴击" />
+    <_desc value="施展兵器战法成功时暴击" />
+    <type value="1" />
+    <level value="4" />
+  </skill>
+  <skill id="47">
+    <name value="&#x1B;[22x水神" />
+    <desc value="施展水军战法成功时暴击" />
+    <_desc value="施展水军战法成功时暴击" />
+    <type value="1" />
+    <level value="4" />
+  </skill>
+  <skill id="48">
+    <name value="&#x1B;[22x军神" />
+    <desc value="施展全战法成功时暴击" />
+    <_desc value="施展全战法成功时暴击" />
+    <type value="1" />
+    <level value="4" />
+  </skill>
+  <skill id="49">
+    <name value="&#x1B;[19x疾驰" />
+    <desc value="对攻击力低于己的部队施展骑兵战法成功时，&#x1B;[2x100&#x1B;[0x%概率使其&#x1B;[1x动摇&#x1B;[0x" />
+    <_desc value="对攻击力低于己的部队施展骑兵战法成功时，{0}%概率使其&lt;动摇&gt;" />
+    <type value="1" />
+    <level value="3" />
+    <constant _0="100" />
+    <c_label _0="骑战法致动摇" />
+  </skill>
+  <skill id="50">
+    <name value="&#x1B;[23x射手" />
+    <desc value="对森林亦可施展弩兵战法" />
+    <_desc value="对森林亦可施展弩兵战法" />
+    <type value="1" />
+    <level value="2" />
+  </skill>
+  <skill id="51">
+    <name value="&#x1B;[23x猛者" />
+    <desc value="用战法使得目标队移动时，&#x1B;[2x50&#x1B;[0x概率使目标队中任一武将受伤" />
+    <_desc value="用战法使得目标队移动时，{0}概率使目标队中任一武将受伤" />
+    <type value="1" />
+    <level value="2" />
+    <constant _0="50" />
+    <c_label _0="位移致伤" />
+  </skill>
+  <skill id="52">
+    <name value="&#x1B;[23x护卫" />
+    <desc value="同部队武将不会战死、负伤；所属城市武将遇刺，有概率出战抵挡" />
+    <_desc value="同部队武将不会战死、负伤；所属城市武将遇刺，有概率出战抵挡" />
+    <type value="2" />
+    <level value="2" />
+  </skill>
+  <skill id="53">
+    <name value="&#x1B;[19x火攻" />
+    <desc value="&#x1B;[1x火计&#x1B;[0x对智力低于己者必成；火伤为&#x1B;[2x150&#x1B;[0x%、遭受火伤为&#x1B;[2x50&#x1B;[0x%" />
+    <_desc value="&lt;火计&gt;对智力低于己者必成；火伤为{0}%、遭受火伤为{1}%" />
+    <type value="3" />
+    <level value="3" />
+    <constant _0="150" _1="50" />
+    <c_label _0="火伤倍率" _1="受火伤倍率" />
+  </skill>
+  <skill id="54">
+    <name value="&#x1B;[23x言毒" />
+    <desc value="对智力低于己者「伪报」必成功" />
+    <_desc value="对智力低于己者「伪报」必成功" />
+    <type value="3" />
+    <level value="2" />
+  </skill>
+  <skill id="55">
+    <name value="&#x1B;[23x机略" />
+    <desc value="对智力低于己者「扰乱」必成功" />
+    <_desc value="对智力低于己者「扰乱」必成功" />
+    <type value="3" />
+    <level value="2" />
+  </skill>
+  <skill id="56">
+    <name value="&#x1B;[23x诡计" />
+    <desc value="对智力低于己者「内讧」必成功" />
+    <_desc value="对智力低于己者「内讧」必成功" />
+    <type value="3" />
+    <level value="2" />
+  </skill>
+  <skill id="57">
+    <name value="&#x1B;[19x虚实" />
+    <desc value="对智力低于己者全计略必成功" />
+    <_desc value="对智力低于己者全计略必成功" />
+    <type value="3" />
+    <level value="3" />
+  </skill>
+  <skill id="58">
+    <name value="&#x1B;[23x妙计" />
+    <desc value="对比己方智力低的敌人，计略成功时暴击" />
+    <_desc value="对比己方智力低的敌人，计略成功时暴击" />
+    <type value="3" />
+    <level value="2" />
+  </skill>
+  <skill id="59">
+    <name value="&#x1B;[23x秘计" />
+    <desc value="对比己方智力高的敌人，计略成功时暴击" />
+    <_desc value="对比己方智力高的敌人，计略成功时暴击" />
+    <type value="3" />
+    <level value="2" />
+  </skill>
+  <skill id="60">
+    <name value="&#x1B;[19x看破" />
+    <desc value="比己方智力低的敌部队对己计略时必看破" />
+    <_desc value="比己方智力低的敌部队对己计略时必看破" />
+    <type value="3" />
+    <level value="3" />
+  </skill>
+  <skill id="61">
+    <name value="&#x1B;[22x洞察" />
+    <desc value="敌部队计略必看破，全计略免疫" />
+    <_desc value="敌部队计略必看破，全计略免疫" />
+    <type value="3" />
+    <level value="4" />
+  </skill>
+  <skill id="62">
+    <name value="&#x1B;[22x火神" />
+    <desc value="对智力低于己者火计必成、必暴；火伤害为&#x1B;[2x200&#x1B;[0x%；受到的火伤为&#x1B;[2x0&#x1B;[0x%" />
+    <_desc value="对智力低于己者火计必成、必暴；火伤害为{0}%；受到的火伤为{1}%" />
+    <type value="3" />
+    <level value="4" />
+    <constant _0="200" _1="0" />
+    <c_label _0="火伤倍率" _1="受火伤倍率" />
+  </skill>
+  <skill id="63">
+    <name value="&#x1B;[22x神算" />
+    <desc value="对智力低于己的敌部队计略必成功、必暴击，计略全面优待" />
+    <_desc value="对智力低于己的敌部队计略必成功、必暴击，计略全面优待" />
+    <type value="3" />
+    <level value="4" />
+  </skill>
+  <skill id="64">
+    <name value="&#x1B;[19x百出" />
+    <desc value="所有计略的消耗气力&#x1B;[2x变为50%&#x1B;[0x" />
+    <_desc value="所有计略的消耗气力{0}" />
+    <type value="3" />
+    <level value="3" />
+    <constant _0="1" _1="50" />
+    <c_label _0="计策耗气策略【为1|百分比|自定义】" _1="计策耗气百分比" />
+  </skill>
+  <skill id="65">
+    <name value="&#x1B;[19x鬼谋" />
+    <desc value="计略影响范围扩大&#x1B;[1x1&#x1B;[0x格" />
+    <_desc value="计略影响范围扩大&lt;1&gt;格" />
+    <type value="3" />
+    <level value="3" />
+  </skill>
+  <skill id="66">
+    <name value="&#x1B;[19x连环" />
+    <desc value="对敌部队计略成功后，对敌相临的一支部队造成连锁伤害" />
+    <_desc value="对敌部队计略成功后，对敌相临的一支部队造成连锁伤害" />
+    <type value="3" />
+    <level value="3" />
+  </skill>
+  <skill id="67">
+    <name value="&#x1B;[23x深谋" />
+    <desc value="对敌部队计略成功时必暴击" />
+    <_desc value="对敌部队计略成功时必暴击" />
+    <type value="3" />
+    <level value="2" />
+  </skill>
+  <skill id="68">
+    <name value="&#x1B;[19x反计" />
+    <desc value="看破敌计略后反作用于敌" />
+    <_desc value="看破敌计略后反作用于敌" />
+    <type value="3" />
+    <level value="3" />
+  </skill>
+  <skill id="69">
+    <name value="&#x1B;[22x奇谋" />
+    <desc value="对敌部队计略成功率&#x1B;[2x200&#x1B;[0x%" />
+    <_desc value="对敌部队计略成功率{0}%" />
+    <type value="3" />
+    <level value="4" />
+    <constant _0="200" />
+    <c_label _0="计略成功倍率" />
+  </skill>
+  <skill id="70">
+    <name value="&#x1B;[19x妖术" />
+    <desc value="可使用终极魔法「妖术」" />
+    <_desc value="可使用终极魔法「妖术」" />
+    <type value="3" />
+    <level value="3" />
+  </skill>
+  <skill id="71">
+    <name value="&#x1B;[22x鬼门" />
+    <desc value="可使用终极魔法「妖术、落雷」" />
+    <_desc value="可使用终极魔法「妖术、落雷」" />
+    <type value="3" />
+    <level value="4" />
+  </skill>
+  <skill id="72">
+    <name value="&#x1B;[23x规律" />
+    <desc value="对敌部队计略「伪报」免疫" />
+    <_desc value="对敌部队计略「伪报」免疫" />
+    <type value="4" />
+    <level value="2" />
+  </skill>
+  <skill id="73">
+    <name value="&#x1B;[23x沉着" />
+    <desc value="对敌部队计略「扰乱」免疫" />
+    <_desc value="对敌部队计略「扰乱」免疫" />
+    <type value="4" />
+    <level value="2" />
+  </skill>
+  <skill id="74">
+    <name value="&#x1B;[19x明镜" />
+    <desc value="对敌部队计略「伪报、扰乱」免疫" />
+    <_desc value="对敌部队计略「伪报、扰乱」免疫" />
+    <type value="4" />
+    <level value="3" />
+  </skill>
+  <skill id="75">
+    <name value="&#x1B;[23x奏乐" />
+    <desc value="己方部队每回合回复气力&#x1B;[2x5&#x1B;[0x点" />
+    <_desc value="己方部队每回合回复气力{0}点" />
+    <type value="4" />
+    <level value="2" />
+    <constant _0="5" />
+    <c_label _0="每回合加气" />
+  </skill>
+  <skill id="76">
+    <name value="&#x1B;[00x诗想" />
+    <desc value="军乐台气力回复效果&#x1B;[2x2&#x1B;[0x倍" />
+    <_desc value="军乐台气力回复效果{0}倍" />
+    <type value="4" />
+    <level value="1" />
+    <constant _0="2" />
+    <c_label _0="军乐台倍率" />
+  </skill>
+  <skill id="77">
+    <name value="&#x1B;[00x筑城" />
+    <desc value="建造军事设施时建造速度&#x1B;[2x200&#x1B;[0x%" />
+    <_desc value="建造军事设施时建造速度{0}%" />
+    <type value="4" />
+    <level value="1" />
+    <constant _0="200" />
+    <c_label _0="建造耐久加" />
+  </skill>
+  <skill id="78">
+    <name value="&#x1B;[19x屯田" />
+    <desc value="驻扎在关所、港口时，兵士不消耗军粮；据点粮草消耗减少为&#x1B;[2x50&#x1B;[0x%" />
+    <_desc value="驻扎在关所、港口时，兵士不消耗军粮；据点粮草消耗减少为{0}%" />
+    <type value="4" />
+    <level value="3" />
+    <constant _0="50" />
+    <c_label _0="据点耗粮" />
+  </skill>
+  <skill id="79">
+    <name value="&#x1B;[23x名声" />
+    <desc value="征兵时，征兵量提升&#x1B;[2x50&#x1B;[0x％" />
+    <_desc value="征兵时，征兵量提升{0}％" />
+    <type value="5" />
+    <level value="2" />
+    <constant _0="50" />
+    <c_label _0="兵生产加" />
+  </skill>
+  <skill id="80">
+    <name value="&#x1B;[23x能吏" />
+    <desc value="枪、戟、弩等兵器生产量增加&#x1B;[2x50&#x1B;[0x％" />
+    <_desc value="枪、戟、弩等兵器生产量增加{0}％" />
+    <type value="5" />
+    <level value="2" />
+    <constant _0="50" />
+    <c_label _0="枪戟弩生产加" />
+  </skill>
+  <skill id="81">
+    <name value="&#x1B;[23x繁殖" />
+    <desc value="军马生产量增加&#x1B;[2x50&#x1B;[0x％" />
+    <_desc value="军马生产量增加{0}％" />
+    <type value="5" />
+    <level value="2" />
+    <constant _0="50" />
+    <c_label _0="马生产数量加" />
+  </skill>
+  <skill id="82">
+    <name value="&#x1B;[00x发明" />
+    <desc value="兵装、兵器生产时，生产周期减为原先的&#x1B;[2x50&#x1B;[0x%" />
+    <_desc value="兵装、兵器生产时，生产周期减为原先的{0}%" />
+    <type value="5" />
+    <level value="1" />
+    <constant _0="50" />
+    <c_label _0="攻具生产周期" />
+  </skill>
+  <skill id="83">
+    <name value="&#x1B;[00x造船" />
+    <desc value="舰船生产时，生产周期减为原先的&#x1B;[2x50&#x1B;[0x%" />
+    <_desc value="舰船生产时，生产周期减为原先的{0}%" />
+    <type value="5" />
+    <level value="1" />
+    <constant _0="50" />
+    <c_label _0="舰船生产周期" />
+  </skill>
+  <skill id="84">
+    <name value="&#x1B;[23x指导" />
+    <desc value="技巧研究费用为&#x1B;[2x50&#x1B;[0x%、研究经验和部队作战经验为&#x1B;[2x200&#x1B;[0x%" />
+    <_desc value="技巧研究费用为{0}%、研究经验和部队作战经验为{1}%" />
+    <type value="5" />
+    <level value="2" />
+    <constant _0="50" _1="200" />
+    <c_label _0="研究费用倍率" _1="研究作战经验加" />
+  </skill>
+  <skill id="85">
+    <name value="&#x1B;[00x眼力" />
+    <desc value="人材探索时，必定发现城市在野人才" />
+    <_desc value="人材探索时，必定发现城市在野人才" />
+    <type value="5" />
+    <level value="1" />
+  </skill>
+  <skill id="86">
+    <name value="&#x1B;[23x论客" />
+    <desc value="外交[同盟、停战、俘虏交换]时，&#x1B;[2x100&#x1B;[0x%概率强制舌战（上级&#x1B;[2x100&#x1B;[0x%超级&#x1B;[2x20&#x1B;[0x%）" />
+    <_desc value="外交[同盟、停战、俘虏交换]时，{0}%概率强制舌战（上级{1}%超级{2}%）" />
+    <type value="5" />
+    <level value="2" />
+    <constant _0="100" _1="100" _2="20" />
+    <c_label _0="初级强制舌战概率" _1="上级强制舌战概率" _2="超级强制舌战概率" />
+  </skill>
+  <skill id="87">
+    <name value="&#x1B;[19x积蓄" />
+    <desc value="所属都市每月金收入变为&#x1B;[1x1.5倍&#x1B;[0x" />
+    <_desc value="所属都市每月金收入变为&lt;1.5倍&gt;" />
+    <type value="6" />
+    <level value="3" />
+  </skill>
+  <skill id="88">
+    <name value="&#x1B;[19x劝农" />
+    <desc value="所属都市每季粮草收入变为&#x1B;[1x1.5倍&#x1B;[0x" />
+    <_desc value="所属都市每季粮草收入变为&lt;1.5倍&gt;" />
+    <type value="6" />
+    <level value="3" />
+  </skill>
+  <skill id="89">
+    <name value="&#x1B;[19x度支" />
+    <desc value="城市金收入改为每旬增加原每月金收入的&#x1B;[1x一半&#x1B;[0x" />
+    <_desc value="城市金收入改为每旬增加原每月金收入的&lt;一半&gt;" />
+    <type value="6" />
+    <level value="3" />
+  </skill>
+  <skill id="90">
+    <name value="&#x1B;[19x平准" />
+    <desc value="城市粮草收入改为每月增加原每季粮食收入的&#x1B;[1x一半&#x1B;[0x" />
+    <_desc value="城市粮草收入改为每月增加原每季粮食收入的&lt;一半&gt;" />
+    <type value="6" />
+    <level value="3" />
+  </skill>
+  <skill id="91">
+    <name value="&#x1B;[19x亲乌" />
+    <desc value="所属城市不出[乌丸]（雇佣军除外）；可招募雇佣兵" />
+    <_desc value="所属城市不出[乌丸]（雇佣军除外）；可招募雇佣兵" />
+    <type value="7" />
+    <level value="3" />
+  </skill>
+  <skill id="92">
+    <name value="&#x1B;[19x亲羌" />
+    <desc value="所属城市不出[羌]（雇佣军除外）；可招募雇佣兵" />
+    <_desc value="所属城市不出[羌]（雇佣军除外）；可招募雇佣兵" />
+    <type value="7" />
+    <level value="3" />
+  </skill>
+  <skill id="93">
+    <name value="&#x1B;[19x亲越" />
+    <desc value="所属城市不出[山越]（雇佣军除外）；可招募雇佣兵" />
+    <_desc value="所属城市不出[山越]（雇佣军除外）；可招募雇佣兵" />
+    <type value="7" />
+    <level value="3" />
+  </skill>
+  <skill id="94">
+    <name value="&#x1B;[19x亲蛮" />
+    <desc value="所属城市不出[南蛮]（雇佣军除外）；可招募雇佣兵" />
+    <_desc value="所属城市不出[南蛮]（雇佣军除外）；可招募雇佣兵" />
+    <type value="7" />
+    <level value="3" />
+  </skill>
+  <skill id="95">
+    <name value="&#x1B;[19x威压" />
+    <desc value="所属城市领地内不易出贼、异族（雇佣军除外）" />
+    <_desc value="所属城市领地内不易出贼、异族（雇佣军除外）" />
+    <type value="7" />
+    <level value="3" />
+    <constant _0="20" />
+    <c_label _0="降出贼阈值" />
+  </skill>
+  <skill id="96">
+    <name value="&#x1B;[19x仁政" />
+    <desc value="所属城市武将忠心不二" />
+    <_desc value="所属城市武将忠心不二" />
+    <type value="7" />
+    <level value="3" />
+  </skill>
+  <skill id="97">
+    <name value="&#x1B;[00x风水" />
+    <desc value="所属城市[疫病、灾害]减少" />
+    <_desc value="所属城市[疫病、灾害]减少" />
+    <type value="7" />
+    <level value="1" />
+  </skill>
+  <skill id="98">
+    <name value="&#x1B;[00x祈愿" />
+    <desc value="所属都市经常[丰收]" />
+    <_desc value="所属都市经常[丰收]" />
+    <type value="7" />
+    <level value="1" />
+  </skill>
+  <skill id="99">
+    <name value="&#x1B;[00x内助" />
+    <desc value="结婚后，夫妻双方五维均+&#x1B;[2x1&#x1B;[0x" />
+    <_desc value="结婚后，夫妻双方五维均+{0}" />
+    <type value="8" />
+    <level value="1" />
+    <constant _0="1" />
+    <c_label _0="五维增加" />
+  </skill>
+  <skill id="100">
+    <name value="&#x1B;[19x八卦" />
+    <desc value="&#x1B;[2x50&#x1B;[0x%的概率抵挡战法攻击" />
+    <_desc value="{0}%的概率抵挡战法攻击" />
+    <type value="2" />
+    <level value="3" />
+    <constant _0="50" />
+    <c_label _0="抵挡战法" />
+  </skill>
+  <skill id="101">
+    <name value="&#x1B;[00x窥探" />
+    <desc value="所在据点和部队的视野范围+&#x1B;[2x2&#x1B;[0x，使用[调查]计略成功率上升&#x1B;[2x10&#x1B;[0x%" />
+    <_desc value="所在据点和部队的视野范围+{0}，使用[调查]计略成功率上升{1}%" />
+    <type value="3" />
+    <level value="1" />
+    <constant _0="2" _1="10" />
+    <c_label _0="加视野" _1="调查成功率上升" />
+  </skill>
+  <skill id="102">
+    <name value="&#x1B;[23x内治" />
+    <desc value="势力内叛乱发生率为一般情况下的&#x1B;[2x10&#x1B;[0x%" />
+    <_desc value="势力内叛乱发生率为一般情况下的{0}%" />
+    <type value="5" />
+    <level value="2" />
+    <constant _0="10" />
+    <c_label _0="叛乱发生率" />
+  </skill>
+  <skill id="103">
+    <name value="&#x1B;[19x戍防" />
+    <desc value="所在城市免疫黄巾，突袭" />
+    <_desc value="所在城市免疫黄巾，突袭" />
+    <type value="7" />
+    <level value="3" />
+  </skill>
+  <skill id="104">
+    <name value="&#x1B;[23x韬略" />
+    <desc value="使用部队战术成功率上升&#x1B;[2x20&#x1B;[0x%，减少所受战术负面效果" />
+    <_desc value="使用部队战术成功率上升{0}%，减少所受战术负面效果" />
+    <type value="1" />
+    <level value="2" />
+    <constant _0="20" />
+    <c_label _0="加战术成功率" />
+  </skill>
+  <skill id="105">
+    <name value="&#x1B;[23x谋略" />
+    <desc value="使用部队妙计成功率上升&#x1B;[2x20&#x1B;[0x%，减少所受妙计负面效果" />
+    <_desc value="使用部队妙计成功率上升{0}%，减少所受妙计负面效果" />
+    <type value="1" />
+    <level value="2" />
+    <constant _0="20" />
+    <c_label _0="加妙计成功率" />
+  </skill>
+  <skill id="106">
+    <name value="&#x1B;[23x军略" />
+    <desc value="使用部队战略成功率上升&#x1B;[2x20&#x1B;[0x%，减少所受战略负面效果" />
+    <_desc value="使用部队战略成功率上升{0}%，减少所受战略负面效果" />
+    <type value="1" />
+    <level value="2" />
+    <constant _0="20" />
+    <c_label _0="加战略成功率" />
+  </skill>
+  <skill id="107">
+    <name value="&#x1B;[23x强募" />
+    <desc value="所在据点每月自动招募少量士兵" />
+    <_desc value="所在据点每月自动招募少量士兵" />
+    <type value="5" />
+    <level value="2" />
+    <constant _0="2" />
+    <c_label _0="月初自动募兵" />
+  </skill>
+  <skill id="108">
+    <name value="&#x1B;[23x蓄势" />
+    <desc value="战法气力消耗+&#x1B;[2x20&#x1B;[0x%，战法伤害+&#x1B;[2x20&#x1B;[0x%" />
+    <_desc value="战法气力消耗+{0}%，战法伤害+{1}%" />
+    <type value="1" />
+    <level value="2" />
+    <constant _0="20" _1="20" />
+    <c_label _0="气力消耗加" _1="加战法伤害" />
+  </skill>
+  <skill id="109">
+    <name value="&#x1B;[23x猛骑" />
+    <desc value="&#x1B;[1x骑兵战法&#x1B;[0x负伤率提高&#x1B;[2x20&#x1B;[0x%" />
+    <_desc value="&lt;骑兵战法&gt;负伤率提高{0}%" />
+    <type value="1" />
+    <level value="2" />
+    <constant _0="20" />
+    <c_label _0="骑战法致伤" />
+  </skill>
+  <skill id="110">
+    <name value="&#x1B;[23x猛卒" />
+    <desc value="&#x1B;[1x枪兵战法&#x1B;[0x与&#x1B;[1x戟兵战法&#x1B;[0x负伤率提高&#x1B;[2x20&#x1B;[0x%" />
+    <_desc value="&lt;枪兵战法&gt;与&lt;戟兵战法&gt;负伤率提高{0}%" />
+    <type value="1" />
+    <level value="2" />
+    <constant _0="20" />
+    <c_label _0="步战法致伤" />
+  </skill>
+  <skill id="111">
+    <name value="&#x1B;[23x严整" />
+    <desc value="部队辎重不会损失" />
+    <_desc value="部队辎重不会损失" />
+    <type value="0" />
+    <level value="2" />
+  </skill>
+  <skill id="112">
+    <name value="&#x1B;[23x辎粮" />
+    <desc value="部队兵粮消耗减少为&#x1B;[2x70&#x1B;[0x%" />
+    <_desc value="部队兵粮消耗减少为{0}%" />
+    <type value="0" />
+    <level value="2" />
+    <constant _0="70" />
+    <c_label _0="部队耗粮" />
+  </skill>
+  <skill id="113">
+    <name value="&#x1B;[23x山战" />
+    <desc value="&#x1B;[1x山地&#x1B;[0x行军无损伤、战法必暴击" />
+    <_desc value="&lt;山地&gt;行军无损伤、战法必暴击" />
+    <type value="0" />
+    <level value="2" />
+  </skill>
+  <skill id="114">
+    <name value="&#x1B;[23x背水" />
+    <desc value="&#x1B;[1x湿地&#x1B;[0x行军无损伤、战法必暴击" />
+    <_desc value="&lt;湿地&gt;行军无损伤、战法必暴击" />
+    <type value="0" />
+    <level value="2" />
+  </skill>
+  <skill id="115">
+    <name value="&#x1B;[23x清野" />
+    <desc value="内政设施被破坏时不会丢失资源" />
+    <_desc value="内政设施被破坏时不会丢失资源" />
+    <type value="5" />
+    <level value="2" />
+  </skill>
+  <skill id="116">
+    <name value="&#x1B;[19x拱戍" />
+    <desc value="在己方领土上作战时伤害提高&#x1B;[2x50&#x1B;[0x%，同时所受伤害减少&#x1B;[2x30&#x1B;[0x%" />
+    <_desc value="在己方领土上作战时伤害提高{0}%，同时所受伤害减少{1}%" />
+    <type value="1" />
+    <level value="3" />
+    <constant _0="50" _1="30" />
+    <c_label _0="领地攻击伤害倍率" _1="领地受击减伤" />
+  </skill>
+  <skill id="117">
+    <name value="&#x1B;[19x布阵" />
+    <desc value="防止被战法暴击；规避兵种相克带来的负面影响" />
+    <_desc value="防止被战法暴击；规避兵种相克带来的负面影响" />
+    <type value="2" />
+    <level value="3" />
+  </skill>
+  <skill id="118">
+    <name value="&#x1B;[23x要击" />
+    <desc value="对异常状态部队施展主动攻击伤害提高&#x1B;[2x50&#x1B;[0x%，提高伤害上限" />
+    <_desc value="对异常状态部队施展主动攻击伤害提高{0}%，提高伤害上限" />
+    <type value="1" />
+    <level value="2" />
+    <constant _0="50" />
+    <c_label _0="异常加伤" />
+  </skill>
+  <skill id="119">
+    <name value="&#x1B;[23x商才" />
+    <desc value="善于讨价还价；可以以较低价购买兵装兵器；投资收益增加&#x1B;[2x30&#x1B;[0x%" />
+    <_desc value="善于讨价还价；可以以较低价购买兵装兵器；投资收益增加{0}%" />
+    <type value="5" />
+    <level value="2" />
+    <constant _0="30" />
+    <c_label _0="交易量和交易效果上升" />
+  </skill>
+  <skill id="120">
+    <name value="&#x1B;[22x兵圣" />
+    <desc value="受到的物理伤害变为&#x1B;[2x50&#x1B;[0x%" />
+    <_desc value="受到的物理伤害变为{0}%" />
+    <type value="2" />
+    <level value="4" />
+    <constant _0="50" />
+    <c_label _0="物理减伤" />
+  </skill>
+  <skill id="121">
+    <name value="&#x1B;[22x兵神" />
+    <desc value="敌方战法成功率减少&#x1B;[2x50&#x1B;[0x%" />
+    <_desc value="敌方战法成功率减少{0}%" />
+    <type value="2" />
+    <level value="4" />
+    <constant _0="50" />
+    <c_label _0="减战法成功率" />
+  </skill>
+  <skill id="122">
+    <name value="&#x1B;[22x兵心" />
+    <desc value="对统率低于己者，施展战法必定成功" />
+    <_desc value="对统率低于己者，施展战法必定成功" />
+    <type value="1" />
+    <level value="4" />
+  </skill>
+  <skill id="123">
+    <name value="&#x1B;[22x战神" />
+    <desc value="攻击力较高时施展战法成功时必暴击；暴击伤害加&#x1B;[2x50&#x1B;[0x%，提高伤害上限" />
+    <_desc value="攻击力较高时施展战法成功时必暴击；暴击伤害加{0}%，提高伤害上限" />
+    <type value="1" />
+    <level value="4" />
+    <constant _0="50" />
+    <c_label _0="暴击伤害增加" />
+  </skill>
+  <skill id="124">
+    <name value="&#x1B;[19x战将" />
+    <desc value="对防御力比己方攻击力低的敌军，施展战法成功会心一击时必暴击" />
+    <_desc value="对防御力比己方攻击力低的敌军，施展战法成功会心一击时必暴击" />
+    <type value="1" />
+    <level value="3" />
+  </skill>
+  <skill id="125">
+    <name value="&#x1B;[19x巧变" />
+    <desc value="可无视地形限制施展战法" />
+    <_desc value="可无视地形限制施展战法" />
+    <type value="0" />
+    <level value="3" />
+  </skill>
+  <skill id="126">
+    <name value="&#x1B;[23x游侠" />
+    <desc value="己方兵力少于敌方部队&#x1B;[2x60&#x1B;[0x%时，施展战法成功时会心一击" />
+    <_desc value="己方兵力少于敌方部队{0}%时，施展战法成功时会心一击" />
+    <type value="1" />
+    <level value="2" />
+    <constant _0="60" />
+    <c_label _0="兵力比例" />
+  </skill>
+  <skill id="127">
+    <name value="&#x1B;[19x百战" />
+    <desc value="部队战法的消费气力为&#x1B;[2x33&#x1B;[0x%" />
+    <_desc value="部队战法的消费气力为{0}%" />
+    <type value="0" />
+    <level value="3" />
+    <constant _0="33" />
+    <c_label _0="战法耗气" />
+  </skill>
+  <skill id="128">
+    <name value="&#x1B;[23x狙击" />
+    <desc value="&#x1B;[1x弩兵战法&#x1B;[0x负伤率提高&#x1B;[2x20&#x1B;[0x%" />
+    <_desc value="&lt;弩兵战法&gt;负伤率提高{0}%" />
+    <type value="1" />
+    <level value="2" />
+    <constant _0="20" />
+    <c_label _0="弩战法致伤" />
+  </skill>
+  <skill id="129">
+    <name value="&#x1B;[23x神臂" />
+    <desc value="弩兵的射程增加&#x1B;[1x1&#x1B;[0x区格" />
+    <_desc value="弩兵的射程增加&lt;1&gt;区格" />
+    <type value="0" />
+    <level value="2" />
+  </skill>
+  <skill id="130">
+    <name value="&#x1B;[19x治军" />
+    <desc value="免疫物理攻击&#x1B;[1x眩晕&#x1B;[0x、&#x1B;[1x动摇&#x1B;[0x效果" />
+    <_desc value="免疫物理攻击&lt;眩晕&gt;、&lt;动摇&gt;效果" />
+    <type value="2" />
+    <level value="3" />
+  </skill>
+  <skill id="131">
+    <name value="&#x1B;[22x坚城" />
+    <desc value="守城时城防和士兵所受伤害减少&#x1B;[2x30&#x1B;[0x%" />
+    <_desc value="守城时城防和士兵所受伤害减少{0}%" />
+    <type value="2" />
+    <level value="4" />
+    <constant _0="30" />
+    <c_label _0="据点耐久士兵伤害" />
+  </skill>
+  <skill id="132">
+    <name value="&#x1B;[19x料敌" />
+    <desc value="敌方部队所施展部队计略成功率变为原来的&#x1B;[2x50&#x1B;[0x%" />
+    <_desc value="敌方部队所施展部队计略成功率变为原来的{0}%" />
+    <type value="3" />
+    <level value="3" />
+    <constant _0="50" />
+    <c_label _0="计略成功率" />
+  </skill>
+  <skill id="133">
+    <name value="&#x1B;[23x陷阵" />
+    <desc value="反击敌方施展的战法时，反击伤害提高&#x1B;[2x50&#x1B;[0x%" />
+    <_desc value="反击敌方施展的战法时，反击伤害提高{0}%" />
+    <type value="0" />
+    <level value="2" />
+    <constant _0="50" />
+    <c_label _0="加强反击" />
+  </skill>
+  <skill id="134">
+    <name value="&#x1B;[19x恫吓" />
+    <desc value="相邻武力小于自己的部队，若其武力小于&#x1B;[1x70&#x1B;[0x，则一定几率&#x1B;[1x动摇&#x1B;[0x" />
+    <_desc value="相邻武力小于自己的部队，若其武力小于&lt;70&gt;，则一定几率&lt;动摇&gt;" />
+    <type value="0" />
+    <level value="3" />
+  </skill>
+  <skill id="135">
+    <name value="&#x1B;[19x破竹" />
+    <desc value="击溃敌方部队时，周围敌方部队减少气力&#x1B;[2x20&#x1B;[0x点" />
+    <_desc value="击溃敌方部队时，周围敌方部队减少气力{0}点" />
+    <type value="0" />
+    <level value="3" />
+    <constant _0="20" />
+    <c_label _0="灭队范围减气" />
+  </skill>
+  <skill id="136">
+    <name value="&#x1B;[23x安民" />
+    <desc value="攻破敌方城也可保留可全部内政设施" />
+    <_desc value="攻破敌方城也可保留可全部内政设施" />
+    <type value="5" />
+    <level value="2" />
+  </skill>
+  <skill id="137">
+    <name value="&#x1B;[23x循吏" />
+    <desc value="内政设施的建设速度为&#x1B;[2x200&#x1B;[0x%" />
+    <_desc value="内政设施的建设速度为{0}%" />
+    <type value="5" />
+    <level value="2" />
+    <constant _0="200" />
+    <c_label _0="内政设施速度" />
+  </skill>
+  <skill id="138">
+    <name value="&#x1B;[00x贤哲" />
+    <desc value="所属势力每月增加&#x1B;[2x30&#x1B;[0x点技巧值" />
+    <_desc value="所属势力每月增加{0}点技巧值" />
+    <type value="5" />
+    <level value="1" />
+    <constant _0="30" />
+    <c_label _0="月初技巧增加" />
+  </skill>
+  <skill id="139">
+    <name value="&#x1B;[19x变法" />
+    <desc value="每旬行动力恢复量增加&#x1B;[2x20&#x1B;[0x点；谷仓和造币厂作用提升为&#x1B;[2x200&#x1B;[0x%" />
+    <_desc value="每旬行动力恢复量增加{0}点；谷仓和造币厂作用提升为{1}%" />
+    <type value="5" />
+    <level value="3" />
+    <constant _0="20" _1="200" />
+    <c_label _0="行动力恢复" _1="造币谷仓效果" />
+  </skill>
+  <skill id="140">
+    <name value="&#x1B;[23x法治" />
+    <desc value="所在城治安下降减少为&#x1B;[2x50&#x1B;[0x%" />
+    <_desc value="所在城治安下降减少为{0}%" />
+    <type value="5" />
+    <level value="2" />
+    <constant _0="50" />
+    <c_label _0="治安下降倍率" />
+  </skill>
+  <skill id="141">
+    <name value="&#x1B;[19x后勤" />
+    <desc value="军队耗费军粮由据点供给&#x1B;[2x50&#x1B;[0x%；向在城塞周围的部队补充兵力" />
+    <_desc value="军队耗费军粮由据点供给{0}%；向在城塞周围的部队补充兵力" />
+    <type value="4" />
+    <level value="3" />
+    <constant _0="50" />
+    <c_label _0="补给倍率" />
+  </skill>
+  <skill id="142">
+    <name value="&#x1B;[23x亲和" />
+    <desc value="实行亲善所能提升的友好度&#x1B;[1x加倍&#x1B;[0x" />
+    <_desc value="实行亲善所能提升的友好度&lt;加倍&gt;" />
+    <type value="5" />
+    <level value="2" />
+  </skill>
+  <skill id="143">
+    <name value="&#x1B;[23x圣人" />
+    <desc value="登用无归属武将时必定成功" />
+    <_desc value="登用无归属武将时必定成功" />
+    <type value="5" />
+    <level value="2" />
+  </skill>
+  <skill id="144">
+    <name value="&#x1B;[19x运筹" />
+    <desc value="每回合限&#x1B;[1x1&#x1B;[0x次，计策成功后，则&#x1B;[2x50&#x1B;[0x%概率可再次行动" />
+    <_desc value="每回合限&lt;1&gt;次，计策成功后，则{0}%概率可再次行动" />
+    <type value="0" />
+    <level value="3" />
+    <constant _0="50" />
+    <c_label _0="触发几率" />
+  </skill>
+  <skill id="145">
+    <name value="&#x1B;[19x激励" />
+    <desc value="每回合限&#x1B;[1x1&#x1B;[0x次，战法成功后，则&#x1B;[2x50&#x1B;[0x%概率可再次行动" />
+    <_desc value="每回合限&lt;1&gt;次，战法成功后，则{0}%概率可再次行动" />
+    <type value="0" />
+    <level value="3" />
+    <constant _0="50" />
+    <c_label _0="触发几率" />
+  </skill>
+  <skill id="146">
+    <name value="&#x1B;[23x伯乐" />
+    <desc value="月初有&#x1B;[2x30&#x1B;[0x%概率推荐相性相近的武将" />
+    <_desc value="月初有{0}%概率推荐相性相近的武将" />
+    <type value="5" />
+    <level value="2" />
+    <constant _0="30" />
+    <c_label _0="触发几率" />
+  </skill>
+  <skill id="147">
+    <name value="&#x1B;[23x清谈" />
+    <desc value="可对所属城市的无归属武将进行&#x1B;[1x清谈登庸&#x1B;[0x" />
+    <_desc value="可对所属城市的无归属武将进行&lt;清谈登庸&gt;" />
+    <type value="5" />
+    <level value="2" />
+  </skill>
+  <skill id="148">
+    <name value="&#x1B;[19x军魂" />
+    <desc value="部队统率光环带来的各种加成效果倍率为&#x1B;[2x200&#x1B;[0x%" />
+    <_desc value="部队统率光环带来的各种加成效果倍率为{0}%" />
+    <type value="0" />
+    <level value="3" />
+    <constant _0="200" />
+    <c_label _0="光环倍率" />
+  </skill>
+  <skill id="149">
+    <name value="&#x1B;[22x武干" />
+    <desc value="未达到基础光环要求的主将获得基础光环；否则光环范围增加一格" />
+    <_desc value="未达到基础光环要求的主将获得基础光环；否则光环范围增加一格" />
+    <type value="0" />
+    <level value="4" />
+  </skill>
+  <skill id="150">
+    <name value="&#x1B;[23x摧锋" />
+    <desc value="枪兵战法破防&#x1B;[2x40&#x1B;[0x%" />
+    <_desc value="枪兵战法破防{0}%" />
+    <type value="1" />
+    <level value="2" />
+    <constant _0="40" />
+    <c_label _0="破甲比例" />
+  </skill>
+  <skill id="151">
+    <name value="&#x1B;[19x重甲" />
+    <desc value="戟兵防御+&#x1B;[2x30&#x1B;[0x点、&#x1B;[2x50&#x1B;[0x%概率抵挡弩兵普攻、移动-&#x1B;[2x4&#x1B;[0x点" />
+    <_desc value="戟兵防御+{0}点、{1}%概率抵挡弩兵普攻、移动-{2}点" />
+    <type value="2" />
+    <level value="3" />
+    <constant _0="30" _1="50" _2="4" />
+    <c_label _0="防御增加" _1="弓箭格挡率" _2="移动减少" />
+  </skill>
+  <skill id="152">
+    <name value="&#x1B;[23x轻甲" />
+    <desc value="弩兵近战攻防提高&#x1B;[2x25&#x1B;[0x%" />
+    <_desc value="弩兵近战攻防提高{0}%" />
+    <type value="2" />
+    <level value="2" />
+    <constant _0="25" />
+    <c_label _0="近战攻防" />
+  </skill>
+  <skill id="153">
+    <name value="&#x1B;[23x掠阵" />
+    <desc value="骑兵对途径部队造成&#x1B;[2x20&#x1B;[0x%伤害" />
+    <_desc value="骑兵对途径部队造成{0}%伤害" />
+    <type value="1" />
+    <level value="2" />
+    <constant _0="20" />
+    <c_label _0="伤害系数" />
+  </skill>
+  <skill id="154">
+    <name value="&#x1B;[23x重器" />
+    <desc value="兵器防御力提高&#x1B;[2x40&#x1B;[0x%" />
+    <_desc value="兵器防御力提高{0}%" />
+    <type value="2" />
+    <level value="2" />
+    <constant _0="40" />
+    <c_label _0="防御力百分比" />
+  </skill>
+  <skill id="155">
+    <name value="&#x1B;[23x水师" />
+    <desc value="水军减伤&#x1B;[2x30&#x1B;[0x%；不受水流影响" />
+    <_desc value="水军减伤{0}%；不受水流影响" />
+    <type value="2" />
+    <level value="2" />
+    <constant _0="30" />
+    <c_label _0="减伤" />
+  </skill>
+  <skill id="156">
+    <name value="&#x1B;[00x调练" />
+    <desc value="训练的效果变为&#x1B;[2x150&#x1B;[0x%" />
+    <_desc value="训练的效果变为{0}%" />
+    <type value="5" />
+    <level value="1" />
+    <constant _0="150" />
+    <c_label _0="训练效果提升" />
+  </skill>
+  <skill id="157">
+    <name value="&#x1B;[00x巡查" />
+    <desc value="巡查的效果变为&#x1B;[2x150&#x1B;[0x%" />
+    <_desc value="巡查的效果变为{0}%" />
+    <type value="5" />
+    <level value="1" />
+    <constant _0="150" />
+    <c_label _0="巡查效果提升" />
+  </skill>
+  <skill id="158">
+    <name value="&#x1B;[23x劫财" />
+    <desc value="攻击部队时，截取其&#x1B;[2x3&#x1B;[0x%金钱" />
+    <_desc value="攻击部队时，截取其{0}%金钱" />
+    <type value="1" />
+    <level value="2" />
+    <constant _0="3" />
+    <c_label _0="攻击吸金" />
+  </skill>
+  <skill id="159">
+    <name value="&#x1B;[23x截粮" />
+    <desc value="攻击部队时，截取其&#x1B;[2x3&#x1B;[0x%粮食" />
+    <_desc value="攻击部队时，截取其{0}%粮食" />
+    <type value="1" />
+    <level value="2" />
+    <constant _0="3" />
+    <c_label _0="攻击吸粮" />
+  </skill>
+  <skill id="160">
+    <name value="&#x1B;[19x育民" />
+    <desc value="所属都市人口增长速度增加&#x1B;[2x50&#x1B;[0x%" />
+    <_desc value="所属都市人口增长速度增加{0}%" />
+    <type value="5" />
+    <level value="3" />
+    <constant _0="50" />
+    <c_label _0="加人口增长率" />
+  </skill>
+  <skill id="161">
+    <name value="&#x1B;[23x医者" />
+    <desc value="瘟疫时士兵死亡率变为&#x1B;[2x25&#x1B;[0x%；治疗城市和部队中的武将伤病" />
+    <_desc value="瘟疫时士兵死亡率变为{0}%；治疗城市和部队中的武将伤病" />
+    <type value="5" />
+    <level value="2" />
+    <constant _0="25" />
+    <c_label _0="疫病伤亡倍率" />
+  </skill>
+  <skill id="162">
+    <name value="&#x1B;[19x扰敌" />
+    <desc value="相邻智力小于自己的部队，若其智力小于&#x1B;[1x70&#x1B;[0x，则一定几率&#x1B;[1x动摇&#x1B;[0x" />
+    <_desc value="相邻智力小于自己的部队，若其智力小于&lt;70&gt;，则一定几率&lt;动摇&gt;" />
+    <type value="0" />
+    <level value="3" />
+  </skill>
+  <skill id="163">
+    <name value="&#x1B;[23x统兵" />
+    <desc value="带兵数增加&#x1B;[2x3000&#x1B;[0x" />
+    <_desc value="带兵数增加{0}" />
+    <type value="4" />
+    <level value="2" />
+    <constant _0="3000" />
+    <c_label _0="带兵数增加" />
+  </skill>
+  <skill id="164">
+    <name value="&#x1B;[23x避火" />
+    <desc value="免疫火伤害（与&#x1B;[1x藤甲&#x1B;[0x同队则无效）" />
+    <_desc value="免疫火伤害（与&lt;藤甲&gt;同队则无效）" />
+    <type value="4" />
+    <level value="2" />
+  </skill>
+  <skill id="165">
+    <name value="&#x1B;[19x督战" />
+    <desc value="对士气比我方低的部队施展普攻或战法成功时必暴击" />
+    <_desc value="对士气比我方低的部队施展普攻或战法成功时必暴击" />
+    <type value="1" />
+    <level value="3" />
+  </skill>
+  <skill id="166">
+    <name value="&#x1B;[23x破军" />
+    <desc value="攻击敌方部队时，破防&#x1B;[2x25&#x1B;[0x%" />
+    <_desc value="攻击敌方部队时，破防{0}%" />
+    <type value="1" />
+    <level value="2" />
+    <constant _0="25" />
+    <c_label _0="破甲比例" />
+  </skill>
+  <skill id="167">
+    <name value="&#x1B;[23x斩将" />
+    <desc value="&#x1B;[2x2&#x1B;[0x%概率斩杀相邻异常状态敌军的主将" />
+    <_desc value="{0}%概率斩杀相邻异常状态敌军的主将" />
+    <type value="1" />
+    <level value="2" />
+    <constant _0="2" />
+    <c_label _0="斩杀几率" />
+  </skill>
+  <skill id="168">
+    <name value="&#x1B;[23x毁坏" />
+    <desc value="&#x1B;[2x15&#x1B;[0x%概率摧毁相邻敌军的攻城器械" />
+    <_desc value="{0}%概率摧毁相邻敌军的攻城器械" />
+    <type value="0" />
+    <level value="2" />
+    <constant _0="15" />
+    <c_label _0="摧毁率" />
+  </skill>
+  <skill id="169">
+    <name value="&#x1B;[19x击虚" />
+    <desc value="击破敌军时，其相邻的同势力部队&#x1B;[2x33&#x1B;[0x%概率&#x1B;[1x动摇&#x1B;[0x" />
+    <_desc value="击破敌军时，其相邻的同势力部队{0}%概率&lt;动摇&gt;" />
+    <type value="1" />
+    <level value="3" />
+    <constant _0="33" />
+    <c_label _0="混乱几率" />
+  </skill>
+  <skill id="170">
+    <name value="&#x1B;[19x利刃" />
+    <desc value="枪兵暴击提高伤害&#x1B;[2x20&#x1B;[0x%" />
+    <_desc value="枪兵暴击提高伤害{0}%" />
+    <type value="1" />
+    <level value="3" />
+    <constant _0="20" />
+    <c_label _0="暴击伤害提高" />
+  </skill>
+  <skill id="171">
+    <name value="&#x1B;[19x勾镰" />
+    <desc value="戟兵暴击伤害提高&#x1B;[2x20&#x1B;[0x%" />
+    <_desc value="戟兵暴击伤害提高{0}%" />
+    <type value="1" />
+    <level value="3" />
+    <constant _0="20" />
+    <c_label _0="暴击伤害提高" />
+  </skill>
+  <skill id="172">
+    <name value="&#x1B;[19x强弓" />
+    <desc value="弩兵暴击伤害提高&#x1B;[2x20&#x1B;[0x%" />
+    <_desc value="弩兵暴击伤害提高{0}%" />
+    <type value="1" />
+    <level value="3" />
+    <constant _0="20" />
+    <c_label _0="暴击伤害提高" />
+  </skill>
+  <skill id="173">
+    <name value="&#x1B;[19x精骑" />
+    <desc value="骑兵暴击伤害提高&#x1B;[2x20&#x1B;[0x%" />
+    <_desc value="骑兵暴击伤害提高{0}%" />
+    <type value="1" />
+    <level value="3" />
+    <constant _0="20" />
+    <c_label _0="暴击伤害提高" />
+  </skill>
+  <skill id="174">
+    <name value="&#x1B;[19x匠魂" />
+    <desc value="兵器暴击伤害提高&#x1B;[2x20&#x1B;[0x%" />
+    <_desc value="兵器暴击伤害提高{0}%" />
+    <type value="1" />
+    <level value="3" />
+    <constant _0="20" />
+    <c_label _0="暴击伤害提高" />
+  </skill>
+  <skill id="175">
+    <name value="&#x1B;[19x撞角" />
+    <desc value="水军暴击伤害提高&#x1B;[2x20&#x1B;[0x%" />
+    <_desc value="水军暴击伤害提高{0}%" />
+    <type value="1" />
+    <level value="3" />
+    <constant _0="20" />
+    <c_label _0="暴击伤害提高" />
+  </skill>
+  <skill id="176">
+    <name value="&#x1B;[19x枪锋" />
+    <desc value="枪兵攻防提高&#x1B;[2x10&#x1B;[0x%" />
+    <_desc value="枪兵攻防提高{0}%" />
+    <type value="0" />
+    <level value="3" />
+    <constant _0="10" />
+    <c_label _0="攻防提高" />
+  </skill>
+  <skill id="177">
+    <name value="&#x1B;[23x枪速" />
+    <desc value="枪兵移动增加&#x1B;[2x20&#x1B;[0x%" />
+    <_desc value="枪兵移动增加{0}%" />
+    <type value="0" />
+    <level value="2" />
+    <constant _0="20" />
+    <c_label _0="移动增加" />
+  </skill>
+  <skill id="178">
+    <name value="&#x1B;[19x戟刃" />
+    <desc value="戟兵攻防提高&#x1B;[2x10&#x1B;[0x%" />
+    <_desc value="戟兵攻防提高{0}%" />
+    <type value="0" />
+    <level value="3" />
+    <constant _0="10" />
+    <c_label _0="攻防提高" />
+  </skill>
+  <skill id="179">
+    <name value="&#x1B;[23x戟舞" />
+    <desc value="戟兵移动增加&#x1B;[2x20&#x1B;[0x%" />
+    <_desc value="戟兵移动增加{0}%" />
+    <type value="0" />
+    <level value="2" />
+    <constant _0="20" />
+    <c_label _0="移动增加" />
+  </skill>
+  <skill id="180">
+    <name value="&#x1B;[19x箭芒" />
+    <desc value="弩兵攻防提高&#x1B;[2x10&#x1B;[0x%" />
+    <_desc value="弩兵攻防提高{0}%" />
+    <type value="0" />
+    <level value="3" />
+    <constant _0="10" />
+    <c_label _0="攻防提高" />
+  </skill>
+  <skill id="181">
+    <name value="&#x1B;[23x箭痕" />
+    <desc value="弩兵移动增加&#x1B;[2x20&#x1B;[0x%" />
+    <_desc value="弩兵移动增加{0}%" />
+    <type value="0" />
+    <level value="2" />
+    <constant _0="20" />
+    <c_label _0="移动增加" />
+  </skill>
+  <skill id="182">
+    <name value="&#x1B;[19x铁骑" />
+    <desc value="骑兵攻防提高&#x1B;[2x10&#x1B;[0x%" />
+    <_desc value="骑兵攻防提高{0}%" />
+    <type value="0" />
+    <level value="3" />
+    <constant _0="10" />
+    <c_label _0="攻防提高" />
+  </skill>
+  <skill id="183">
+    <name value="&#x1B;[19x能工" />
+    <desc value="兵器攻防提高&#x1B;[2x10&#x1B;[0x%" />
+    <_desc value="兵器攻防提高{0}%" />
+    <type value="0" />
+    <level value="3" />
+    <constant _0="10" />
+    <c_label _0="攻防提高" />
+  </skill>
+  <skill id="184">
+    <name value="&#x1B;[19x巧匠" />
+    <desc value="所属每月增加&#x1B;[2x200&#x1B;[0x数量的枪、戟、弩" />
+    <_desc value="所属每月增加{0}数量的枪、戟、弩" />
+    <type value="5" />
+    <level value="3" />
+    <constant _0="200" />
+    <c_label _0="增加数" />
+  </skill>
+  <skill id="185">
+    <name value="&#x1B;[19x摧城" />
+    <desc value="对统率低于己者，施展兵器战法必成功" />
+    <_desc value="对统率低于己者，施展兵器战法必成功" />
+    <type value="1" />
+    <level value="3" />
+  </skill>
+  <skill id="186">
+    <name value="&#x1B;[19x横江" />
+    <desc value="对统率低于己者，施展水军战法必成功" />
+    <_desc value="对统率低于己者，施展水军战法必成功" />
+    <type value="1" />
+    <level value="3" />
+  </skill>
+  <skill id="187">
+    <name value="&#x1B;[19x披坚" />
+    <desc value="对统率低于己者，施展戟兵战法必成功" />
+    <_desc value="对统率低于己者，施展戟兵战法必成功" />
+    <type value="1" />
+    <level value="3" />
+  </skill>
+  <skill id="188">
+    <name value="&#x1B;[19x执锐" />
+    <desc value="对统率低于己者，施展枪兵战法必成功" />
+    <_desc value="对统率低于己者，施展枪兵战法必成功" />
+    <type value="1" />
+    <level value="3" />
+  </skill>
+  <skill id="189">
+    <name value="&#x1B;[19x灭地" />
+    <desc value="对统率低于己者，施展弩兵战法必成功" />
+    <_desc value="对统率低于己者，施展弩兵战法必成功" />
+    <type value="1" />
+    <level value="3" />
+  </skill>
+  <skill id="190">
+    <name value="&#x1B;[19x践踏" />
+    <desc value="对统率低于己者，施展骑兵战法必成功" />
+    <_desc value="对统率低于己者，施展骑兵战法必成功" />
+    <type value="1" />
+    <level value="3" />
+  </skill>
+  <skill id="191">
+    <name value="&#x1B;[23x善枪" />
+    <desc value="枪兵部队施展枪兵战法耗气减少&#x1B;[2x20&#x1B;[0x%" />
+    <_desc value="枪兵部队施展枪兵战法耗气减少{0}%" />
+    <type value="1" />
+    <level value="2" />
+    <constant _0="20" />
+    <c_label _0="减少耗气" />
+  </skill>
+  <skill id="192">
+    <name value="&#x1B;[23x善戟" />
+    <desc value="戟兵部队施展戟兵战法耗气减少&#x1B;[2x20&#x1B;[0x%" />
+    <_desc value="戟兵部队施展戟兵战法耗气减少{0}%" />
+    <type value="1" />
+    <level value="2" />
+    <constant _0="20" />
+    <c_label _0="减少耗气" />
+  </skill>
+  <skill id="193">
+    <name value="&#x1B;[23x善射" />
+    <desc value="弩兵部队施展弩兵战法耗气减少&#x1B;[2x20&#x1B;[0x%" />
+    <_desc value="弩兵部队施展弩兵战法耗气减少{0}%" />
+    <type value="1" />
+    <level value="2" />
+    <constant _0="20" />
+    <c_label _0="减少耗气" />
+  </skill>
+  <skill id="194">
+    <name value="&#x1B;[23x善骑" />
+    <desc value="骑兵部队施展骑兵战法耗气减少&#x1B;[2x20&#x1B;[0x%" />
+    <_desc value="骑兵部队施展骑兵战法耗气减少{0}%" />
+    <type value="1" />
+    <level value="2" />
+    <constant _0="20" />
+    <c_label _0="减少耗气" />
+  </skill>
+  <skill id="195">
+    <name value="&#x1B;[23x善工" />
+    <desc value="兵器部队施展兵器战法耗气减少&#x1B;[2x20&#x1B;[0x%" />
+    <_desc value="兵器部队施展兵器战法耗气减少{0}%" />
+    <type value="1" />
+    <level value="2" />
+    <constant _0="20" />
+    <c_label _0="减少耗气" />
+  </skill>
+  <skill id="196">
+    <name value="&#x1B;[23x善舟" />
+    <desc value="水军部队施展水军战法耗气减少&#x1B;[2x20&#x1B;[0x%" />
+    <_desc value="水军部队施展水军战法耗气减少{0}%" />
+    <type value="1" />
+    <level value="2" />
+    <constant _0="20" />
+    <c_label _0="减少耗气" />
+  </skill>
+  <skill id="197">
+    <name value="&#x1B;[19x逆势" />
+    <desc value="陆军统率光环带来的各种加成效果提升&#x1B;[2x50&#x1B;[0x%" />
+    <_desc value="陆军统率光环带来的各种加成效果提升{0}%" />
+    <type value="0" />
+    <level value="3" />
+    <constant _0="50" />
+    <c_label _0="提升值" />
+  </skill>
+  <skill id="198">
+    <name value="&#x1B;[23x重镇" />
+    <desc value="所属前线城市每月治安不会低于&#x1B;[2x90&#x1B;[0x" />
+    <_desc value="所属前线城市每月治安不会低于{0}" />
+    <type value="5" />
+    <level value="2" />
+    <constant _0="90" />
+    <c_label _0="治安下限" />
+  </skill>
+  <skill id="199">
+    <name value="&#x1B;[22x严防" />
+    <desc value="所属据点士兵减伤&#x1B;[2x20&#x1B;[0x%，耐久度回复增加&#x1B;[2x100&#x1B;[0x%" />
+    <_desc value="所属据点士兵减伤{0}%，耐久度回复增加{1}%" />
+    <type value="5" />
+    <level value="4" />
+    <constant _0="20" _1="100" />
+    <c_label _0="士兵减伤" _1="耐久回复增加" />
+  </skill>
+  <skill id="200">
+    <name value="&#x1B;[23x纵火" />
+    <desc value="每回合相邻敌军&#x1B;[2x20&#x1B;[0x%概率起火" />
+    <_desc value="每回合相邻敌军{0}%概率起火" />
+    <type value="3" />
+    <level value="2" />
+    <constant _0="20" />
+    <c_label _0="起火概率" />
+  </skill>
+  <skill id="201">
+    <name value="&#x1B;[19x苦肉" />
+    <desc value="每回合若自部队有武将受伤，则相邻敌部队&#x1B;[2x33&#x1B;[0x%概率混乱" />
+    <_desc value="每回合若自部队有武将受伤，则相邻敌部队{0}%概率混乱" />
+    <type value="4" />
+    <level value="3" />
+    <constant _0="33" />
+    <c_label _0="混乱概率" />
+  </skill>
+  <skill id="202">
+    <name value="&#x1B;[23x反击" />
+    <desc value="被击破时，&#x1B;[2x75&#x1B;[0x%概率使敌将受伤" />
+    <_desc value="被击破时，{0}%概率使敌将受伤" />
+    <type value="0" />
+    <level value="2" />
+    <constant _0="75" />
+    <c_label _0="致伤率" />
+  </skill>
+  <skill id="203">
+    <name value="&#x1B;[19x伪退" />
+    <desc value="被击破时，必使敌军&#x1B;[1x动摇&#x1B;[0x&#x1B;[2x2&#x1B;[0x回合" />
+    <_desc value="被击破时，必使敌军&lt;动摇&gt;{0}回合" />
+    <type value="0" />
+    <level value="3" />
+    <constant _0="2" />
+    <c_label _0="动摇回合数" />
+  </skill>
+  <skill id="204">
+    <name value="&#x1B;[23x魅惑" />
+    <desc value="每回合相邻的全男性敌部队&#x1B;[2x50&#x1B;[0x%概率减少&#x1B;[2x20&#x1B;[0x气力" />
+    <_desc value="每回合相邻的全男性敌部队{0}%概率减少{1}气力" />
+    <type value="3" />
+    <level value="2" />
+    <constant _0="50" _1="20" />
+    <c_label _0="触发几率" _1="减少气力" />
+  </skill>
+  <skill id="205">
+    <name value="&#x1B;[23x收拢" />
+    <desc value="2格范围内有敌军被部队击破时，收拢敌军部分兵力" />
+    <_desc value="2格范围内有敌军被部队击破时，收拢敌军部分兵力" />
+    <type value="0" />
+    <level value="2" />
+  </skill>
+  <skill id="206">
+    <name value="&#x1B;[22x激昂" />
+    <desc value="击破敌部队后回复气力&#x1B;[2x40&#x1B;[0x点" />
+    <_desc value="击破敌部队后回复气力{0}点" />
+    <type value="1" />
+    <level value="4" />
+    <constant _0="40" />
+    <c_label _0="回复气力" />
+  </skill>
+  <skill id="207">
+    <name value="&#x1B;[19x引燃" />
+    <desc value="击破敌军时，其&#x1B;[2x2&#x1B;[0x格范围内的敌军起火" />
+    <_desc value="击破敌军时，其{0}格范围内的敌军起火" />
+    <type value="1" />
+    <level value="3" />
+    <constant _0="2" />
+    <c_label _0="引燃范围" />
+  </skill>
+  <skill id="208">
+    <name value="&#x1B;[19x强击" />
+    <desc value="部队暴击伤害提高&#x1B;[2x20&#x1B;[0x%" />
+    <_desc value="部队暴击伤害提高{0}%" />
+    <type value="1" />
+    <level value="3" />
+    <constant _0="20" />
+    <c_label _0="暴击伤害增加" />
+  </skill>
+  <skill id="209">
+    <name value="&#x1B;[23x整顿" />
+    <desc value="所属据点不会被流言" />
+    <_desc value="所属据点不会被流言" />
+    <type value="3" />
+    <level value="2" />
+  </skill>
+  <skill id="210">
+    <name value="&#x1B;[23x客逆" />
+    <desc value="部队攻防在敌方领地提升&#x1B;[2x10&#x1B;[0x%，在己方领地降低&#x1B;[2x10&#x1B;[0x%" />
+    <_desc value="部队攻防在敌方领地提升{0}%，在己方领地降低{0}%" />
+    <type value="0" />
+    <level value="2" />
+    <constant _0="10" _1="10" />
+    <c_label _0="敌方领地提升值" _1="敌方领地减少值" />
+  </skill>
+  <skill id="211">
+    <name value="&#x1B;[23x安抚" />
+    <desc value="每回合所属城池增加魅力*&#x1B;[2x10&#x1B;[0x的人口" />
+    <_desc value="每回合所属城池增加魅力*{0}的人口" />
+    <type value="5" />
+    <level value="2" />
+    <constant _0="10" />
+    <c_label _0="增加倍数" />
+  </skill>
+  <skill id="212">
+    <name value="&#x1B;[19x护驾" />
+    <desc value="相邻同势力且官阶更高的部队受到伤害时，为其分担&#x1B;[2x40&#x1B;[0x%伤害" />
+    <_desc value="相邻同势力且官阶更高的部队受到伤害时，为其分担{0}%伤害" />
+    <type value="2" />
+    <level value="3" />
+    <constant _0="40" />
+    <c_label _0="分担伤害" />
+  </skill>
+  <skill id="213">
+    <name value="&#x1B;[23x复归" />
+    <desc value="2格范围内有己方非运输部队被击破时，收拢我军部分兵力" />
+    <_desc value="2格范围内有己方非运输部队被击破时，收拢我军部分兵力" />
+    <type value="0" />
+    <level value="2" />
+  </skill>
+  <skill id="214">
+    <name value="&#x1B;[19x幻术" />
+    <desc value="相邻2格智力低于已方的敌部队&#x1B;[2x75&#x1B;[0x%概率率下降气力&#x1B;[2x10&#x1B;[0x" />
+    <_desc value="相邻2格智力低于已方的敌部队{0}%概率率下降气力{1}" />
+    <type value="3" />
+    <level value="3" />
+    <constant _0="75" _1="10" />
+    <c_label _0="触发几率" _1="下降气力" />
+  </skill>
+  <skill id="215">
+    <name value="&#x1B;[19x幕帘" />
+    <desc value="每有1只相邻友军时，部队防御力增加&#x1B;[2x10&#x1B;[0x点" />
+    <_desc value="每有1只相邻友军时，部队防御力增加{0}点" />
+    <type value="2" />
+    <level value="3" />
+    <constant _0="10" />
+    <c_label _0="增加数值" />
+  </skill>
+  <skill id="216">
+    <name value="&#x1B;[22x阵势" />
+    <desc value="每有1只相邻友军时，部队攻击力增加&#x1B;[2x10&#x1B;[0x点" />
+    <_desc value="每有1只相邻友军时，部队攻击力增加{0}点" />
+    <type value="1" />
+    <level value="4" />
+    <constant _0="10" />
+    <c_label _0="增加数值" />
+  </skill>
+  <skill id="217">
+    <name value="&#x1B;[19x良将" />
+    <desc value="为主将时，部队攻守增加&#x1B;[2x10&#x1B;[0x点；为副将时，部队攻守增加&#x1B;[2x5&#x1B;[0x点" />
+    <_desc value="为主将时，部队攻守增加{0}点；为副将时，部队攻守增加{1}点" />
+    <type value="0" />
+    <level value="3" />
+    <constant _0="10" _1="5" />
+    <c_label _0="主将增加数值" _1="副将增加数值" />
+  </skill>
+  <skill id="218">
+    <name value="&#x1B;[23x符道" />
+    <desc value="部队行动结束时，&#x1B;[2x30&#x1B;[0x%概率治愈&#x1B;[1x最低500，最高20%&#x1B;[0x的伤兵" />
+    <_desc value="部队行动结束时，{0}%概率治愈&lt;最低500，最高20%&gt;的伤兵" />
+    <type value="4" />
+    <level value="2" />
+    <constant _0="30" />
+    <c_label _0="触发几率" />
+  </skill>
+  <skill id="219">
+    <name value="&#x1B;[19x监牢" />
+    <desc value="所在城池俘虏不易逃跑" />
+    <_desc value="所在城池俘虏不易逃跑" />
+    <type value="5" />
+    <level value="3" />
+    <constant _0="20" />
+    <c_label _0="减少几率" />
+  </skill>
+  <skill id="220">
+    <name value="&#x1B;[19x治县" />
+    <desc value="被任命为县长时，所辖县城金粮收入提高&#x1B;[2x10&#x1B;[0x%" />
+    <_desc value="被任命为县长时，所辖县城金粮收入提高{0}%" />
+    <type value="5" />
+    <level value="3" />
+    <constant _0="10" />
+    <c_label _0="增加比例" />
+  </skill>
+  <skill id="221">
+    <name value="&#x1B;[23x轻狂" />
+    <desc value="若部队气力大于&#x1B;[2x50&#x1B;[0x，则攻击力+&#x1B;[2x10&#x1B;[0x，反之攻击力-&#x1B;[2x10&#x1B;[0x" />
+    <_desc value="若部队气力大于{0}，则攻击力+{1}，反之攻击力-{2}" />
+    <type value="0" />
+    <level value="2" />
+    <constant _0="50" _1="10" _2="10" />
+    <c_label _0="大于数值" _1="攻击加成" _2="攻击衰减" />
+  </skill>
+  <skill id="222">
+    <name value="&#x1B;[19x点兵" />
+    <desc value="带兵数增加&#x1B;[2x5000&#x1B;[0x" />
+    <_desc value="带兵数增加{0}" />
+    <type value="4" />
+    <level value="3" />
+    <constant _0="5000" />
+    <c_label _0="带兵数增加" />
+  </skill>
+  <skill id="223">
+    <name value="&#x1B;[19x重臣" />
+    <desc value="每有&#x1B;[2x1000&#x1B;[0x功绩，带兵数增加&#x1B;[2x100&#x1B;[0x" />
+    <_desc value="每有{0}功绩，带兵数增加{1}" />
+    <type value="4" />
+    <level value="3" />
+    <constant _0="1000" _1="100" />
+    <c_label _0="功绩数" _1="增加数" />
+  </skill>
+  <skill id="224">
+    <name value="&#x1B;[23x毁粮" />
+    <desc value="相邻&#x1B;[1x2&#x1B;[0x格敌部队每回合随机减少&#x1B;[1x50~200&#x1B;[0x兵粮" />
+    <_desc value="相邻&lt;2&gt;格敌部队每回合随机减少&lt;50~200&gt;兵粮" />
+    <type value="3" />
+    <level value="2" />
+  </skill>
+  <skill id="225">
+    <name value="&#x1B;[19x列阵" />
+    <desc value="部队被攻击时，视为正面受到攻击（优先级大于破阵）" />
+    <_desc value="部队被攻击时，视为正面受到攻击（优先级大于破阵）" />
+    <type value="2" />
+    <level value="3" />
+  </skill>
+  <skill id="226">
+    <name value="&#x1B;[19x破阵" />
+    <desc value="部队攻击时，视为攻击其背面" />
+    <_desc value="部队攻击时，视为攻击其背面" />
+    <type value="1" />
+    <level value="3" />
+  </skill>
+  <skill id="227">
+    <name value="&#x1B;[23x轻辎" />
+    <desc value="陆军部队兵粮不超过兵力时，移动力增加&#x1B;[2x5&#x1B;[0x" />
+    <_desc value="陆军部队兵粮不超过兵力时，移动力增加{0}" />
+    <type value="0" />
+    <level value="2" />
+    <constant _0="5" />
+    <c_label _0="移动力增加数" />
+  </skill>
+  <skill id="228">
+    <name value="&#x1B;[23x纳贤" />
+    <desc value="所属城池武将每回合禁仕期减少&#x1B;[1x1&#x1B;[0x" />
+    <_desc value="所属城池武将每回合禁仕期减少&lt;1&gt;" />
+    <type value="5" />
+    <level value="2" />
+  </skill>
+  <skill id="229">
+    <name value="&#x1B;[19x硬甲" />
+    <desc value="受到的物理伤害变为&#x1B;[2x70&#x1B;[0x%" />
+    <_desc value="受到的物理伤害变为{0}%" />
+    <type value="2" />
+    <level value="3" />
+    <constant _0="70" />
+    <c_label _0="物理伤害变为" />
+  </skill>
+  <skill id="230">
+    <name value="&#x1B;[23x倾城" />
+    <desc value="对男性部队使用计略时，已方魅力视为智力" />
+    <_desc value="对男性部队使用计略时，已方魅力视为智力" />
+    <type value="3" />
+    <level value="2" />
+  </skill>
+  <skill id="231">
+    <name value="&#x1B;[19x治民" />
+    <desc value="所属城池减少&#x1B;[2x20&#x1B;[0x%人口流失" />
+    <_desc value="所属城池减少{0}%人口流失" />
+    <type value="5" />
+    <level value="3" />
+    <constant _0="20" />
+    <c_label _0="减少比例" />
+  </skill>
+  <skill id="232">
+    <name value="&#x1B;[19x学者" />
+    <desc value="太学答题需要的行动力减半；同据点内武将每月获得&#x1B;[2x5&#x1B;[0x点智力经验" />
+    <_desc value="太学答题需要的行动力减半；同据点内武将每月获得{0}点智力经验" />
+    <type value="5" />
+    <level value="3" />
+    <constant _0="5" />
+    <c_label _0="智力经验" />
+  </skill>
+  <skill id="233">
+    <name value="&#x1B;[19x文化" />
+    <desc value="太学答题获得的奖励翻倍；同据点内武将每月获得&#x1B;[2x5&#x1B;[0x点政治经验" />
+    <_desc value="太学答题获得的奖励翻倍；同据点内武将每月获得{0}点政治经验" />
+    <type value="5" />
+    <level value="3" />
+    <constant _0="5" />
+    <c_label _0="政治经验" />
+  </skill>
+  <skill id="234">
+    <name value="&#x1B;[23x悲歌" />
+    <desc value="被击破时，相邻敌军减少&#x1B;[2x20&#x1B;[0x气力" />
+    <_desc value="被击破时，相邻敌军减少{0}气力" />
+    <type value="0" />
+    <level value="2" />
+    <constant _0="20" />
+    <c_label _0="减少气力" />
+  </skill>
+  <skill id="235">
+    <name value="&#x1B;[22x军威" />
+    <desc value="除运输队以外的部队，每有5000兵力，攻防提高&#x1B;[2x10&#x1B;[0x%" />
+    <_desc value="除运输队以外的部队，每有5000兵力，攻防提高{0}%" />
+    <type value="1" />
+    <level value="4" />
+    <constant _0="10" />
+    <c_label _0="提高比例" />
+  </skill>
+  <skill id="236">
+    <name value="&#x1B;[22x玄策" />
+    <desc value="对气力低于己者全计略必成功" />
+    <_desc value="对气力低于己者全计略必成功" />
+    <type value="3" />
+    <level value="4" />
+  </skill>
+  <skill id="237">
+    <name value="&#x1B;[19x智迟" />
+    <desc value="防止被计略暴击；部队异常状态时，敌部队计略必看破" />
+    <_desc value="防止被计略暴击；部队异常状态时，敌部队计略必看破" />
+    <type value="3" />
+    <level value="3" />
+  </skill>
+  <skill id="238">
+    <name value="&#x1B;[19x掠敌" />
+    <desc value="对敌部队施展战法造成伤害后，获得其&#x1B;[2x10&#x1B;[0x%伤兵" />
+    <_desc value="对敌部队施展战法造成伤害后，获得其{0}%伤兵" />
+    <type value="0" />
+    <level value="3" />
+    <constant _0="10" />
+    <c_label _0="获得伤兵比例" />
+  </skill>
+  <skill id="239">
+    <name value="&#x1B;[22x军心" />
+    <desc value="部队回合外不会失去气力" />
+    <_desc value="部队回合外不会失去气力" />
+    <type value="0" />
+    <level value="4" />
+  </skill>
+  <skill id="240">
+    <name value="&#x1B;[19x骄恣" />
+    <desc value="若部队兵力大于敌方时，造成与受到的物理伤害增加&#x1B;[2x30&#x1B;[0x%" />
+    <_desc value="若部队兵力大于敌方时，造成与受到的物理伤害增加{0}%" />
+    <type value="1" />
+    <level value="3" />
+    <constant _0="30" />
+    <c_label _0="增加数值" />
+  </skill>
+  <skill id="241">
+    <name value="&#x1B;[23x伏骑" />
+    <desc value="所属部队光环内,被攻敌军超&#x1B;[2x30&#x1B;[0x的移动力每有1点,加&#x1B;[2x2&#x1B;[0x%伤害" />
+    <_desc value="所属部队光环内,被攻敌军超{0}的移动力每有1点,加{1}%伤害" />
+    <type value="1" />
+    <level value="2" />
+    <constant _0="30" _1="2" />
+    <c_label _0="移动力开始增伤点" _1="增加伤害" />
+  </skill>
+  <skill id="980">
+    <name value="&#x1B;[23x小统" />
+    <desc value="统率增加&#x1B;[2x3&#x1B;[0x点" />
+    <_desc value="统率增加{0}点" />
+    <type value="4" />
+    <level value="2" />
+    <constant _0="3" />
+    <c_label _0="统率增加" />
+  </skill>
+  <skill id="981">
+    <name value="&#x1B;[19x中统" />
+    <desc value="统率增加&#x1B;[2x5&#x1B;[0x点" />
+    <_desc value="统率增加{0}点" />
+    <type value="4" />
+    <level value="3" />
+    <constant _0="5" />
+    <c_label _0="统率增加" />
+  </skill>
+  <skill id="982">
+    <name value="&#x1B;[22x大统" />
+    <desc value="统率增加&#x1B;[2x8&#x1B;[0x点" />
+    <_desc value="统率增加{0}点" />
+    <type value="4" />
+    <level value="4" />
+    <constant _0="8" />
+    <c_label _0="统率增加" />
+  </skill>
+  <skill id="983">
+    <name value="&#x1B;[00x减统" />
+    <desc value="统率减少&#x1B;[2x-10&#x1B;[0x点" />
+    <_desc value="统率减少{0}点" />
+    <type value="4" />
+    <level value="1" />
+    <constant _0="-10" />
+    <c_label _0="统率减少" />
+  </skill>
+  <skill id="984">
+    <name value="&#x1B;[23x小武" />
+    <desc value="武力增加&#x1B;[2x3&#x1B;[0x点" />
+    <_desc value="武力增加{0}点" />
+    <type value="4" />
+    <level value="2" />
+    <constant _0="3" />
+    <c_label _0="武力增加" />
+  </skill>
+  <skill id="985">
+    <name value="&#x1B;[19x中武" />
+    <desc value="武力增加&#x1B;[2x5&#x1B;[0x点" />
+    <_desc value="武力增加{0}点" />
+    <type value="4" />
+    <level value="3" />
+    <constant _0="5" />
+    <c_label _0="武力增加" />
+  </skill>
+  <skill id="986">
+    <name value="&#x1B;[22x大武" />
+    <desc value="武力增加&#x1B;[2x8&#x1B;[0x点" />
+    <_desc value="武力增加{0}点" />
+    <type value="4" />
+    <level value="4" />
+    <constant _0="8" />
+    <c_label _0="武力增加" />
+  </skill>
+  <skill id="987">
+    <name value="&#x1B;[00x减武" />
+    <desc value="武力减少&#x1B;[2x-10&#x1B;[0x点" />
+    <_desc value="武力减少{0}点" />
+    <type value="4" />
+    <level value="1" />
+    <constant _0="-10" />
+    <c_label _0="武力减少" />
+  </skill>
+  <skill id="988">
+    <name value="&#x1B;[23x小智" />
+    <desc value="智力增加&#x1B;[2x3&#x1B;[0x点" />
+    <_desc value="智力增加{0}点" />
+    <type value="4" />
+    <level value="2" />
+    <constant _0="3" />
+    <c_label _0="智力增加" />
+  </skill>
+  <skill id="989">
+    <name value="&#x1B;[19x中智" />
+    <desc value="智力增加&#x1B;[2x5&#x1B;[0x点" />
+    <_desc value="智力增加{0}点" />
+    <type value="4" />
+    <level value="3" />
+    <constant _0="5" />
+    <c_label _0="智力增加" />
+  </skill>
+  <skill id="990">
+    <name value="&#x1B;[22x大智" />
+    <desc value="智力增加&#x1B;[2x8&#x1B;[0x点" />
+    <_desc value="智力增加{0}点" />
+    <type value="4" />
+    <level value="4" />
+    <constant _0="8" />
+    <c_label _0="智力增加" />
+  </skill>
+  <skill id="991">
+    <name value="&#x1B;[00x减智" />
+    <desc value="智力减少&#x1B;[2x-10&#x1B;[0x点" />
+    <_desc value="智力减少{0}点" />
+    <type value="4" />
+    <level value="1" />
+    <constant _0="-10" />
+    <c_label _0="智力减少" />
+  </skill>
+  <skill id="992">
+    <name value="&#x1B;[23x小政" />
+    <desc value="政治增加&#x1B;[2x3&#x1B;[0x点" />
+    <_desc value="政治增加{0}点" />
+    <type value="4" />
+    <level value="2" />
+    <constant _0="3" />
+    <c_label _0="政治增加" />
+  </skill>
+  <skill id="993">
+    <name value="&#x1B;[19x中政" />
+    <desc value="政治增加&#x1B;[2x5&#x1B;[0x点" />
+    <_desc value="政治增加{0}点" />
+    <type value="4" />
+    <level value="3" />
+    <constant _0="5" />
+    <c_label _0="政治增加" />
+  </skill>
+  <skill id="994">
+    <name value="&#x1B;[22x大政" />
+    <desc value="政治增加&#x1B;[2x8&#x1B;[0x点" />
+    <_desc value="政治增加{0}点" />
+    <type value="4" />
+    <level value="4" />
+    <constant _0="8" />
+    <c_label _0="政治增加" />
+  </skill>
+  <skill id="995">
+    <name value="&#x1B;[00x减政" />
+    <desc value="政治减少&#x1B;[2x-10&#x1B;[0x点" />
+    <_desc value="政治减少{0}点" />
+    <type value="4" />
+    <level value="1" />
+    <constant _0="-10" />
+    <c_label _0="政治减少" />
+  </skill>
+  <skill id="996">
+    <name value="&#x1B;[23x小魅" />
+    <desc value="魅力增加&#x1B;[2x3&#x1B;[0x点" />
+    <_desc value="魅力增加{0}点" />
+    <type value="4" />
+    <level value="2" />
+    <constant _0="3" />
+    <c_label _0="魅力增加" />
+  </skill>
+  <skill id="997">
+    <name value="&#x1B;[19x中魅" />
+    <desc value="魅力增加&#x1B;[2x5&#x1B;[0x点" />
+    <_desc value="魅力增加{0}点" />
+    <type value="4" />
+    <level value="3" />
+    <constant _0="5" />
+    <c_label _0="魅力增加" />
+  </skill>
+  <skill id="998">
+    <name value="&#x1B;[22x大魅" />
+    <desc value="魅力增加&#x1B;[2x8&#x1B;[0x点" />
+    <_desc value="魅力增加{0}点" />
+    <type value="4" />
+    <level value="4" />
+    <constant _0="8" />
+    <c_label _0="魅力增加" />
+  </skill>
+  <skill id="999">
+    <name value="&#x1B;[00x减魅" />
+    <desc value="魅力减少&#x1B;[2x-10&#x1B;[0x点" />
+    <_desc value="魅力减少{0}点" />
+    <type value="4" />
+    <level value="1" />
+    <constant _0="-10" />
+    <c_label _0="魅力减少" />
+  </skill>
+  <skill id="1000">
+    <name value="&#x1B;[22x王佐" />
+    <desc value="对于内政生产（生产、产马、造器、造船）有优势" />
+    <_desc value="对于内政生产（生产、产马、造器、造船）有优势" />
+    <type value="5" />
+    <level value="4" />
+    <bind_skill _0="80" _1="81" _2="82" _3="83" />
+  </skill>
+  <skill id="1001">
+    <name value="&#x1B;[19x步将" />
+    <desc value="对武力比自己低的敌方部队施展枪兵和戟兵战法成功时会心一击" />
+    <_desc value="对武力比自己低的敌方部队施展枪兵和戟兵战法成功时会心一击" />
+    <type value="1" />
+    <level value="3" />
+    <bind_skill _0="34" _1="35" />
+  </skill>
+  <skill id="1002">
+    <name value="&#x1B;[19x骁将" />
+    <desc value="对武力比自己低的敌方部队施展弩兵和骑兵战法成功时会心一击" />
+    <_desc value="对武力比自己低的敌方部队施展弩兵和骑兵战法成功时会心一击" />
+    <type value="1" />
+    <level value="3" />
+    <bind_skill _0="36" _1="37" />
+  </skill>
+  <skill id="1003">
+    <name value="&#x1B;[22x骁神" />
+    <desc value="弩兵战法与骑兵战法施展成功时会心一击+【军魂】" />
+    <_desc value="弩兵战法与骑兵战法施展成功时会心一击+【军魂】" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="44" _1="45" _2="148" />
+  </skill>
+  <skill id="1004">
+    <name value="&#x1B;[22x志承" />
+    <desc value="擅长支援友军；已方领土作战优待；必识破敌计略" />
+    <_desc value="擅长支援友军；已方领土作战优待；必识破敌计略" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="26" _1="61" _2="116" />
+  </skill>
+  <skill id="1005">
+    <name value="&#x1B;[22x东夷" />
+    <desc value="倭族武将的专署特技" />
+    <_desc value="倭族武将的专署特技" />
+    <type value="0" />
+    <level value="4" />
+    <bind_skill _0="127" _1="10" _2="51" _3="30" _4="133" />
+  </skill>
+  <skill id="1006">
+    <name value="&#x1B;[22x西戎" />
+    <desc value="蒙古族武将的专署特技" />
+    <_desc value="蒙古族武将的专署特技" />
+    <type value="7" />
+    <level value="4" />
+    <bind_skill _0="127" _1="0" _2="13" _3="3" _4="25" />
+  </skill>
+  <skill id="1007">
+    <name value="&#x1B;[22x南蛮" />
+    <desc value="吐蕃族武将的专署特技" />
+    <_desc value="吐蕃族武将的专署特技" />
+    <type value="7" />
+    <level value="4" />
+    <bind_skill _0="127" _1="130" _2="74" _3="2" _4="1" />
+  </skill>
+  <skill id="1008">
+    <name value="&#x1B;[22x北狄" />
+    <desc value="契丹、女真族武将的专署特技" />
+    <_desc value="契丹、女真族武将的专署特技" />
+    <type value="7" />
+    <level value="4" />
+    <bind_skill _0="127" _1="37" _2="22" _3="12" _4="49" />
+  </skill>
+  <skill id="1009">
+    <name value="&#x1B;[19x飞军" />
+    <desc value="施展弩兵、骑兵战法时，使敌将负伤几率增加；于西南行军有优势" />
+    <_desc value="施展弩兵、骑兵战法时，使敌将负伤几率增加；于西南行军有优势" />
+    <type value="0" />
+    <level value="3" />
+    <bind_skill _0="6" _1="109" _2="128" />
+  </skill>
+  <skill id="1010">
+    <name value="&#x1B;[19x闪击" />
+    <desc value="于陆上时不考虑ZOC；陆上攻击不会受到损伤+【武干】" />
+    <_desc value="于陆上时不考虑ZOC；陆上攻击不会受到损伤+【武干】" />
+    <type value="0" />
+    <level value="3" />
+    <bind_skill _0="1" _1="13" _2="149" />
+  </skill>
+  <skill id="1011">
+    <name value="&#x1B;[19x毒师" />
+    <desc value="[毒泉]地形伤害免疫+【医者】" />
+    <_desc value="[毒泉]地形伤害免疫+【医者】" />
+    <type value="4" />
+    <level value="3" />
+    <bind_skill _0="8" _1="161" />
+  </skill>
+  <skill id="1012">
+    <name value="&#x1B;[22x骑驱" />
+    <desc value="对武力低的敌部队施展骑兵战法成功时会心一击；增加骑兵移动力" />
+    <_desc value="对武力低的敌部队施展骑兵战法成功时会心一击；增加骑兵移动力" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="3" _1="37" />
+  </skill>
+  <skill id="1013">
+    <name value="&#x1B;[22x卫戍" />
+    <desc value="【戍防】+【拱戍】+【调练】+【巡查】" />
+    <_desc value="【戍防】+【拱戍】+【调练】+【巡查】" />
+    <type value="2" />
+    <level value="4" />
+    <bind_skill _0="103" _1="116" _2="156" _3="157" />
+  </skill>
+  <skill id="1014">
+    <name value="&#x1B;[19x剽掠" />
+    <desc value="击破部队时有几率抢夺道具，攻击部队截取金钱、兵粮" />
+    <_desc value="击破部队时有几率抢夺道具，攻击部队截取金钱、兵粮" />
+    <type value="1" />
+    <level value="3" />
+    <bind_skill _0="21" _1="158" _2="159" />
+  </skill>
+  <skill id="1015">
+    <name value="&#x1B;[23x义从" />
+    <desc value="骑兵移动力增强；擅长支援友军" />
+    <_desc value="骑兵移动力增强；擅长支援友军" />
+    <type value="1" />
+    <level value="2" />
+    <bind_skill _0="3" _1="26" />
+  </skill>
+  <skill id="1016">
+    <name value="&#x1B;[22x天骄" />
+    <desc value="【昂扬】+【激励】+【军魂】" />
+    <_desc value="【昂扬】+【激励】+【军魂】" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="11" _1="145" _2="148" />
+  </skill>
+  <skill id="1017">
+    <name value="&#x1B;[19x才媛" />
+    <desc value="若结婚，属性增加；每回合自动回复气力；军乐台效果翻倍" />
+    <_desc value="若结婚，属性增加；每回合自动回复气力；军乐台效果翻倍" />
+    <type value="4" />
+    <level value="3" />
+    <bind_skill _0="75" _1="76" _2="99" />
+  </skill>
+  <skill id="1018">
+    <name value="&#x1B;[19x仙君" />
+    <desc value="城市易丰收、不易出现灾害；每月加技巧点+【医者】" />
+    <_desc value="城市易丰收、不易出现灾害；每月加技巧点+【医者】" />
+    <type value="4" />
+    <level value="3" />
+    <bind_skill _0="97" _1="98" _2="138" _3="142" />
+  </skill>
+  <skill id="1019">
+    <name value="&#x1B;[19x先师" />
+    <desc value="征兵数量增加；所属势力每月增加技巧值；研究费用&#x1B;[1x减半&#x1B;[0x" />
+    <_desc value="征兵数量增加；所属势力每月增加技巧值；研究费用&lt;减半&gt;" />
+    <type value="5" />
+    <level value="3" />
+    <bind_skill _0="79" _1="84" _2="138" />
+  </skill>
+  <skill id="1020">
+    <name value="&#x1B;[19x圣王" />
+    <desc value="所在城武将不降忠；不容易出现盗贼或异族；征兵数增加" />
+    <_desc value="所在城武将不降忠；不容易出现盗贼或异族；征兵数增加" />
+    <type value="5" />
+    <level value="3" />
+    <bind_skill _0="79" _1="95" _2="96" />
+  </skill>
+  <skill id="1021">
+    <name value="&#x1B;[22x和戍" />
+    <desc value="所在城市不会有异族之进犯；可以招募雇佣兵" />
+    <_desc value="所在城市不会有异族之进犯；可以招募雇佣兵" />
+    <type value="7" />
+    <level value="4" />
+    <bind_skill _0="91" _1="92" _2="93" _3="94" />
+  </skill>
+  <skill id="1022">
+    <name value="&#x1B;[19x圣人※" />
+    <desc value="【仁政】+【圣人】+【清谈】" />
+    <_desc value="【仁政】+【圣人】+【清谈】" />
+    <type value="5" />
+    <level value="3" />
+    <bind_skill _0="96" _1="143" _2="147" />
+  </skill>
+  <skill id="1023">
+    <name value="&#x1B;[19x统军" />
+    <desc value="部队辎重不会损失；训练效果提升+【军魂】" />
+    <_desc value="部队辎重不会损失；训练效果提升+【军魂】" />
+    <type value="0" />
+    <level value="3" />
+    <bind_skill _0="111" _1="148" _2="156" />
+  </skill>
+  <skill id="1024">
+    <name value="&#x1B;[22x驱逐 " />
+    <desc value="对敌方部队施展一般攻击时会心一击，攻击不会遭受反击+「武干」" />
+    <_desc value="对敌方部队施展一般攻击时会心一击，攻击不会遭受反击+「武干」" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="13" _1="14" _2="23" _3="149" />
+  </skill>
+  <skill id="1025">
+    <name value="&#x1B;[22x枪神 " />
+    <desc value="枪兵战法成功时施展会心一击+「军魂」" />
+    <_desc value="枪兵战法成功时施展会心一击+「军魂」" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="42" _1="148" />
+  </skill>
+  <skill id="1026">
+    <name value="&#x1B;[22x戟神 " />
+    <desc value="戟兵战法成功时施展会心一击+「军魂」" />
+    <_desc value="戟兵战法成功时施展会心一击+「军魂」" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="43" _1="148" />
+  </skill>
+  <skill id="1027">
+    <name value="&#x1B;[22x弓神 " />
+    <desc value="弩兵战法成功时施展会心一击+「军魂」" />
+    <_desc value="弩兵战法成功时施展会心一击+「军魂」" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="44" _1="148" />
+  </skill>
+  <skill id="1028">
+    <name value="&#x1B;[22x骑神 " />
+    <desc value="骑兵战法成功时施展会心一击+「军魂」" />
+    <_desc value="骑兵战法成功时施展会心一击+「军魂」" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="45" _1="148" />
+  </skill>
+  <skill id="1029">
+    <name value="&#x1B;[22x工神 " />
+    <desc value="兵器战法成功时施展会心一击+「军魂」" />
+    <_desc value="兵器战法成功时施展会心一击+「军魂」" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="46" _1="148" />
+  </skill>
+  <skill id="1030">
+    <name value="&#x1B;[22x白马" />
+    <desc value="可使用「骑射」；打倒敌方部队后，周围敌方部队也会减少气力" />
+    <_desc value="可使用「骑射」；打倒敌方部队后，周围敌方部队也会减少气力" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="25" _1="135" />
+  </skill>
+  <skill id="1031">
+    <name value="&#x1B;[22x霸王 " />
+    <desc value="全战法战法成功时施展会心一击，有概率使周边敌军陷入眩晕" />
+    <_desc value="全战法战法成功时施展会心一击，有概率使周边敌军陷入眩晕" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="48" _1="134" />
+  </skill>
+  <skill id="1032">
+    <name value="&#x1B;[22x火神 " />
+    <desc value="对智力较低的敌方部队施展火计时必成功，于全火攻有所优势+「军魂」" />
+    <_desc value="对智力较低的敌方部队施展火计时必成功，于全火攻有所优势+「军魂」" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="62" _1="148" />
+  </skill>
+  <skill id="1033">
+    <name value="&#x1B;[22x兵圣 " />
+    <desc value="敌方物理伤害和陷阱伤害大幅下降" />
+    <_desc value="敌方物理伤害和陷阱伤害大幅下降" />
+    <type value="2" />
+    <level value="4" />
+    <bind_skill _0="6" _1="120" />
+  </skill>
+  <skill id="1034">
+    <name value="&#x1B;[22x兵神 " />
+    <desc value="敌方成功率和计略成功率大幅下降" />
+    <_desc value="敌方成功率和计略成功率大幅下降" />
+    <type value="2" />
+    <level value="4" />
+    <bind_skill _0="121" _1="132" />
+  </skill>
+  <skill id="1035">
+    <name value="&#x1B;[22x兵仙 " />
+    <desc value="对统率较低部队施展战法必成功，于行军布阵优势+「武干」" />
+    <_desc value="对统率较低部队施展战法必成功，于行军布阵优势+「武干」" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="1" _1="2" _2="117" _3="122" _4="149" />
+  </skill>
+  <skill id="1036">
+    <name value="&#x1B;[22x战神 " />
+    <desc value="攻击较高时施展战法会心一击，并对敌方形成较高的伤害+「军魂」" />
+    <_desc value="攻击较高时施展战法会心一击，并对敌方形成较高的伤害+「军魂」" />
+    <type value="0" />
+    <level value="4" />
+    <bind_skill _0="123" _1="124" _2="148" />
+  </skill>
+  <skill id="1037">
+    <name value="&#x1B;[22x圣人 " />
+    <desc value="登用无归属武将时必定成功；同城武将不会降忠诚；每月提供技巧点；" />
+    <_desc value="登用无归属武将时必定成功；同城武将不会降忠诚；每月提供技巧点；" />
+    <type value="5" />
+    <level value="4" />
+    <bind_skill _0="96" _1="138" _2="143" />
+  </skill>
+  <skill id="1038">
+    <name value="&#x1B;[22x水神 " />
+    <desc value="水军战法成功时施展会心一击，于水上移动有优势+「军魂」" />
+    <_desc value="水军战法成功时施展会心一击，于水上移动有优势+「军魂」" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="4" _1="5" _2="47" _3="148" />
+  </skill>
+  <skill id="1039">
+    <name value="&#x1B;[22x弑天" />
+    <desc value="【飞将】+【巧变】+【激励】+【掠阵】+【神臂】" />
+    <_desc value="【飞将】+【巧变】+【激励】+【掠阵】+【神臂】" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="0" _1="125" _2="129" _3="145" _4="153" />
+  </skill>
+  <skill id="1040">
+    <name value="&#x1B;[22x锦帆" />
+    <desc value="【推进】+【操舵】+【威风】+【水神】+【军魂】" />
+    <_desc value="【推进】+【操舵】+【威风】+【水神】+【军魂】" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="4" _1="5" _2="10" _3="47" _4="148" />
+  </skill>
+  <skill id="1041">
+    <name value="&#x1B;[22x复仇" />
+    <desc value="【长驱】+【骑神】+【军魂】+【掠阵】" />
+    <_desc value="【长驱】+【骑神】+【军魂】+【掠阵】" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="3" _1="45" _2="148" _3="153" />
+  </skill>
+  <skill id="1042">
+    <name value="&#x1B;[22x上将" />
+    <desc value="【昂扬】+【金刚】+【猛卒】+【扫讨】+【恫吓】" />
+    <_desc value="【昂扬】+【金刚】+【猛卒】+【扫讨】+【恫吓】" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="9" _1="11" _2="28" _3="110" _4="134" />
+  </skill>
+  <skill id="1043">
+    <name value="&#x1B;[22x夺锐" />
+    <desc value="【拱戍】+【要击】+【破竹】+【军魂】" />
+    <_desc value="【拱戍】+【要击】+【破竹】+【军魂】" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="116" _1="118" _2="135" _3="148" />
+  </skill>
+  <skill id="1044">
+    <name value="&#x1B;[22x落凤" />
+    <desc value="【不屈】+【拱戍】+【轻甲】+【善射】" />
+    <_desc value="【不屈】+【拱戍】+【轻甲】+【善射】" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="27" _1="116" _2="152" _3="193" />
+  </skill>
+  <skill id="1045">
+    <name value="&#x1B;[22x破军*" />
+    <desc value="【背水】+【破军】+【不屈】+【破竹】" />
+    <_desc value="【背水】+【破军】+【不屈】+【破竹】" />
+    <type value="0" />
+    <level value="4" />
+    <bind_skill _0="27" _1="114" _2="135" _3="166" />
+  </skill>
+  <skill id="1046">
+    <name value="&#x1B;[22x人屠" />
+    <desc value="【战神】+【料敌】+【军魂】★（白起）" />
+    <_desc value="【战神】+【料敌】+【军魂】★（白起）" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="123" _1="132" _2="148" />
+  </skill>
+  <skill id="1047">
+    <name value="&#x1B;[22x霸王" />
+    <desc value="【霸王】+【破竹】+【恫吓】+【军魂】" />
+    <_desc value="【霸王】+【破竹】+【恫吓】+【军魂】" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="48" _1="134" _2="135" _3="148" />
+  </skill>
+  <skill id="1048">
+    <name value="&#x1B;[22x兵仙" />
+    <desc value="【斗神】+【兵心】+【武干】★（韩信）" />
+    <_desc value="【斗神】+【兵心】+【武干】★（韩信）" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="41" _1="122" _2="149" />
+  </skill>
+  <skill id="1049">
+    <name value="&#x1B;[22x气机" />
+    <desc value="【戟神】+【激励】+【布阵】★（吴起）" />
+    <_desc value="【戟神】+【激励】+【布阵】★（吴起）" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="43" _1="117" _2="145" />
+  </skill>
+  <skill id="1050">
+    <name value="&#x1B;[22x兵祖" />
+    <desc value="【鬼门】+【运筹】+【深谋】★（姜尚）" />
+    <_desc value="【鬼门】+【运筹】+【深谋】★（姜尚）" />
+    <type value="3" />
+    <level value="4" />
+    <bind_skill _0="67" _1="71" _2="144" />
+  </skill>
+  <skill id="1051">
+    <name value="&#x1B;[22x武穆" />
+    <desc value="【神将】+【百战】+【军魂】★（岳飞）" />
+    <_desc value="【神将】+【百战】+【军魂】★（岳飞）" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="40" _1="127" _2="148" />
+  </skill>
+  <skill id="1052">
+    <name value="&#x1B;[22x谋圣" />
+    <desc value="【神算】+【运筹】+【鬼谋】★（张良）" />
+    <_desc value="【神算】+【运筹】+【鬼谋】★（张良）" />
+    <type value="3" />
+    <level value="4" />
+    <bind_skill _0="63" _1="65" _2="144" />
+  </skill>
+  <skill id="1053">
+    <name value="&#x1B;[22x将星" />
+    <desc value="【攻城】+【拱戍】+【攻心】★（乐毅）" />
+    <_desc value="【攻城】+【拱戍】+【攻心】★（乐毅）" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="17" _1="22" _2="116" />
+  </skill>
+  <skill id="1054">
+    <name value="&#x1B;[22x大成" />
+    <desc value="政治+5，魅力-3，钱、粮收入增加" />
+    <_desc value="政治+5，魅力-3，钱、粮收入增加" />
+    <type value="5" />
+    <level value="4" />
+    <bind_skill _0="89" _1="90" _2="993" _3="999" />
+  </skill>
+  <skill id="1055">
+    <name value="&#x1B;[22x名门" />
+    <desc value="统率+3，带兵+3000，战法概率二动，都市人口增长大幅度增加" />
+    <_desc value="统率+3，带兵+3000，战法概率二动，都市人口增长大幅度增加" />
+    <type value="4" />
+    <level value="4" />
+    <bind_skill _0="145" _1="160" _2="163" _3="980" />
+  </skill>
+  <skill id="1056">
+    <name value="&#x1B;[22x骁果" />
+    <desc value="统率+3，陆军光环效果增加，兵器增加防御力与暴击伤害" />
+    <_desc value="统率+3，陆军光环效果增加，兵器增加防御力与暴击伤害" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="154" _1="174" _2="197" _3="980" />
+  </skill>
+  <skill id="1057">
+    <name value="&#x1B;[22x雄勇" />
+    <desc value="统率+3，对敌低武施展骑战法必暴击且气力消耗减少" />
+    <_desc value="统率+3，对敌低武施展骑战法必暴击且气力消耗减少" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="37" _1="194" _2="980" />
+  </skill>
+  <skill id="1058">
+    <name value="&#x1B;[22x良勇" />
+    <desc value="统率+3，攻击减敌气力，对敌低武施展骑兵战法必暴击" />
+    <_desc value="统率+3，攻击减敌气力，对敌低武施展骑兵战法必暴击" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="10" _1="37" _2="980" />
+  </skill>
+  <skill id="1059">
+    <name value="&#x1B;[22x先登" />
+    <desc value="统率+3，对据点攻击必暴击，弩战法成功必暴击" />
+    <_desc value="统率+3，对据点攻击必暴击，弩战法成功必暴击" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="17" _1="44" _2="980" />
+  </skill>
+  <skill id="1060">
+    <name value="&#x1B;[22x幼麟" />
+    <desc value="统率+5，统高战法必中，己方领土作战有优势" />
+    <_desc value="统率+5，统高战法必中，己方领土作战有优势" />
+    <type value="2" />
+    <level value="4" />
+    <bind_skill _0="116" _1="122" _2="981" />
+  </skill>
+  <skill id="1061">
+    <name value="&#x1B;[22x虎痴" />
+    <desc value="武力+5，受到物理伤害减少" />
+    <_desc value="武力+5，受到物理伤害减少" />
+    <type value="2" />
+    <level value="4" />
+    <bind_skill _0="229" _1="985" />
+  </skill>
+  <skill id="1062">
+    <name value="&#x1B;[22x陷阵*" />
+    <desc value="统率+3，陆军光环效果增加，反击敌方施放战法，反伤增加" />
+    <_desc value="统率+3，陆军光环效果增加，反击敌方施放战法，反伤增加" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="133" _1="197" _2="980" />
+  </skill>
+  <skill id="1063">
+    <name value="&#x1B;[22x冢虎" />
+    <desc value="智力+3，守城时减伤，敌计谋成功率下降，陆军光环效果增加" />
+    <_desc value="智力+3，守城时减伤，敌计谋成功率下降，陆军光环效果增加" />
+    <type value="3" />
+    <level value="4" />
+    <bind_skill _0="132" _1="197" _2="199" _3="988" />
+  </skill>
+  <skill id="1064">
+    <name value="&#x1B;[22x周郎" />
+    <desc value="统率+5，带兵量+3000。计略成功率翻倍，统率光环效果增加" />
+    <_desc value="统率+5，带兵量+3000。计略成功率翻倍，统率光环效果增加" />
+    <type value="3" />
+    <level value="4" />
+    <bind_skill _0="69" _1="148" _2="222" _3="981" />
+  </skill>
+  <skill id="1065">
+    <name value="&#x1B;[22x黄天" />
+    <desc value="魅力+8，破城保留内政设施，每旬增加人口，行动后回复伤兵" />
+    <_desc value="魅力+8，破城保留内政设施，每旬增加人口，行动后回复伤兵" />
+    <type value="4" />
+    <level value="4" />
+    <bind_skill _0="136" _1="211" _2="218" _3="998" />
+  </skill>
+  <skill id="1066">
+    <name value="&#x1B;[22x黑山" />
+    <desc value="统率+3，骑兵移动附加伤害" />
+    <_desc value="统率+3，骑兵移动附加伤害" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="153" _1="980" />
+  </skill>
+  <skill id="1067">
+    <name value="&#x1B;[22x戟士" />
+    <desc value="统、武+3，戟兵战法必暴击，戟防御提升且防被暴击，无视兵种克制" />
+    <_desc value="统、武+3，戟兵战法必暴击，戟防御提升且防被暴击，无视兵种克制" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="43" _1="117" _2="151" _3="980" _4="984" />
+  </skill>
+  <skill id="1068">
+    <name value="&#x1B;[22x蛮王" />
+    <desc value="统率+3，物理减伤但受火增伤，每月自动增加士兵，森林必暴击" />
+    <_desc value="统率+3，物理减伤但受火增伤，每月自动增加士兵，森林必暴击" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="15" _1="31" _2="94" _3="107" _4="980" />
+  </skill>
+  <skill id="1069">
+    <name value="&#x1B;[22x儒帅" />
+    <desc value="统率+8，统高战法必中，本土作战有优势，计略成功对相邻生效" />
+    <_desc value="统率+8，统高战法必中，本土作战有优势，计略成功对相邻生效" />
+    <type value="2" />
+    <level value="4" />
+    <bind_skill _0="66" _1="116" _2="122" _3="982" />
+  </skill>
+  <skill id="1070">
+    <name value="&#x1B;[22x昭烈" />
+    <desc value="统率+8，战法概率二动，受攻击回气，对低气力部队普攻与战法必暴" />
+    <_desc value="统率+8，战法概率二动，受攻击回气，对低气力部队普攻与战法必暴" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="30" _1="145" _2="165" _3="982" />
+  </skill>
+  <skill id="1071">
+    <name value="&#x1B;[22x猛进" />
+    <desc value="武力+3，对低武发动全部战法成功时暴击，使敌位移时易重伤敌军" />
+    <_desc value="武力+3，对低武发动全部战法成功时暴击，使敌位移时易重伤敌军" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="25" _1="39" _2="51" _3="984" />
+  </skill>
+  <skill id="1072">
+    <name value="&#x1B;[22x孤厉" />
+    <desc value="统率+5，陷阱伤害减少，战法耗气与伤害增加，气力高时提高攻防" />
+    <_desc value="统率+5，陷阱伤害减少，战法耗气与伤害增加，气力高时提高攻防" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="6" _1="108" _2="221" _3="981" />
+  </skill>
+  <skill id="1073">
+    <name value="&#x1B;[22x奇策" />
+    <desc value="智力+3，计略增加1格，计略成功率增加" />
+    <_desc value="智力+3，计略增加1格，计略成功率增加" />
+    <type value="3" />
+    <level value="4" />
+    <bind_skill _0="65" _1="69" _2="988" />
+  </skill>
+  <skill id="1074">
+    <name value="&#x1B;[22x无言" />
+    <desc value="政治+3，战法成功率增加，敌战法成功率下降" />
+    <_desc value="政治+3，战法成功率增加，敌战法成功率下降" />
+    <type value="2" />
+    <level value="4" />
+    <bind_skill _0="20" _1="121" _2="992" />
+  </skill>
+  <skill id="1075">
+    <name value="&#x1B;[22x眩惑" />
+    <desc value="智力+3，计略必定暴击，相邻敌低智部队概率混乱" />
+    <_desc value="智力+3，计略必定暴击，相邻敌低智部队概率混乱" />
+    <type value="3" />
+    <level value="4" />
+    <bind_skill _0="67" _1="162" _2="988" />
+  </skill>
+  <skill id="1076">
+    <name value="&#x1B;[22x卧龙*" />
+    <desc value="光环各项加成为2倍；50%概率抵挡战法攻击" />
+    <_desc value="光环各项加成为2倍；50%概率抵挡战法攻击" />
+    <type value="0" />
+    <level value="4" />
+    <bind_skill _0="100" _1="148" />
+  </skill>
+  <skill id="1077">
+    <name value="&#x1B;[22x骠骑" />
+    <desc value="统率+8，战法爆伤增加，统率光环带来效果增加，对异常部队增伤" />
+    <_desc value="统率+8，战法爆伤增加，统率光环带来效果增加，对异常部队增伤" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="118" _1="123" _2="148" _3="982" />
+  </skill>
+  <skill id="1078">
+    <name value="&#x1B;[22x武圣" />
+    <desc value="对低武部队普攻与战法成功时暴击；光环效果翻倍；攻击视为攻击背面" />
+    <_desc value="对低武部队普攻与战法成功时暴击；光环效果翻倍；攻击视为攻击背面" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="38" _1="40" _2="148" _3="226" />
+  </skill>
+  <skill id="1079">
+    <name value="&#x1B;[22x龙魂" />
+    <desc value="枪兵战法必暴击；骑兵可用「骑射」；免疫全计略；对异常部加伤" />
+    <_desc value="枪兵战法必暴击；骑兵可用「骑射」；免疫全计略；对异常部加伤" />
+    <type value="1" />
+    <level value="4" />
+    <bind_skill _0="25" _1="42" _2="61" _3="118" />
+  </skill>
+  <skill id="1080">
+    <name value="&#x1B;[22x克己" />
+    <desc value="统率+5，战法成功可二动；近战可吸敌兵力；破城可保留内政设施" />
+    <_desc value="统率+5，战法成功可二动；近战可吸敌兵力；破城可保留内政设施" />
+    <type value="0" />
+    <level value="4" />
+    <bind_skill _0="22" _1="136" _2="145" _3="981" />
+  </skill>
+</pk>

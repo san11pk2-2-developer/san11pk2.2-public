@@ -1,0 +1,923 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<pk trace="false" utf8="true">
+  <!--AUTHOR: keehl102-->
+  <!--TOOL: pkHH 1.11.0.1(by 氕氘氚)-->
+  <item_model id="item_000">
+    <image value="mediaEX\Treasure\000赤兔.bmp" />
+  </item_model>
+  <item_model id="item_001">
+    <image value="mediaEX/Treasure/001的卢.bmp" />
+  </item_model>
+  <item_model id="item_002">
+    <image value="mediaEX/Treasure/002乌骓.bmp" />
+  </item_model>
+  <item_model id="item_003">
+    <image value="mediaEX/Treasure/003六骏.bmp" />
+  </item_model>
+  <item_model id="item_004">
+    <image value="mediaEX/Treasure/004朱龙宝马.bmp" />
+  </item_model>
+  <item_model id="item_005">
+    <image value="mediaEX/Treasure/005轩辕剑.bmp" />
+  </item_model>
+  <item_model id="item_006">
+    <image value="mediaEX/Treasure/006赤霄剑.bmp" />
+  </item_model>
+  <item_model id="item_007">
+    <image value="mediaEX/Treasure/007湛卢剑.bmp" />
+  </item_model>
+  <item_model id="item_008">
+    <image value="mediaEX/Treasure/008泰阿剑.bmp" />
+  </item_model>
+  <item_model id="item_009">
+    <image value="mediaEX/Treasure/009熟铜简.bmp" />
+  </item_model>
+  <item_model id="item_010">
+    <image value="mediaEX/Treasure/010竹节钢鞭.bmp" />
+  </item_model>
+  <item_model id="item_011">
+    <image value="mediaEX/Treasure/011方天画戟.bmp" />
+  </item_model>
+  <item_model id="item_012">
+    <image value="mediaEX/Treasure/012青龙刀.bmp" />
+  </item_model>
+  <item_model id="item_013">
+    <image value="mediaEX/Treasure/013蛇矛.bmp" />
+  </item_model>
+  <item_model id="item_014">
+    <image value="mediaEX/Treasure/014金刀.bmp" />
+  </item_model>
+  <item_model id="item_015">
+    <image value="mediaEX/Treasure/015沥泉枪.bmp" />
+  </item_model>
+  <item_model id="item_016">
+    <image value="mediaEX/Treasure/016笔燕挝.bmp" />
+  </item_model>
+  <item_model id="item_017">
+    <image value="mediaEX/Treasure/017梅花亮银锤.bmp" />
+  </item_model>
+  <item_model id="item_018">
+    <image value="mediaEX/Treasure/018流星锤.bmp" />
+  </item_model>
+  <item_model id="item_019">
+    <image value="mediaEX/Treasure/019穿石弓.bmp" />
+  </item_model>
+  <item_model id="item_020">
+    <image value="mediaEX/Treasure/020柳叶弓.bmp" />
+  </item_model>
+  <item_model id="item_021">
+    <image value="mediaEX/Treasure/021落雕弓.bmp" />
+  </item_model>
+  <item_model id="item_022">
+    <image value="mediaEX/Treasure/022六韬.bmp" />
+  </item_model>
+  <item_model id="item_023">
+    <image value="mediaEX/Treasure/023三略.bmp" />
+  </item_model>
+  <item_model id="item_024">
+    <image value="mediaEX/Treasure/024孙子兵法.bmp" />
+  </item_model>
+  <item_model id="item_025">
+    <image value="mediaEX/Treasure/025吴子兵法.bmp" />
+  </item_model>
+  <item_model id="item_026">
+    <image value="mediaEX/Treasure/026司马法.bmp" />
+  </item_model>
+  <item_model id="item_027">
+    <image value="mediaEX/Treasure/027尉缭子.bmp" />
+  </item_model>
+  <item_model id="item_028">
+    <image value="mediaEX/Treasure/028李卫公问对.bmp" />
+  </item_model>
+  <item_model id="item_029">
+    <image value="mediaEX/Treasure/029纪效新书.bmp" />
+  </item_model>
+  <item_model id="item_030">
+    <image value="mediaEX/Treasure/030史记.bmp" />
+  </item_model>
+  <item_model id="item_031">
+    <image value="mediaEX/Treasure/031资治通鉴.bmp" />
+  </item_model>
+  <item_model id="item_032">
+    <image value="mediaEX/Treasure/032诗经.bmp" />
+  </item_model>
+  <item_model id="item_033">
+    <image value="mediaEX/Treasure/033尚书.bmp" />
+  </item_model>
+  <item_model id="item_034">
+    <image value="mediaEX/Treasure/034礼记.bmp" />
+  </item_model>
+  <item_model id="item_035">
+    <image value="mediaEX/Treasure/035周易.bmp" />
+  </item_model>
+  <item_model id="item_036">
+    <image value="mediaEX/Treasure/036春秋.bmp" />
+  </item_model>
+  <item_model id="item_037">
+    <image value="mediaEX/Treasure/037战国策.bmp" />
+  </item_model>
+  <item_model id="item_038">
+    <image value="mediaEX/Treasure/038道德经.bmp" />
+  </item_model>
+  <item_model id="item_039">
+    <image value="mediaEX/Treasure/039墨子.bmp" />
+  </item_model>
+  <item_model id="item_040">
+    <image value="mediaEX/Treasure/040韩非子.bmp" />
+  </item_model>
+  <item_model id="item_041">
+    <image value="mediaEX/Treasure/041玉玺.bmp" />
+  </item_model>
+  <item_model id="item_042">
+    <image value="mediaEX\Treasure\142铜雀.bmp" />
+  </item_model>
+  <item_model id="item_043">
+    <image value="mediaEX\Treasure\000赤兔.bmp" />
+  </item_model>
+  <item_model id="item_044">
+    <image value="mediaEX\Treasure\000赤兔.bmp" />
+  </item_model>
+  <item_model id="item_045">
+    <image value="mediaEX\Treasure\000赤兔.bmp" />
+  </item_model>
+  <item_model id="item_046">
+    <image value="mediaEX\Treasure\000赤兔.bmp" />
+  </item_model>
+  <item_model id="item_047">
+    <image value="mediaEX\Treasure\000赤兔.bmp" />
+  </item_model>
+  <item_model id="item_048">
+    <image value="mediaEX\Treasure\000赤兔.bmp" />
+  </item_model>
+  <item_model id="item_049">
+    <image value="mediaEX\Treasure\000赤兔.bmp" />
+  </item_model>
+  <item_model id="item_100">
+    <image value="mediaEX/Treasure/100赤兔马.bmp" />
+  </item_model>
+  <item_model id="item_101">
+    <image value="mediaEX/Treasure/101的卢.bmp" />
+  </item_model>
+  <item_model id="item_102">
+    <image value="mediaEX/Treasure/102爪黄飞电.bmp" />
+  </item_model>
+  <item_model id="item_103">
+    <image value="mediaEX/Treasure/103绝影.bmp" />
+  </item_model>
+  <item_model id="item_104">
+    <image value="mediaEX/Treasure/104大宛马.bmp" />
+  </item_model>
+  <item_model id="item_105">
+    <image value="mediaEX\Treasure\104大宛马.bmp" />
+  </item_model>
+  <item_model id="item_106">
+    <image value="mediaEX\Treasure\104大宛马.bmp" />
+  </item_model>
+  <item_model id="item_107">
+    <image value="mediaEX/Treasure/107青骢马.bmp" />
+  </item_model>
+  <item_model id="item_108">
+    <image value="mediaEX/Treasure/108灰影.bmp" />
+  </item_model>
+  <item_model id="item_109">
+    <image value="mediaEX/Treasure/109白雪.bmp" />
+  </item_model>
+  <item_model id="item_110">
+    <image value="mediaEX/Treasure/110黑云.bmp" />
+  </item_model>
+  <item_model id="item_111">
+    <image value="mediaEX/Treasure/111奔雷.bmp" />
+  </item_model>
+  <item_model id="item_112">
+    <image value="mediaEX/Treasure/112乌孙.bmp" />
+  </item_model>
+  <item_model id="item_113">
+    <image value="mediaEX/Treasure/113乌骓.bmp" />
+  </item_model>
+  <item_model id="item_114">
+    <image value="mediaEX/Treasure/114白鸽.bmp" />
+  </item_model>
+  <item_model id="item_115">
+    <image value="mediaEX/Treasure/115燎原火.bmp" />
+  </item_model>
+  <item_model id="item_116">
+    <image value="mediaEX/Treasure/116萌.bmp" />
+  </item_model>
+  <item_model id="item_117">
+    <image value="mediaEX/Treasure/117特勒骠.bmp" />
+  </item_model>
+  <item_model id="item_118">
+    <image value="mediaEX/Treasure/118黄骠马.bmp" />
+  </item_model>
+  <item_model id="item_119">
+    <image value="mediaEX/Treasure/119飒露紫.bmp" />
+  </item_model>
+  <item_model id="item_120">
+    <image value="mediaEX/Treasure/120乌骓.bmp" />
+  </item_model>
+  <item_model id="item_121">
+    <image value="mediaEX/Treasure/121白龙驹.bmp" />
+  </item_model>
+  <item_model id="item_122">
+    <image value="mediaEX/Treasure/122汗血.bmp" />
+  </item_model>
+  <item_model id="item_123">
+    <image value="mediaEX/Treasure/123虎豹铁骑.bmp" />
+  </item_model>
+  <item_model id="item_124">
+    <image value="mediaEX/Treasure/124莽牛.bmp" />
+  </item_model>
+  <item_model id="item_125">
+    <image value="mediaEX/Treasure/125大象.bmp" />
+  </item_model>
+  <item_model id="item_126">
+    <image value="mediaEX/Treasure/126惊帆.bmp" />
+  </item_model>
+  <item_model id="item_127">
+    <image value="mediaEX/Treasure/127白鹄.bmp" />
+  </item_model>
+  <item_model id="item_128">
+    <image value="mediaEX/Treasure/128紫骍.bmp" />
+  </item_model>
+  <item_model id="item_129">
+    <image value="mediaEX/Treasure/129木牛流马.bmp" />
+  </item_model>
+  <item_model id="item_130">
+    <image value="mediaEX/Treasure/130骅骝.bmp" />
+  </item_model>
+  <item_model id="item_131">
+    <image value="mediaEX/Treasure/131乌云踏雪.bmp" />
+  </item_model>
+  <item_model id="item_132">
+    <image value="mediaEX/Treasure/132快航.bmp" />
+  </item_model>
+  <item_model id="item_133">
+    <image value="mediaEX/Treasure/133果下马.bmp" />
+  </item_model>
+  <item_model id="item_134">
+    <image value="mediaEX/Treasure/134白马.bmp" />
+  </item_model>
+  <item_model id="item_135">
+    <image value="mediaEX/Treasure/135四轮车.bmp" />
+  </item_model>
+  <item_model id="item_136">
+    <image value="mediaEX/Treasure/136照夜玉狮子.bmp" />
+  </item_model>
+  <item_model id="item_137">
+    <image value="mediaEX/Treasure/137卷毛赤兔马.bmp" />
+  </item_model>
+  <item_model id="item_138">
+    <image value="mediaEX/Treasure/138里飞沙.bmp" />
+  </item_model>
+  <item_model id="item_139">
+    <image value="mediaEX/Treasure/139萧稍.bmp" />
+  </item_model>
+  <item_model id="item_140">
+    <image value="mediaEX/Treasure/140逸群.bmp" />
+  </item_model>
+  <item_model id="item_141">
+    <image value="mediaEX/Treasure/141紫燕骝.bmp" />
+  </item_model>
+  <item_model id="item_142">
+    <image value="mediaEX/Treasure/142禄螭骢.bmp" />
+  </item_model>
+  <item_model id="item_143">
+    <image value="mediaEX/Treasure/143龙子.bmp" />
+  </item_model>
+  <item_model id="item_144">
+    <image value="mediaEX/Treasure/144嶙驹.bmp" />
+  </item_model>
+  <item_model id="item_145">
+    <image value="mediaEX/Treasure/145绝尘.bmp" />
+  </item_model>
+  <item_model id="item_146">
+    <image value="mediaEX/Treasure/146绝群.bmp" />
+  </item_model>
+  <item_model id="item_147">
+    <image value="mediaEX/Treasure/147浮云.bmp" />
+  </item_model>
+  <item_model id="item_148">
+    <image value="mediaEX/Treasure/148赤电.bmp" />
+  </item_model>
+  <item_model id="item_149">
+    <image value="mediaEX/Treasure/149大宛马.bmp" />
+  </item_model>
+  <item_model id="item_150">
+    <image value="mediaEX/Treasure/149大宛马.bmp" />
+  </item_model>
+  <item_model id="item_151">
+    <image value="mediaEX/Treasure/149大宛马.bmp" />
+  </item_model>
+  <item_model id="item_152">
+    <image value="mediaEX/Treasure/149大宛马.bmp" />
+  </item_model>
+  <item_model id="item_153">
+    <image value="mediaEX/Treasure/149大宛马.bmp" />
+  </item_model>
+  <item_model id="item_154">
+    <image value="mediaEX/Treasure/149大宛马.bmp" />
+  </item_model>
+  <item_model id="item_155">
+    <image value="mediaEX/Treasure/155凉州马.bmp" />
+  </item_model>
+  <item_model id="item_156">
+    <image value="mediaEX/Treasure/155凉州马.bmp" />
+  </item_model>
+  <item_model id="item_157">
+    <image value="mediaEX/Treasure/155凉州马.bmp" />
+  </item_model>
+  <item_model id="item_158">
+    <image value="mediaEX/Treasure/155凉州马.bmp" />
+  </item_model>
+  <item_model id="item_159">
+    <image value="mediaEX/Treasure/155凉州马.bmp" />
+  </item_model>
+  <item_model id="item_160">
+    <image value="mediaEX/Treasure/155凉州马.bmp" />
+  </item_model>
+  <item_model id="item_161">
+    <image value="mediaEX/Treasure/155凉州马.bmp" />
+  </item_model>
+  <item_model id="item_162">
+    <image value="mediaEX/Treasure/199备用马.bmp" />
+  </item_model>
+  <item_model id="item_163">
+    <image value="mediaEX/Treasure/199备用马.bmp" />
+  </item_model>
+  <item_model id="item_164">
+    <image value="mediaEX/Treasure/199备用马.bmp" />
+  </item_model>
+  <item_model id="item_165">
+    <image value="mediaEX/Treasure/199备用马.bmp" />
+  </item_model>
+  <item_model id="item_166">
+    <image value="mediaEX/Treasure/199备用马.bmp" />
+  </item_model>
+  <item_model id="item_167">
+    <image value="mediaEX/Treasure/199备用马.bmp" />
+  </item_model>
+  <item_model id="item_199">
+    <image value="mediaEX/Treasure/199备用马.bmp" />
+  </item_model>
+  <item_model id="item_200">
+    <image value="mediaEX/Treasure/200黄巾军兵符.png" />
+  </item_model>
+  <item_model id="item_201">
+    <image value="mediaEX/Treasure/201东州兵兵符.png" />
+  </item_model>
+  <item_model id="item_202">
+    <image value="mediaEX/Treasure/202陷阵营兵符.png" />
+  </item_model>
+  <item_model id="item_203">
+    <image value="mediaEX/Treasure/203飞熊兵兵符.png" />
+  </item_model>
+  <item_model id="item_204">
+    <image value="mediaEX/Treasure/204虎贲虎卫兵符.png" />
+  </item_model>
+  <item_model id="item_205">
+    <image value="mediaEX/Treasure/205西凉铁骑兵符.png" />
+  </item_model>
+  <item_model id="item_206">
+    <image value="mediaEX/Treasure/206无当飞军兵符.png" />
+  </item_model>
+  <item_model id="item_207">
+    <image value="mediaEX/Treasure/207解烦营兵符.png" />
+  </item_model>
+  <item_model id="item_208">
+    <image value="mediaEX/Treasure/208先登营兵符.png" />
+  </item_model>
+  <item_model id="item_209">
+    <image value="mediaEX/Treasure/209大戟士兵符.png" />
+  </item_model>
+  <item_model id="item_210">
+    <image value="mediaEX/Treasure/210役兽部队兵符.png" />
+  </item_model>
+  <item_model id="item_211">
+    <image value="mediaEX/Treasure/211元戎弩兵兵符.png" />
+  </item_model>
+  <item_model id="item_212">
+    <image value="mediaEX/Treasure/212丹阳兵兵符.png" />
+  </item_model>
+  <item_model id="item_213">
+    <image value="mediaEX/Treasure/213锦帆军兵符.png" />
+  </item_model>
+  <item_model id="item_214">
+    <image value="mediaEX/Treasure/214白耳军兵符.png" />
+  </item_model>
+  <item_model id="item_215">
+    <image value="mediaEX/Treasure/215羌骑兵兵符.png" />
+  </item_model>
+  <item_model id="item_216">
+    <image value="mediaEX/Treasure/216乌丸兵兵符.png" />
+  </item_model>
+  <item_model id="item_217">
+    <image value="mediaEX/Treasure/217匈奴兵兵符.png" />
+  </item_model>
+  <item_model id="item_218">
+    <image value="mediaEX/Treasure/218蛮族兵兵符.png" />
+  </item_model>
+  <item_model id="item_219">
+    <image value="mediaEX/Treasure/219巨象兵兵符.png" />
+  </item_model>
+  <item_model id="item_220">
+    <image value="mediaEX/Treasure/220藤甲兵兵符.png" />
+  </item_model>
+  <item_model id="item_221">
+    <image value="mediaEX/Treasure/221虎豹骑兵符.png" />
+  </item_model>
+  <item_model id="item_222">
+    <image value="mediaEX/Treasure/222青州兵兵符.png" />
+  </item_model>
+  <item_model id="item_223">
+    <image value="mediaEX/Treasure/223山越兵兵符.png" />
+  </item_model>
+  <item_model id="item_224">
+    <image value="mediaEX/Treasure/224五溪蛮族兵符.png" />
+  </item_model>
+  <item_model id="item_225">
+    <image value="mediaEX/Treasure/225白马义从兵符.png" />
+  </item_model>
+  <item_model id="item_226">
+    <image value="mediaEX/Treasure/226铁车兵兵符.png" />
+  </item_model>
+  <item_model id="item_299">
+    <image value="mediaEX/Treasure/299备用兵符.bmp" />
+  </item_model>
+  <item_model id="item_300">
+    <image value="mediaEX/Treasure/300七星宝刀.bmp" />
+  </item_model>
+  <item_model id="item_301">
+    <image value="mediaEX/Treasure/301倚天剑.bmp" />
+  </item_model>
+  <item_model id="item_302">
+    <image value="mediaEX/Treasure/302青釭剑.bmp" />
+  </item_model>
+  <item_model id="item_303">
+    <image value="mediaEX/Treasure/303雌雄一对剑.bmp" />
+  </item_model>
+  <item_model id="item_304">
+    <image value="mediaEX/Treasure/304方天画戟.bmp" />
+  </item_model>
+  <item_model id="item_305">
+    <image value="mediaEX/Treasure/305青龙偃月刀.bmp" />
+  </item_model>
+  <item_model id="item_306">
+    <image value="mediaEX/Treasure/306蛇矛.bmp" />
+  </item_model>
+  <item_model id="item_307">
+    <image value="mediaEX/Treasure/307斩蛇剑.bmp" />
+  </item_model>
+  <item_model id="item_308">
+    <image value="mediaEX/Treasure/308干将.bmp" />
+  </item_model>
+  <item_model id="item_309">
+    <image value="mediaEX/Treasure/309莫邪.bmp" />
+  </item_model>
+  <item_model id="item_310">
+    <image value="mediaEX/Treasure/310古锭刀.bmp" />
+  </item_model>
+  <item_model id="item_311">
+    <image value="mediaEX/Treasure/311神刀.bmp" />
+  </item_model>
+  <item_model id="item_312">
+    <image value="mediaEX/Treasure/312百辟刀.bmp" />
+  </item_model>
+  <item_model id="item_313">
+    <image value="mediaEX/Treasure/313吴钩.bmp" />
+  </item_model>
+  <item_model id="item_314">
+    <image value="mediaEX/Treasure/314锯齿刀.bmp" />
+  </item_model>
+  <item_model id="item_315">
+    <image value="mediaEX/Treasure/315环首刀.bmp" />
+  </item_model>
+  <item_model id="item_316">
+    <image value="mediaEX/Treasure/316凤嘴刀.bmp" />
+  </item_model>
+  <item_model id="item_317">
+    <image value="mediaEX/Treasure/317眉尖刀.bmp" />
+  </item_model>
+  <item_model id="item_318">
+    <image value="mediaEX/Treasure/318大杆刀.bmp" />
+  </item_model>
+  <item_model id="item_319">
+    <image value="mediaEX/Treasure/319大刀.bmp" />
+  </item_model>
+  <item_model id="item_320">
+    <image value="mediaEX/Treasure/320金马槊.bmp" />
+  </item_model>
+  <item_model id="item_321">
+    <image value="mediaEX/Treasure/321枣木槊.bmp" />
+  </item_model>
+  <item_model id="item_322">
+    <image value="mediaEX/Treasure/322三丈矛.bmp" />
+  </item_model>
+  <item_model id="item_323">
+    <image value="mediaEX/Treasure/323蚩尤斧.bmp" />
+  </item_model>
+  <item_model id="item_324">
+    <image value="mediaEX/Treasure/324蒺藜棒.bmp" />
+  </item_model>
+  <item_model id="item_325">
+    <image value="mediaEX/Treasure/325铁瓜锤.bmp" />
+  </item_model>
+  <item_model id="item_326">
+    <image value="mediaEX/Treasure/326铜锤.bmp" />
+  </item_model>
+  <item_model id="item_327">
+    <image value="mediaEX/Treasure/327轩辕剑.bmp" />
+  </item_model>
+  <item_model id="item_328">
+    <image value="mediaEX/Treasure/328绿沉枪.bmp" />
+  </item_model>
+  <item_model id="item_329">
+    <image value="mediaEX/Treasure/329铁蒺藜骨朵.bmp" />
+  </item_model>
+  <item_model id="item_330">
+    <image value="mediaEX/Treasure/330紫电.bmp" />
+  </item_model>
+  <item_model id="item_331">
+    <image value="mediaEX/Treasure/331虎头湛金枪.bmp" />
+  </item_model>
+  <item_model id="item_332">
+    <image value="mediaEX/Treasure/332涯角枪.bmp" />
+  </item_model>
+  <item_model id="item_333">
+    <image value="mediaEX/Treasure/333钢长刀.bmp" />
+  </item_model>
+  <item_model id="item_334">
+    <image value="mediaEX/Treasure/334鬼神.bmp" />
+  </item_model>
+  <item_model id="item_335">
+    <image value="mediaEX/Treasure/335沥泉枪.bmp" />
+  </item_model>
+  <item_model id="item_336">
+    <image value="mediaEX/Treasure/336双铁戟.bmp" />
+  </item_model>
+  <item_model id="item_337">
+    <image value="mediaEX/Treasure/337方天戟.bmp" />
+  </item_model>
+  <item_model id="item_338">
+    <image value="mediaEX/Treasure/338铁脊蛇矛.bmp" />
+  </item_model>
+  <item_model id="item_339">
+    <image value="mediaEX/Treasure/339三尖刀.bmp" />
+  </item_model>
+  <item_model id="item_340">
+    <image value="mediaEX/Treasure/340大斧.bmp" />
+  </item_model>
+  <item_model id="item_341">
+    <image value="mediaEX/Treasure/341铁鞭.bmp" />
+  </item_model>
+  <item_model id="item_342">
+    <image value="mediaEX/Treasure/342铁锤.bmp" />
+  </item_model>
+  <item_model id="item_399">
+    <image value="mediaEX/Treasure/399备用兵刃.bmp" />
+  </item_model>
+  <item_model id="item_400">
+    <image value="mediaEX/Treasure/400流星锤.bmp" />
+  </item_model>
+  <item_model id="item_401">
+    <image value="mediaEX/Treasure/401飞刀.bmp" />
+  </item_model>
+  <item_model id="item_402">
+    <image value="mediaEX/Treasure/402飞刀.bmp" />
+  </item_model>
+  <item_model id="item_403">
+    <image value="mediaEX/Treasure/403短戟.bmp" />
+  </item_model>
+  <item_model id="item_404">
+    <image value="mediaEX/Treasure/404短戟.bmp" />
+  </item_model>
+  <item_model id="item_405">
+    <image value="mediaEX/Treasure/405手戟.bmp" />
+  </item_model>
+  <item_model id="item_406">
+    <image value="mediaEX/Treasure/406手戟.bmp" />
+  </item_model>
+  <item_model id="item_407">
+    <image value="mediaEX/Treasure/407铁锁.bmp" />
+  </item_model>
+  <item_model id="item_408">
+    <image value="mediaEX/Treasure/408飞锤.bmp" />
+  </item_model>
+  <item_model id="item_409">
+    <image value="mediaEX/Treasure/409梅花袖箭.bmp" />
+  </item_model>
+  <item_model id="item_410">
+    <image value="mediaEX/Treasure/410袖箭.bmp" />
+  </item_model>
+  <item_model id="item_496">
+    <image value="mediaEX/Treasure/499备用暗器.bmp" />
+  </item_model>
+  <item_model id="item_497">
+    <image value="mediaEX/Treasure/499备用暗器.bmp" />
+  </item_model>
+  <item_model id="item_498">
+    <image value="mediaEX/Treasure/499备用暗器.bmp" />
+  </item_model>
+  <item_model id="item_499">
+    <image value="mediaEX/Treasure/499备用暗器.bmp" />
+  </item_model>
+  <item_model id="item_500">
+    <image value="mediaEX/Treasure/500养由基弓.bmp" />
+  </item_model>
+  <item_model id="item_501">
+    <image value="mediaEX/Treasure/501李广弓.bmp" />
+  </item_model>
+  <item_model id="item_502">
+    <image value="mediaEX/Treasure/502檀弓.bmp" />
+  </item_model>
+  <item_model id="item_503">
+    <image value="mediaEX/Treasure/503檀弓.bmp" />
+  </item_model>
+  <item_model id="item_504">
+    <image value="mediaEX/Treasure/504东胡飞弓.bmp" />
+  </item_model>
+  <item_model id="item_505">
+    <image value="mediaEX/Treasure/505东胡飞弓.bmp" />
+  </item_model>
+  <item_model id="item_506">
+    <image value="mediaEX/Treasure/506貊弓.bmp" />
+  </item_model>
+  <item_model id="item_507">
+    <image value="mediaEX/Treasure/507貊弓.bmp" />
+  </item_model>
+  <item_model id="item_508">
+    <image value="mediaEX/Treasure/508宝雕弓.bmp" />
+  </item_model>
+  <item_model id="item_509">
+    <image value="mediaEX/Treasure/509连弩.bmp" />
+  </item_model>
+  <item_model id="item_510">
+    <image value="mediaEX/Treasure/510万石弓.bmp" />
+  </item_model>
+  <item_model id="item_511">
+    <image value="mediaEX/Treasure/511阿拉什弓.bmp" />
+  </item_model>
+  <item_model id="item_596">
+    <image value="mediaEX/Treasure/599备用弓.bmp" />
+  </item_model>
+  <item_model id="item_597">
+    <image value="mediaEX/Treasure/599备用弓.bmp" />
+  </item_model>
+  <item_model id="item_598">
+    <image value="mediaEX/Treasure/599备用弓.bmp" />
+  </item_model>
+  <item_model id="item_599">
+    <image value="mediaEX/Treasure/599备用弓.bmp" />
+  </item_model>
+  <item_model id="item_600">
+    <image value="mediaEX/Treasure/600孙子兵法.bmp" />
+  </item_model>
+  <item_model id="item_601">
+    <image value="mediaEX/Treasure/601兵法二十四篇.bmp" />
+  </item_model>
+  <item_model id="item_602">
+    <image value="mediaEX/Treasure/602孟徳新书.bmp" />
+  </item_model>
+  <item_model id="item_603">
+    <image value="mediaEX/Treasure/603六韬.bmp" />
+  </item_model>
+  <item_model id="item_604">
+    <image value="mediaEX/Treasure/604三略.bmp" />
+  </item_model>
+  <item_model id="item_605">
+    <image value="mediaEX/Treasure/605吴子.bmp" />
+  </item_model>
+  <item_model id="item_606">
+    <image value="mediaEX/Treasure/606尉缭子.bmp" />
+  </item_model>
+  <item_model id="item_607">
+    <image value="mediaEX/Treasure/607战国策.bmp" />
+  </item_model>
+  <item_model id="item_608">
+    <image value="mediaEX/Treasure/608司马法.bmp" />
+  </item_model>
+  <item_model id="item_609">
+    <image value="mediaEX/Treasure/609墨子.bmp" />
+  </item_model>
+  <item_model id="item_610">
+    <image value="mediaEX/Treasure/610太平要术.bmp" />
+  </item_model>
+  <item_model id="item_611">
+    <image value="mediaEX/Treasure/611论语集解.bmp" />
+  </item_model>
+  <item_model id="item_612">
+    <image value="mediaEX/Treasure/612典论.bmp" />
+  </item_model>
+  <item_model id="item_613">
+    <image value="mediaEX/Treasure/613博弈论.bmp" />
+  </item_model>
+  <item_model id="item_614">
+    <image value="mediaEX/Treasure/614时要论.bmp" />
+  </item_model>
+  <item_model id="item_615">
+    <image value="mediaEX/Treasure/615治论.bmp" />
+  </item_model>
+  <item_model id="item_616">
+    <image value="mediaEX/Treasure/616辩道论.bmp" />
+  </item_model>
+  <item_model id="item_617">
+    <image value="mediaEX/Treasure/617乾象历注.bmp" />
+  </item_model>
+  <item_model id="item_618">
+    <image value="mediaEX/Treasure/618孝经传.bmp" />
+  </item_model>
+  <item_model id="item_619">
+    <image value="mediaEX/Treasure/619仇国论.bmp" />
+  </item_model>
+  <item_model id="item_620">
+    <image value="mediaEX/Treasure/620西蜀地形图.bmp" />
+  </item_model>
+  <item_model id="item_621">
+    <image value="mediaEX/Treasure/621平蛮指掌图.bmp" />
+  </item_model>
+  <item_model id="item_622">
+    <image value="mediaEX/Treasure/622孙膑兵法.bmp" />
+  </item_model>
+  <item_model id="item_623">
+    <image value="mediaEX/Treasure/623魏公子兵法.bmp" />
+  </item_model>
+  <item_model id="item_624">
+    <image value="mediaEX/Treasure/624韩非子.bmp" />
+  </item_model>
+  <item_model id="item_625">
+    <image value="mediaEX/Treasure/625管子.bmp" />
+  </item_model>
+  <item_model id="item_626">
+    <image value="mediaEX/Treasure/626商君书.bmp" />
+  </item_model>
+  <item_model id="item_627">
+    <image value="mediaEX/Treasure/627晏子春秋.bmp" />
+  </item_model>
+  <item_model id="item_628">
+    <image value="mediaEX/Treasure/628周书阴符.bmp" />
+  </item_model>
+  <item_model id="item_629">
+    <image value="mediaEX/Treasure/629四民月令.bmp" />
+  </item_model>
+  <item_model id="item_630">
+    <image value="mediaEX/Treasure/630盐铁论.bmp" />
+  </item_model>
+  <item_model id="item_631">
+    <image value="mediaEX/Treasure/631春秋左氏传.bmp" />
+  </item_model>
+  <item_model id="item_632">
+    <image value="mediaEX/Treasure/632史记.bmp" />
+  </item_model>
+  <item_model id="item_633">
+    <image value="mediaEX/Treasure/633汉书.bmp" />
+  </item_model>
+  <item_model id="item_634">
+    <image value="mediaEX/Treasure/634吕氏春秋.bmp" />
+  </item_model>
+  <item_model id="item_635">
+    <image value="mediaEX/Treasure/635吴越春秋.bmp" />
+  </item_model>
+  <item_model id="item_636">
+    <image value="mediaEX/Treasure/636列女传.bmp" />
+  </item_model>
+  <item_model id="item_637">
+    <image value="mediaEX/Treasure/637淮南子.bmp" />
+  </item_model>
+  <item_model id="item_638">
+    <image value="mediaEX/Treasure/638老子.bmp" />
+  </item_model>
+  <item_model id="item_639">
+    <image value="mediaEX/Treasure/639庄子.bmp" />
+  </item_model>
+  <item_model id="item_640">
+    <image value="mediaEX/Treasure/640论语.bmp" />
+  </item_model>
+  <item_model id="item_641">
+    <image value="mediaEX/Treasure/641诗经.bmp" />
+  </item_model>
+  <item_model id="item_642">
+    <image value="mediaEX/Treasure/642书经.bmp" />
+  </item_model>
+  <item_model id="item_643">
+    <image value="mediaEX/Treasure/643易经.bmp" />
+  </item_model>
+  <item_model id="item_644">
+    <image value="mediaEX/Treasure/644礼记.bmp" />
+  </item_model>
+  <item_model id="item_645">
+    <image value="mediaEX/Treasure/645青囊书.bmp" />
+  </item_model>
+  <item_model id="item_646">
+    <image value="mediaEX/Treasure/646太平清领道.bmp" />
+  </item_model>
+  <item_model id="item_647">
+    <image value="mediaEX/Treasure/647伤寒杂病论.bmp" />
+  </item_model>
+  <item_model id="item_648">
+    <image value="mediaEX/Treasure/648遁甲天书.bmp" />
+  </item_model>
+  <item_model id="item_649">
+    <image value="mediaEX/Treasure/649山海经.bmp" />
+  </item_model>
+  <item_model id="item_650">
+    <image value="mediaEX/Treasure/650济河论.bmp" />
+  </item_model>
+  <item_model id="item_651">
+    <image value="mediaEX/Treasure/651八阵总述.bmp" />
+  </item_model>
+  <item_model id="item_652">
+    <image value="mediaEX/Treasure/652摩奴法论.bmp" />
+  </item_model>
+  <item_model id="item_653">
+    <image value="mediaEX/Treasure/653佛典.bmp" />
+  </item_model>
+  <item_model id="item_654">
+    <image value="mediaEX/Treasure/654战术论.bmp" />
+  </item_model>
+  <item_model id="item_655">
+    <image value="mediaEX/Treasure/655素问.bmp" />
+  </item_model>
+  <item_model id="item_656">
+    <image value="mediaEX/Treasure/656灵枢.bmp" />
+  </item_model>
+  <item_model id="item_657">
+    <image value="mediaEX/Treasure/657神农本草经.bmp" />
+  </item_model>
+  <item_model id="item_658">
+    <image value="mediaEX/Treasure/658荀子.bmp" />
+  </item_model>
+  <item_model id="item_659">
+    <image value="mediaEX/Treasure/659鬼谷子.bmp" />
+  </item_model>
+  <item_model id="item_660">
+    <image value="mediaEX/Treasure/660冲虚经.bmp" />
+  </item_model>
+  <item_model id="item_661">
+    <image value="mediaEX/Treasure/661枪阵广记.bmp" />
+  </item_model>
+  <item_model id="item_662">
+    <image value="mediaEX/Treasure/662长戟录.bmp" />
+  </item_model>
+  <item_model id="item_663">
+    <image value="mediaEX/Treasure/663墨家机关术.bmp" />
+  </item_model>
+  <item_model id="item_664">
+    <image value="mediaEX/Treasure/664鲁公秘录.bmp" />
+  </item_model>
+  <item_model id="item_665">
+    <image value="mediaEX/Treasure/665李将军射法.bmp" />
+  </item_model>
+  <item_model id="item_666">
+    <image value="mediaEX/Treasure/666车悬战法.bmp" />
+  </item_model>
+  <item_model id="item_667">
+    <image value="mediaEX/Treasure/699备用书籍.bmp" />
+  </item_model>
+  <item_model id="item_699">
+    <image value="mediaEX/Treasure/699备用书籍.bmp" />
+  </item_model>
+  <item_model id="item_700">
+    <image value="mediaEX/Treasure/700大克鼎.bmp" />
+  </item_model>
+  <item_model id="item_701">
+    <image value="mediaEX/Treasure/701毛公鼎.bmp" />
+  </item_model>
+  <item_model id="item_702">
+    <image value="mediaEX/Treasure/702大盂鼎.bmp" />
+  </item_model>
+  <item_model id="item_703">
+    <image value="mediaEX/Treasure/703饕餮纹鼎.bmp" />
+  </item_model>
+  <item_model id="item_704">
+    <image value="mediaEX/Treasure/704涂漆鼎.bmp" />
+  </item_model>
+  <item_model id="item_705">
+    <image value="mediaEX/Treasure/705鎏金博山炉.bmp" />
+  </item_model>
+  <item_model id="item_706">
+    <image value="mediaEX/Treasure/706加彩博山炉.bmp" />
+  </item_model>
+  <item_model id="item_707">
+    <image value="mediaEX/Treasure/707青铜博山炉.bmp" />
+  </item_model>
+  <item_model id="item_708">
+    <image value="mediaEX/Treasure/708白羽扇.bmp" />
+  </item_model>
+  <item_model id="item_709">
+    <image value="mediaEX/Treasure/709羽扇.bmp" />
+  </item_model>
+  <item_model id="item_710">
+    <image value="mediaEX/Treasure/710神兽砚.bmp" />
+  </item_model>
+  <item_model id="item_711">
+    <image value="mediaEX/Treasure/711长信宫灯.bmp" />
+  </item_model>
+  <item_model id="item_712">
+    <image value="mediaEX/Treasure/712牛灯.bmp" />
+  </item_model>
+  <item_model id="item_713">
+    <image value="mediaEX/Treasure/713青釉谷仓罐.bmp" />
+  </item_model>
+  <item_model id="item_714">
+    <image value="mediaEX/Treasure/799备用珍品.bmp" />
+  </item_model>
+</pk>

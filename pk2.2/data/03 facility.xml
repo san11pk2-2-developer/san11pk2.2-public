@@ -1,0 +1,645 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<pk trace="false" utf8="true">
+  <!--AUTHOR: keehl102-->
+  <!--TOOL: pkHH 1.11.0.1(by 氕氘氚)-->
+  <facility id="0">
+    <auto_attack value="true" />
+    <counter_attack value="true" />
+    <energy_heal value="true" />
+    <duel_chance_inc value="false" />
+    <repairable value="true" />
+    <damage_buff value="false" />
+    <no_military value="2" />
+    <no_trap value="2" />
+  </facility>
+  <facility id="1">
+    <auto_attack value="true" />
+    <counter_attack value="true" />
+    <energy_heal value="true" />
+    <duel_chance_inc value="false" />
+    <repairable value="true" />
+    <damage_buff value="false" />
+    <no_military value="2" />
+    <no_trap value="2" />
+  </facility>
+  <facility id="2">
+    <auto_attack value="true" />
+    <counter_attack value="true" />
+    <energy_heal value="true" />
+    <duel_chance_inc value="false" />
+    <repairable value="true" />
+    <damage_buff value="false" />
+    <no_military value="2" />
+    <no_trap value="2" />
+  </facility>
+  <facility id="3">
+    <auto_attack value="false" />
+    <counter_attack value="true" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="true" />
+    <damage_buff value="false" />
+    <no_military value="2" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="4">
+    <auto_attack value="false" />
+    <counter_attack value="true" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="true" />
+    <damage_buff value="false" />
+    <no_military value="2" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="5">
+    <auto_attack value="false" />
+    <counter_attack value="true" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="true" />
+    <damage_buff value="false" />
+    <no_military value="2" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="6">
+    <auto_attack value="true" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="true" />
+    <damage_buff value="false" />
+    <no_military value="2" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="7">
+    <auto_attack value="true" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="true" />
+    <damage_buff value="false" />
+    <no_military value="2" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="8">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="true" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="9">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="true" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="10">
+    <auto_attack value="true" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="true" />
+    <damage_buff value="false" />
+    <no_military value="2" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="11">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="true" />
+    <repairable value="true" />
+    <damage_buff value="false" />
+    <no_military value="2" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="12">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="true" />
+    <duel_chance_inc value="false" />
+    <repairable value="true" />
+    <damage_buff value="false" />
+    <no_military value="2" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="13">
+    <auto_attack value="true" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="true" />
+    <damage_buff value="false" />
+    <no_military value="2" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="14">
+    <auto_attack value="true" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="true" />
+    <damage_buff value="false" />
+    <no_military value="2" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="15">
+    <auto_attack value="true" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="true" />
+    <damage_buff value="false" />
+    <no_military value="2" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="16">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="true" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="17">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="true" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="18">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="true" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="19">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="true" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="20">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="true" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="21">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="true" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="22">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="true" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="23">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="true" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="24">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="true" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="25">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="true" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="26">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="true" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="27">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="true" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="28">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="true" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="29">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="true" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="30">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="false" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="31">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="false" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="32">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="false" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="33">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="false" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="34">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="false" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="35">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="false" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="36">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="false" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="37">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="false" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="38">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="false" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="39">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="false" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="40">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="false" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="41">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="false" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="42">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="false" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="43">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="false" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="44">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="false" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="45">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="false" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="46">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="false" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="47">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="false" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="48">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="false" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="49">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="false" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="50">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="false" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="51">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="false" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="52">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="false" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="53">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="false" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="54">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="false" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="55">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="false" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="56">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="false" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="57">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="false" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="58">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="false" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="59">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="false" />
+    <damage_buff value="false" />
+    <no_military value="0" />
+    <no_trap value="0" />
+  </facility>
+  <facility id="60">
+    <auto_attack value="true" />
+    <counter_attack value="true" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="true" />
+    <damage_buff value="false" />
+    <no_military value="2" />
+    <no_trap value="2" />
+  </facility>
+  <facility id="61">
+    <auto_attack value="true" />
+    <counter_attack value="true" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="true" />
+    <damage_buff value="false" />
+    <no_military value="2" />
+    <no_trap value="2" />
+  </facility>
+  <facility id="62">
+    <auto_attack value="true" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="true" />
+    <damage_buff value="false" />
+    <no_military value="2" />
+    <no_trap value="2" />
+  </facility>
+  <facility id="63">
+    <auto_attack value="false" />
+    <counter_attack value="false" />
+    <energy_heal value="false" />
+    <duel_chance_inc value="false" />
+    <repairable value="false" />
+    <damage_buff value="false" />
+    <no_military value="2" />
+    <no_trap value="2" />
+  </facility>
+</pk>

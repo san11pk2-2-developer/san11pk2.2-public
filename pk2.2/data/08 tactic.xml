@@ -1,0 +1,101 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<pk trace="false" utf8="true">
+  <!--AUTHOR: keehl102-->
+  <!--TOOL: pkHH 1.11.0.1(by 氕氘氚)-->
+  <tactic id="0">
+    <duel value="false" />
+  </tactic>
+  <tactic id="1">
+    <duel value="true" />
+  </tactic>
+  <tactic id="2">
+    <duel value="false" />
+  </tactic>
+  <tactic id="3">
+    <duel value="true" />
+  </tactic>
+  <tactic id="4">
+    <duel value="false" />
+  </tactic>
+  <tactic id="5">
+    <duel value="false" />
+  </tactic>
+  <tactic id="6">
+    <duel value="false" />
+  </tactic>
+  <tactic id="7">
+    <duel value="false" />
+  </tactic>
+  <tactic id="8">
+    <duel value="false" />
+  </tactic>
+  <tactic id="9">
+    <duel value="true" />
+  </tactic>
+  <tactic id="10">
+    <duel value="true" />
+  </tactic>
+  <tactic id="11">
+    <duel value="true" />
+  </tactic>
+  <tactic id="12">
+    <duel value="false" />
+  </tactic>
+  <tactic id="13">
+    <duel value="false" />
+  </tactic>
+  <tactic id="14">
+    <duel value="false" />
+  </tactic>
+  <tactic id="15">
+    <duel value="false" />
+  </tactic>
+  <tactic id="16">
+    <duel value="false" />
+  </tactic>
+  <tactic id="17">
+    <duel value="true" />
+  </tactic>
+  <tactic id="18">
+    <duel value="false" />
+  </tactic>
+  <tactic id="19">
+    <duel value="false" />
+  </tactic>
+  <tactic id="20">
+    <duel value="false" />
+  </tactic>
+  <tactic id="21">
+    <duel value="false" />
+  </tactic>
+  <tactic id="22">
+    <duel value="false" />
+  </tactic>
+  <tactic id="23">
+    <duel value="false" />
+  </tactic>
+  <tactic id="24">
+    <duel value="false" />
+  </tactic>
+  <tactic id="25">
+    <duel value="false" />
+  </tactic>
+  <tactic id="26">
+    <duel value="false" />
+  </tactic>
+  <tactic id="27">
+    <duel value="false" />
+  </tactic>
+  <tactic id="28">
+    <duel value="false" />
+  </tactic>
+  <tactic id="29">
+    <duel value="false" />
+  </tactic>
+  <tactic id="30">
+    <duel value="false" />
+  </tactic>
+  <tactic id="31">
+    <duel value="false" />
+  </tactic>
+</pk>

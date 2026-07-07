@@ -1,0 +1,115 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<pk trace="false" utf8="true">
+  <!--AUTHOR: keehl102-->
+  <!--TOOL: pkHH 1.11.0.1(by 氕氘氚)-->
+  <city_default>
+    <max_gold value="100000" />
+    <max_gold_ex value="0" />
+    <max_food value="1000000" />
+    <max_food_ex value="0" />
+    <max_troops value="100000" />
+    <max_troops_ex value="0" />
+    <max_weapons 剑="100000" 枪="100000" 戟="100000" 弩="100000" 马="100000" 冲车="100" 井阑="100" 投石="100" 木兽="100" 走舸="100" 楼船="100" 斗舰="100" />
+    <max_weapons_ex 剑="0" 枪="0" 戟="0" 弩="0" 马="0" 冲车="0" 井阑="0" 投石="0" 木兽="0" 走舸="0" 楼船="0" 斗舰="0" />
+  </city_default>
+  <gate_default>
+    <max_gold value="80000" />
+    <max_gold_ex value="100000" />
+    <max_food value="800000" />
+    <max_food_ex value="1000000" />
+    <max_troops value="80000" />
+    <max_troops_ex value="100000" />
+    <max_weapons 剑="30000" 枪="80000" 戟="80000" 弩="80000" 马="80000" 冲车="100" 井阑="100" 投石="100" 木兽="100" 走舸="100" 楼船="100" 斗舰="100" />
+    <max_weapons_ex 剑="60000" 枪="100000" 戟="100000" 弩="100000" 马="100000" 冲车="100" 井阑="100" 投石="100" 木兽="100" 走舸="100" 楼船="100" 斗舰="100" />
+  </gate_default>
+  <base id="2">
+    <max_troops value="120000" />
+  </base>
+  <base id="3">
+    <max_troops value="150000" />
+  </base>
+  <base id="5">
+    <max_troops value="120000" />
+  </base>
+  <base id="6">
+    <max_troops value="130000" />
+  </base>
+  <base id="7">
+    <max_troops value="120000" />
+  </base>
+  <base id="8">
+    <max_troops value="120000" />
+  </base>
+  <base id="9">
+    <max_troops value="120000" />
+  </base>
+  <base id="10">
+    <max_troops value="150000" />
+  </base>
+  <base id="11">
+    <max_troops value="150000" />
+  </base>
+  <base id="12">
+    <max_troops value="150000" />
+  </base>
+  <base id="13">
+    <max_troops value="150000" />
+  </base>
+  <base id="14">
+    <max_troops value="120000" />
+  </base>
+  <base id="15">
+    <max_troops value="130000" />
+  </base>
+  <base id="16">
+    <max_troops value="150000" />
+  </base>
+  <base id="17">
+    <max_troops value="130000" />
+  </base>
+  <base id="22">
+    <max_troops value="130000" />
+  </base>
+  <base id="23">
+    <max_troops value="150000" />
+  </base>
+  <base id="24">
+    <max_troops value="120000" />
+  </base>
+  <base id="25">
+    <max_troops value="120000" />
+  </base>
+  <base id="26">
+    <max_troops value="150000" />
+  </base>
+  <base id="29">
+    <max_troops value="150000" />
+  </base>
+  <base id="30">
+    <max_troops value="150000" />
+  </base>
+  <base id="31">
+    <max_troops value="120000" />
+  </base>
+  <base id="33">
+    <max_troops value="120000" />
+  </base>
+  <base id="34">
+    <max_troops value="120000" />
+  </base>
+  <base id="36">
+    <max_troops value="150000" />
+  </base>
+  <base id="38">
+    <max_troops value="150000" />
+  </base>
+  <base id="39">
+    <max_troops value="130000" />
+  </base>
+  <base id="40">
+    <max_troops value="120000" />
+  </base>
+  <base id="41">
+    <max_troops value="120000" />
+  </base>
+</pk>

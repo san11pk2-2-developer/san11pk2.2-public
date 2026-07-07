@@ -1,0 +1,122 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<pk trace="false" utf8="true">
+  <!--AUTHOR: "keehl102"-->
+  <!--建设命令bug修正-->
+  <fix_build_bug value="true" />
+  <!--内政设施直接3级-->
+  <facility_to_level3 value="true" />
+  <!--内政设施显示耐久-->
+  <gov_facility_show_hp_bar value="false" />
+  <!--设施单挑率上升-->
+  <facility.duel_chance_inc value="20" />
+  <!--特色城市打折-->
+  <tokusan.sale_rate value="0.7" />
+  <!--生产相关能力-->
+  <weapon_produce shipyard_skill="83" workshop_skill="82" stable_skill="81" stat="3" smith_skill="80" />
+  <!--巡查相关能力-->
+  <inspection stat="0" />
+  <!--征兵相关能力-->
+  <recruit skill="79" stat="4" />
+  <!--训练相关能力-->
+  <train stat="1" />
+  <!--军制改革上升-->
+  <military_reform value="3000" />
+  <!--骑射对森林无效-->
+  <kisha_no_forest value="true" />
+  <!--初级难度伤害-->
+  <damage_penalty 特级="0.85" 上级="1.00" 初级="1.00" />
+  <!--兵种克制-->
+  <weapon.strong value="1.15" />
+  <!--兵种被克-->
+  <weapon.weak value="0.85" />
+  <!--敌军出征提示-->
+  <attack_alert value="true" />
+  <!--战法连击-->
+  <tactics_rensen value="true" />
+  <!--能力培育限制-->
+  <person.limited_training value="true" />
+  <!--能力上升所需经验-->
+  <person.exp_per_stat value="100" />
+  <!--新武将相性随机设定-->
+  <person.aishou_randomize value="true" />
+  <!--新武将出生地随机设定-->
+  <person.birthplace_reset value="true" />
+  <!--寿命最大值-->
+  <person.max_age value="99" />
+  <!--能力经验最大值-->
+  <person.max_statexp value="3000" />
+  <!--能力最大值-->
+  <person.max_stat value="120" />
+  <!--宝物增幅规则-->
+  <item_stat_op_method value="1" />
+  <!--单挑禁止换人-->
+  <duel.one_on_one value="false" />
+  <!--单挑时显示附加武力-->
+  <duel.show_sub_strength value="false" />
+  <!--单挑开始三人都出场-->
+  <dule.start_with_all value="false" />
+  <!--落石生成率-->
+  <rockfall_rate value="10" />
+  <!--业火种bug修正-->
+  <fix_trap_bug value="true" />
+  <!--练成炸药bug修正-->
+  <fix_explosive_bug value="true" />
+  <!--允许落石-->
+  <use_rockfall value="true" />
+  <!--结义无视性别-->
+  <allow_opposite_sex_gikyoudai value="true" />
+  <!--仲介技巧-->
+  <gikyoudai_tp_cost value="500" />
+  <!--婚姻无视性别-->
+  <allow_same_sex_marriage value="false" />
+  <!--婚姻技巧-->
+  <marriage_tp_cost value="500" />
+  <!--计略显示暴击图-->
+  <strategy_cutin value="true" />
+  <!--不活动时无视输入-->
+  <control.ignore_inactive_input value="true" />
+  <!--委任军团控制-->
+  <sub_district_controls value="true" />
+  <!--控制军团使用玩家行动力-->
+  <sub_district_controls.use_player_ap value="true" />
+  <!--据点跳转快捷键-->
+  <use_jumplist_hotkey value="false" />
+  <!--AI论客生效-->
+  <enable_com_ronkyaku value="true" />
+  <!--鼠标选定区格-->
+  <control.hex_based value="true" />
+  <!--禁止吸收合并-->
+  <disable_merge value="false" />
+  <!--显示势力进行log-->
+  <use_translucent_historylog value="false" />
+  <!--显示武将对话log-->
+  <use_translucent_balloonlog value="false" />
+  <!--语音调节音量-->
+  <volume.voice.sync value="true" />
+  <!--最大气力-->
+  <部队.最大气力 value="120" />
+  <!--熟练兵最大气力-->
+  <部队.熟练兵最大气力 value="150" />
+  <!--港关.最大兵力-->
+  <港关.最大兵力 value="80000" />
+  <!--港关.扩展港关最大兵力-->
+  <港关.扩展港关最大兵力 value="150000" />
+  <!--港关.最大金钱-->
+  <港关.最大金钱 value="80000" />
+  <!--港关.扩展港关最大金钱-->
+  <港关.扩展港关最大金钱 value="150000" />
+  <!--港关.最大兵粮-->
+  <港关.最大兵粮 value="300000" />
+  <!--港关.扩展港关最大兵粮-->
+  <港关.扩展港关最大兵粮 value="600000" />
+  <!--港关.最大兵装-->
+  <港关.最大兵装 value="80000" />
+  <!--港关.扩展港关最大兵装-->
+  <港关.扩展港关最大兵装 value="100000" />
+  <!--单港关存活-->
+  <单港关存活 value="true" />
+  <history_person_start value="700" />
+  <history_person_end value="766" />
+  <kouseki_1 value="15000" />
+  <kouseki_2 value="30000" />
+</pk>

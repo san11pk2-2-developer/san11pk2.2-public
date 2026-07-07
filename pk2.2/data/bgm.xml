@@ -1,0 +1,258 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<pk utf8="true" trace="false">
+	<!--
+	/bgm@key: string
+		0부터 23은 기존 BGM을 대체하고 그 외의 키는 스크립트에서 사용하기 위한 용도로 쓰면 됩니다.
+		동일한 키가 여러개 있다면 무작위로 재생됩니다.
+		0到23可以取代原版BGM，而其他的key在脚本中使用。
+		如果有多个相同的key，会随机播放。
+	-->
+	<bgm key="三国志11" value="mediaEX/BGM/sanguozhi11.ogg"/>
+	<bgm key="悠久" value="mediaEX/BGM/youjiu.ogg"/>
+	<bgm key="事典" value="mediaEX/BGM/shidian.ogg"/>
+	<bgm key="春之萌芽" value="mediaEX/BGM/chunzhimengya.ogg"/>
+	<bgm key="夏之进军" value="mediaEX/BGM/xiazhijinjun.ogg"/>
+	<bgm key="秋之丰收" value="mediaEX/BGM/qiuzhifengshou.ogg"/>
+	<bgm key="冬之寂静" value="mediaEX/BGM/dongzhijijing.ogg"/>
+	<bgm key="战" value="mediaEX/BGM/zhan.ogg"/>
+	<bgm key="优位" value="mediaEX/BGM/youwei.ogg"/>
+	<bgm key="劣势" value="mediaEX/BGM/lieshi.ogg"/>
+	<bgm key="破竹" value="mediaEX/BGM/pozhu.ogg"/>
+	<bgm key="威风" value="mediaEX/BGM/weifeng.ogg"/>
+	<bgm key="外交" value="mediaEX/BGM/waijiao.ogg"/>
+	<bgm key="单挑" value="mediaEX/BGM/dantiao.ogg"/>
+	<bgm key="舌战" value="mediaEX/BGM/shezhan.ogg"/>
+	<bgm key="序章" value="mediaEX/BGM/xuzhang.ogg"/>
+	<bgm key="战略" value="mediaEX/BGM/zhanlve.ogg"/>
+	<bgm key="勇气" value="mediaEX/BGM/yongqi.ogg"/>
+	<bgm key="友情" value="mediaEX/BGM/youqing.ogg"/>
+	<bgm key="至福" value="mediaEX/BGM/zhifu.ogg"/>
+	<bgm key="谋略" value="mediaEX/BGM/moulve.ogg"/>
+	<bgm key="悲剧" value="mediaEX/BGM/beiju.ogg"/>
+	<bgm key="往昔" value="mediaEX/BGM/wangxi.ogg"/>
+	<bgm key="终焉" value="mediaEX/BGM/zhongyan.ogg"/>
+	
+	<bgm key="0" value="mediaEX/BGM/sanguozhi11.ogg"/>
+	<bgm key="0" value="mediaEX/BGM/05-01.ogg"/>
+	<bgm key="0" value="mediaEX/BGM/06-01.ogg"/>
+	<bgm key="0" value="mediaEX/BGM/07-01.ogg"/>
+	<bgm key="0" value="mediaEX/BGM/09-01.ogg"/>
+	<bgm key="0" value="mediaEX/BGM/10-27.ogg"/>
+	<bgm key="0" value="mediaEX/BGM/14-01.ogg"/>
+	<bgm key="0" value="mediaEX/BGM/SanBa—badao.ogg"/>
+
+	<bgm key="1" value="mediaEX/BGM/youjiu.ogg"/>
+	<bgm key="1" value="mediaEX/BGM/05-20.ogg"/>
+	<bgm key="1" value="mediaEX/BGM/06-02.ogg"/>
+	<bgm key="1" value="mediaEX/BGM/07-03.ogg"/>
+	<bgm key="1" value="mediaEX/BGM/08-02.ogg"/>
+	<bgm key="1" value="mediaEX/BGM/09-02.ogg"/>
+	<bgm key="1" value="mediaEX/BGM/10-29.ogg"/>
+	<bgm key="1" value="mediaEX/BGM/12-01.ogg"/>
+	<bgm key="1" value="mediaEX/BGM/13-01.ogg"/>
+	<bgm key="1" value="mediaEX/BGM/14-20.ogg"/>
+
+	<bgm key="2" value="mediaEX/BGM/shidian.ogg"/>
+	<bgm key="2" value="mediaEX/BGM/09-03.ogg"/>
+	<bgm key="2" value="mediaEX/BGM/10-28.ogg"/>
+	<bgm key="2" value="mediaEX/BGM/10-36.ogg"/>
+	<bgm key="2" value="mediaEX/BGM/12-05.ogg"/>
+	<bgm key="2" value="mediaEX/BGM/12-29.ogg"/>
+	<bgm key="2" value="mediaEX/BGM/13-02.ogg"/>
+	<bgm key="2" value="mediaEX/BGM/14-03.ogg"/>
+
+	<bgm key="3" value="mediaEX/BGM/chunzhimengya.ogg"/>
+	<bgm key="3" value="mediaEX/BGM/05-02.ogg"/>
+	<bgm key="3" value="mediaEX/BGM/06-03.ogg"/>
+	<bgm key="3" value="mediaEX/BGM/07-04.ogg"/>
+	<bgm key="3" value="mediaEX/BGM/08-03.ogg"/>
+	<bgm key="3" value="mediaEX/BGM/09-04.ogg"/>
+	<bgm key="3" value="mediaEX/BGM/10-01.ogg"/>
+	<bgm key="3" value="mediaEX/BGM/12-10.ogg"/>
+	<bgm key="3" value="mediaEX/BGM/13-03.ogg"/>
+	<bgm key="3" value="mediaEX/BGM/13-18.ogg"/>
+	<bgm key="3" value="mediaEX/BGM/14-04.ogg"/>
+	<bgm key="3" value="mediaEX/BGM/SanBa—wuyue1.ogg"/>
+	<bgm key="3" value="mediaEX/BGM/SanBa—wuyue2.ogg"/>
+	<bgm key="3" value="mediaEX/BGM/Yingxiongliming.ogg"/>
+
+	<bgm key="4" value="mediaEX/BGM/xiazhijinjun.ogg"/>
+	<bgm key="4" value="mediaEX/BGM/05-03.ogg"/>
+	<bgm key="4" value="mediaEX/BGM/06-04.ogg"/>
+	<bgm key="4" value="mediaEX/BGM/07-05.ogg"/>
+	<bgm key="4" value="mediaEX/BGM/08-04.ogg"/>
+	<bgm key="4" value="mediaEX/BGM/10-04.ogg"/>
+	<bgm key="4" value="mediaEX/BGM/10-06.ogg"/>
+	<bgm key="4" value="mediaEX/BGM/12-12.ogg"/>
+	<bgm key="4" value="mediaEX/BGM/13-04.ogg"/>
+	<bgm key="4" value="mediaEX/BGM/14-05.ogg"/>
+	<bgm key="4" value="mediaEX/BGM/SanBa—hebei1.ogg"/>
+	<bgm key="4" value="mediaEX/BGM/SanBa—hebei2.ogg"/>
+	<bgm key="4" value="mediaEX/BGM/Zhaozilong.ogg"/>
+
+	<bgm key="5" value="mediaEX/BGM/qiuzhifengshou.ogg"/>
+	<bgm key="5" value="mediaEX/BGM/05-07.ogg"/>
+	<bgm key="5" value="mediaEX/BGM/07-07.ogg"/>
+	<bgm key="5" value="mediaEX/BGM/08-05.ogg"/>
+	<bgm key="5" value="mediaEX/BGM/10-05.ogg"/>
+	<bgm key="5" value="mediaEX/BGM/12-11.ogg"/>
+	<bgm key="5" value="mediaEX/BGM/gufeng.ogg"/>
+	<bgm key="5" value="mediaEX/BGM/14-06.ogg"/>
+	<bgm key="5" value="mediaEX/BGM/SanBa—bashu1.ogg"/>
+	<bgm key="5" value="mediaEX/BGM/SanBa—bashu2.ogg"/>
+	<bgm key="5" value="mediaEX/BGM/SanBa—zhongyuan1.ogg"/>
+	<bgm key="5" value="mediaEX/BGM/SanBa—zhongyuan2.ogg"/>
+	<bgm key="5" value="mediaEX/BGM/Yugan.ogg"/>
+
+	<bgm key="6" value="mediaEX/BGM/dongzhijijing.ogg"/>
+	<bgm key="6" value="mediaEX/BGM/05-08.ogg"/>
+	<bgm key="6" value="mediaEX/BGM/07-06.ogg"/>
+	<bgm key="6" value="mediaEX/BGM/08-06.ogg"/>
+	<bgm key="6" value="mediaEX/BGM/09-07.ogg"/>
+	<bgm key="6" value="mediaEX/BGM/10-07.ogg"/>
+	<bgm key="6" value="mediaEX/BGM/10-11.ogg"/>
+	<bgm key="6" value="mediaEX/BGM/12-09.ogg"/>
+	<bgm key="6" value="mediaEX/BGM/13-05.ogg"/>
+	<bgm key="6" value="mediaEX/BGM/14-07.ogg"/>
+	<bgm key="6" value="mediaEX/BGM/SanBa—jingchu1.ogg"/>
+	<bgm key="6" value="mediaEX/BGM/SanBa—jingchu2.ogg"/>
+	<bgm key="6" value="mediaEX/BGM/Xunyu.ogg"/>
+
+	<bgm key="7" value="mediaEX/BGM/zhan.ogg"/>
+	<bgm key="7" value="mediaEX/BGM/06-06.ogg"/>
+	<bgm key="7" value="mediaEX/BGM/06-07.ogg"/>
+	<bgm key="7" value="mediaEX/BGM/08-09.ogg"/>
+	<bgm key="7" value="mediaEX/BGM/09-05.ogg"/>
+	<bgm key="7" value="mediaEX/BGM/09-08.ogg"/>
+	<bgm key="7" value="mediaEX/BGM/09-09.ogg"/>
+	<bgm key="7" value="mediaEX/BGM/10-18.ogg"/>
+	<bgm key="7" value="mediaEX/BGM/14-14.ogg"/>
+	<bgm key="7" value="mediaEX/BGM/SanBa—zhandou1.ogg"/>
+	<bgm key="7" value="mediaEX/BGM/SanBa—zhandou2.ogg"/>
+
+	<bgm key="8" value="mediaEX/BGM/youwei.ogg"/>
+	<bgm key="8" value="mediaEX/BGM/05-05.ogg"/>
+	<bgm key="8" value="mediaEX/BGM/08-13.ogg"/>
+	<bgm key="8" value="mediaEX/BGM/09-10.ogg"/>
+	<bgm key="8" value="mediaEX/BGM/10-12.ogg"/>
+	<bgm key="8" value="mediaEX/BGM/12-06.ogg"/>
+	<bgm key="8" value="mediaEX/BGM/14-02.ogg"/>
+
+	<bgm key="9" value="mediaEX/BGM/lieshi.ogg"/>
+	<bgm key="9" value="mediaEX/BGM/06-20.ogg"/>
+	<bgm key="9" value="mediaEX/BGM/10-17.ogg"/>
+	<bgm key="9" value="mediaEX/BGM/14-13.ogg"/>
+
+	<bgm key="10" value="mediaEX/BGM/pozhu.ogg"/>
+	<bgm key="10" value="mediaEX/BGM/09-06.ogg"/>
+	<bgm key="10" value="mediaEX/BGM/08-15.ogg"/>
+	<bgm key="10" value="mediaEX/BGM/10-13.ogg"/>
+	<bgm key="10" value="mediaEX/BGM/14-08.ogg"/>
+	<bgm key="10" value="mediaEX/BGM/SanBa—rencai.ogg"/>
+
+	<bgm key="11" value="mediaEX/BGM/weifeng.ogg"/>
+	<bgm key="11" value="mediaEX/BGM/05-04.ogg"/>
+	<bgm key="11" value="mediaEX/BGM/06-21.ogg"/>
+	<bgm key="11" value="mediaEX/BGM/08-16.ogg"/>
+	<bgm key="11" value="mediaEX/BGM/10-02.ogg"/>
+	<bgm key="11" value="mediaEX/BGM/14-23.ogg"/>
+	<bgm key="11" value="mediaEX/BGM/SanBa—xibei1.ogg"/>
+	<bgm key="11" value="mediaEX/BGM/SanBa—xibei2.ogg"/>
+
+	<bgm key="12" value="mediaEX/BGM/waijiao.ogg"/>
+	<bgm key="12" value="mediaEX/BGM/05-06.ogg"/>
+	<bgm key="12" value="mediaEX/BGM/06-08.ogg"/>
+	<bgm key="12" value="mediaEX/BGM/12-08.ogg"/>
+	<bgm key="12" value="mediaEX/BGM/12-13.ogg"/>
+	<bgm key="12" value="mediaEX/BGM/14-10.ogg"/>
+
+	<bgm key="13" value="mediaEX/BGM/dantiao.ogg"/>
+	<bgm key="13" value="mediaEX/BGM/05-17.ogg"/>
+	<bgm key="13" value="mediaEX/BGM/07-16.ogg"/>
+	<bgm key="13" value="mediaEX/BGM/08-20.ogg"/>
+	<bgm key="13" value="mediaEX/BGM/09-13.ogg"/>
+	<bgm key="13" value="mediaEX/BGM/10-38.ogg"/>
+	<bgm key="13" value="mediaEX/BGM/14-18.ogg"/>
+	<bgm key="13" value="mediaEX/BGM/SanBa—shengli.ogg"/>
+
+	<bgm key="14" value="mediaEX/BGM/shezhan.ogg"/>
+	<bgm key="14" value="mediaEX/BGM/07-22.ogg"/>
+	<bgm key="14" value="mediaEX/BGM/07-25.ogg"/>
+	<bgm key="14" value="mediaEX/BGM/08-15.ogg"/>
+	<bgm key="14" value="mediaEX/BGM/09-11.ogg"/>
+	<bgm key="14" value="mediaEX/BGM/10-37.ogg"/>
+	<bgm key="14" value="mediaEX/BGM/13-32.ogg"/>
+	<bgm key="14" value="mediaEX/BGM/14-11.ogg"/>
+	<bgm key="14" value="mediaEX/BGM/SanBa—huoyue.ogg"/>
+
+	<bgm key="15" value="mediaEX/BGM/xuzhang.ogg"/>
+	<bgm key="15" value="mediaEX/BGM/09-21.ogg"/>
+	<bgm key="15" value="mediaEX/BGM/10-19.ogg"/>
+	<bgm key="15" value="mediaEX/BGM/10-20.ogg"/>
+	<bgm key="15" value="mediaEX/BGM/12-28.ogg"/>
+	<bgm key="15" value="mediaEX/BGM/13-07.ogg"/>
+	<bgm key="15" value="mediaEX/BGM/13-08.ogg"/>
+	<bgm key="15" value="mediaEX/BGM/13-40.ogg"/>
+	<bgm key="15" value="mediaEX/BGM/14-12.ogg"/>
+
+	<bgm key="16" value="mediaEX/BGM/zhanlve.ogg"/>
+	<bgm key="16" value="mediaEX/BGM/10-24.ogg"/>
+	<bgm key="16" value="mediaEX/BGM/12-07.ogg"/>
+	<bgm key="16" value="mediaEX/BGM/12-22.ogg"/>
+	<bgm key="16" value="mediaEX/BGM/13-09.ogg"/>
+	<bgm key="16" value="mediaEX/BGM/13-16.ogg"/>
+	<bgm key="16" value="mediaEX/BGM/13-34.ogg"/>
+	<bgm key="16" value="mediaEX/BGM/14-09.ogg"/>
+
+	<bgm key="17" value="mediaEX/BGM/yongqi.ogg"/>
+	<bgm key="17" value="mediaEX/BGM/08-24.ogg"/>
+	<bgm key="17" value="mediaEX/BGM/10-25.ogg"/>
+	<bgm key="17" value="mediaEX/BGM/12-23.ogg"/>
+	<bgm key="17" value="mediaEX/BGM/13-35.ogg"/>
+	<bgm key="17" value="mediaEX/BGM/14-21.ogg"/>
+
+	<bgm key="18" value="mediaEX/BGM/youqing.ogg"/>
+	<bgm key="18" value="mediaEX/BGM/09-19.ogg"/>
+	<bgm key="18" value="mediaEX/BGM/12-25.ogg"/>
+	<bgm key="18" value="mediaEX/BGM/13-10.ogg"/>
+	<bgm key="18" value="mediaEX/BGM/13-14.ogg"/>
+	<bgm key="18" value="mediaEX/BGM/14-25.ogg"/>
+	<bgm key="18" value="mediaEX/BGM/SanBa—jiaoyi.ogg"/>
+
+	<bgm key="19" value="mediaEX/BGM/zhifu.ogg"/>
+	<bgm key="19" value="mediaEX/BGM/08-25.ogg"/>
+	<bgm key="19" value="mediaEX/BGM/10-21.ogg"/>
+	<bgm key="19" value="mediaEX/BGM/12-31.ogg"/>
+	<bgm key="19" value="mediaEX/BGM/13-15.ogg"/>
+	<bgm key="19" value="mediaEX/BGM/13-42.ogg"/>
+	<bgm key="19" value="mediaEX/BGM/14-22.ogg"/>
+	<bgm key="19" value="mediaEX/BGM/SanBa—shilian.ogg"/>
+
+	<bgm key="20" value="mediaEX/BGM/moulve.ogg"/>
+	<bgm key="20" value="mediaEX/BGM/09-17.ogg"/>
+	<bgm key="20" value="mediaEX/BGM/10-23.ogg"/>
+	<bgm key="20" value="mediaEX/BGM/12-26.ogg"/>
+	<bgm key="20" value="mediaEX/BGM/13-37.ogg"/>
+	<bgm key="20" value="mediaEX/BGM/14-17.ogg"/>
+
+	<bgm key="21" value="mediaEX/BGM/beiju.ogg"/>
+	<bgm key="21" value="mediaEX/BGM/07-26.ogg"/>
+	<bgm key="21" value="mediaEX/BGM/08-26.ogg"/>
+	<bgm key="21" value="mediaEX/BGM/09-20.ogg"/>
+	<bgm key="21" value="mediaEX/BGM/10-22.ogg"/>
+	<bgm key="21" value="mediaEX/BGM/12-27.ogg"/>
+	<bgm key="21" value="mediaEX/BGM/13-38.ogg"/>
+	<bgm key="21" value="mediaEX/BGM/14-24.ogg"/>
+
+	<bgm key="22" value="mediaEX/BGM/wangxi.ogg"/>
+	<bgm key="22" value="mediaEX/BGM/12-320.ogg"/>
+	<bgm key="22" value="mediaEX/BGM/12-321.ogg"/>
+	<bgm key="22" value="mediaEX/BGM/14-19.ogg"/>
+
+	<bgm key="23" value="mediaEX/BGM/zhongyan.ogg"/>
+	<bgm key="23" value="mediaEX/BGM/07-27.ogg"/>
+	<bgm key="23" value="mediaEX/BGM/08-28.ogg"/>
+	<bgm key="23" value="mediaEX/BGM/09-23.ogg"/>
+	<bgm key="23" value="mediaEX/BGM/14-28.ogg"/>
+	<bgm key="23" value="mediaEX/BGM/SanBa—tongyi.ogg"/>
+</pk>

@@ -1,0 +1,2841 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<pk trace="false" utf8="true">
+  <!--AUTHOR: keehl102-->
+  <!--TOOL: pkHH 1.14.0(by 氕氘氚)-->
+  <item id="0">
+    <name value="赤兔" />
+    <name_read value="急袭" />
+    <history value="西域之马，可能即汉武帝攻打大宛国所获得的汗血宝马。全身如火焰般赤红，能日行千里，是东汉末年吕布之坐骑，有「人中吕布，马中赤兔」之称。《三国演义》中此马后为关羽所乘，但根据史载，此马在吕布死后不知去向。" />
+    <type value="0" />
+    <value value="12" />
+    <skill_id value="13" />
+    <stat />
+    <model value="item_000" />
+  </item>
+  <item id="1">
+    <name value="的卢" />
+    <name_read value="强袭" />
+    <history value="额部有白色斑点的马，是三国刘备之坐骑，曾帮助刘备越过檀溪摆脱蔡瑁之追兵。此马有妨主之名，《三国演义》中此马最后使得庞统殒命，而根据《世说新语》记载，东晋庾亮亦曾经拥有此马，有人劝其卖掉，但庾亮认为不能转移祸害于他人而拒绝。" />
+    <type value="0" />
+    <value value="15" />
+    <skill_id value="14" />
+    <stat />
+    <model value="item_001" />
+  </item>
+  <item id="2">
+    <name value="乌骓" />
+    <name_read value="强行" />
+    <history value="西楚霸王项羽之坐骑，名骓，尝一日行千里，后人因其通体黑而发亮，称之为「乌骓」。项羽在垓下遭到汉军十面埋伏，自刎于乌江边，相传临死前把乌骓送给了亭长，但是乌骓却跳乌江而死，以殉主人。" />
+    <type value="0" />
+    <value value="15" />
+    <skill_id value="2" />
+    <stat />
+    <model value="item_002" />
+  </item>
+  <item id="3">
+    <name value="六骏" />
+    <name_read value="遁走" />
+    <history value="唐太宗李世民征战天下时所骑过的六匹骏马，分别名为：拳毛騧、什伐赤、白蹄乌、特勒骠、飒露紫、青骓。李世民曾作《六马图赞》，称赞它们「天险摧敌，乘危济难」。李世民死后，在其陵寝昭陵的庑廊中置有这六匹马的石刻，故又称「昭陵六骏」。" />
+    <type value="0" />
+    <value value="15" />
+    <skill_id value="1" />
+    <stat />
+    <model value="item_003" />
+  </item>
+  <item id="4">
+    <name value="朱龙宝马" />
+    <name_read value="长驱" />
+    <history value="东晋十六国时期冉魏君主冉闵之坐骑，廉台之战冉闵曾骑此马，屡次冲入敌阵，大战十余合，杀伤无数，但最终被慕容恪击败，冉闵在逃跑时此马因体力不支突然倒下，使冉闵被俘获。" />
+    <type value="0" />
+    <value value="12" />
+    <skill_id value="3" />
+    <stat />
+    <model value="item_004" />
+  </item>
+  <item id="5">
+    <name value="轩辕剑" />
+    <name_read value="统＋5,天命" />
+    <history value="又名轩辕夏禹剑，是一把圣道之剑，剑身一面刻日月星辰，一面刻山川草木，剑柄一面书写农耕畜养之术，一面书写四海一统之策。相传此剑乃黄帝采首山之铜所铸，后传与夏禹。" />
+    <type value="1" />
+    <value value="25" />
+    <skill_id value="32" />
+    <stat 统率="5" />
+    <model value="item_005" />
+  </item>
+  <item id="6">
+    <name value="赤霄剑" />
+    <name_read value="统＋3,攻心" />
+    <history value="饰有七彩珠、九华玉的宝剑，剑身上清晰镌刻着两个篆字「赤霄」，是一把帝道之剑。相传此剑乃是汉高祖刘邦之佩剑，刘邦曾以此剑在沛县斩白蛇起义，最终一统天下，建立汉朝。" />
+    <type value="1" />
+    <value value="20" />
+    <skill_id value="22" />
+    <stat 统率="3" />
+    <model value="item_006" />
+  </item>
+  <item id="7">
+    <name value="湛卢剑" />
+    <name_read value="统＋3,怒发" />
+    <history value="相传春秋时期天下第一铸剑大师欧冶子为越王允常所铸之剑，是一把仁道之剑。此剑采闽江源头湛卢山上的铁和水，用三年时间所炼成，锋利无比，能劈开巨石。" />
+    <type value="1" />
+    <value value="20" />
+    <skill_id value="30" />
+    <stat 统率="3" />
+    <model value="item_007" />
+  </item>
+  <item id="8">
+    <name value="泰阿剑" />
+    <name_read value="统＋2,破竹" />
+    <history value="相传由春秋时期欧冶子和干将两大铸剑名师联手所铸造，是一把威道之剑。此剑是楚国君主随身所配之剑，为楚国世代流传的镇国之宝物，直到楚国被灭后归于秦国。" />
+    <type value="1" />
+    <value value="20" />
+    <skill_id value="135" />
+    <stat 统率="2" />
+    <model value="item_008" />
+  </item>
+  <item id="9">
+    <name value="熟铜锏" />
+    <name_read value="" />
+    <history value="十八般兵器之一，用熟铜制成，外表呈棕黄色，有四棱，无刃，长为四尺，通常两根成对使用，属于短兵器。是《隋唐演义》中猛将秦琼所惯使的兵器。" />
+    <type value="2" />
+    <value value="8" />
+    <stat />
+    <model value="item_009" />
+  </item>
+  <item id="10">
+    <name value="竹节钢鞭" />
+    <name_read value="" />
+    <history value="十八般兵器之一，用生铁打造，外表呈黑色，鞭身长三尺，后粗前锐，有节无刃，属于短兵器。是《隋唐演义》中猛将尉迟恭所惯使的兵器。" />
+    <type value="2" />
+    <value value="8" />
+    <stat />
+    <model value="item_010" />
+  </item>
+  <item id="11">
+    <name value="方天画戟" />
+    <name_read value="扫讨" />
+    <history value="枪锋处带有新月状横刃的长柄兵器，可以进行突刺或横劈。是《三国演义》中天下第一名将吕布所使用的兵器，而唐朝勇将薛仁贵在随唐太宗李世民东征高丽时也曾挥舞方天画戟杀入敌阵，立下功名。" />
+    <type value="2" />
+    <value value="12" />
+    <skill_id value="9" />
+    <stat />
+    <model value="item_011" />
+  </item>
+  <item id="12">
+    <name value="青龙刀" />
+    <name_read value="昂扬" />
+    <history value="长柄的大刀，别名冷艳锯，长九尺五寸，重八十二斤，柄上刻有青龙图案。是《三国演义》中武圣关羽所使用的兵器，故又被称为「关刀」。" />
+    <type value="2" />
+    <value value="10" />
+    <skill_id value="11" />
+    <stat />
+    <model value="item_012" />
+  </item>
+  <item id="13">
+    <name value="蛇矛" />
+    <name_read value="猛者" />
+    <history value="长一丈八尺的长柄兵器，矛头长二尺余，扁平，弯曲如蛇形，两面有刃，又称为「槊」。是《三国演义》中猛将张飞所使用的兵器。" />
+    <type value="2" />
+    <value value="10" />
+    <skill_id value="51" />
+    <stat />
+    <model value="item_013" />
+  </item>
+  <item id="14">
+    <name value="金刀" />
+    <name_read value="武＋1" />
+    <history value="长柄的大刀，长约九尺，刀刃如弯月般细长，刀背和刀柄上镶金，闪闪发光。是中国古代评话中「金刀令公杨继业」所使用的兵器。" />
+    <type value="2" />
+    <value value="8" />
+    <stat 武力="1" />
+    <model value="item_014" />
+  </item>
+  <item id="15">
+    <name value="沥泉枪" />
+    <name_read value="武＋2,连战" />
+    <history value="约一丈八尺的蘸金长枪，比一般的枪要粗，枪杆上有「沥泉神矛」四个字。是《说岳全传》中宋朝抗金名将岳飞所使用的兵器。" />
+    <type value="2" />
+    <value value="15" />
+    <skill_id value="12" />
+    <stat 武力="2" />
+    <model value="item_015" />
+  </item>
+  <item id="16">
+    <name value="毕燕挝" />
+    <name_read value="陷阵" />
+    <history value="约一丈三尺的长柄重兵器，柄端安一大拳，拳握一笔，以纯铁制成，其重量不亚于斧、锤。相传五代时的十三太保李存孝曾使用过此兵器。" />
+    <type value="2" />
+    <value value="12" />
+    <skill_id value="133" />
+    <stat />
+    <model value="item_016" />
+  </item>
+  <item id="17">
+    <name value="梅花亮银锤" />
+    <name_read value="" />
+    <history value="以生铁打造而成的短柄重型兵器，亦可以用来作为暗器进行投掷攻击，锤头为方形，八棱，表面呈亮白色，锤柄上刻有梅花状图纹。是《隋唐演义》中小将裴元庆所惯用的兵器。" />
+    <type value="3" />
+    <value value="5" />
+    <stat />
+    <model value="item_017" />
+  </item>
+  <item id="18">
+    <name value="流星锤" />
+    <name_read value="" />
+    <history value="以黄铜打造而成的短柄重型兵器，亦可以用来作为暗器进行投掷攻击，锤头为圆形，表面呈黄金色，挥舞起来发出如流星一般的光芒。《说岳全传》中岳飞之子岳云就擅长使用此兵器。" />
+    <type value="3" />
+    <value value="5" />
+    <stat />
+    <model value="item_018" />
+  </item>
+  <item id="19">
+    <name value="穿石弓" />
+    <name_read value="神臂" />
+    <history value="能够将箭矢射出三十丈之地远的强弓，西汉飞将军李广曾使用此弓。李广以射术而闻名，传闻其曾经射穿山中岩石，故此弓因此而得名。" />
+    <type value="4" />
+    <value value="8" />
+    <skill_id value="129" />
+    <stat />
+    <model value="item_019" />
+  </item>
+  <item id="20">
+    <name value="柳叶弓" />
+    <name_read value="射手" />
+    <history value="容易瞄准进行精确射击的弓，春秋时代楚国之神射手养由基曾使用此弓。传闻养由基射箭百发百中，可于百步远之处射落柳叶，故此弓因此而得名。" />
+    <type value="4" />
+    <value value="8" />
+    <skill_id value="50" />
+    <stat />
+    <model value="item_020" />
+  </item>
+  <item id="21">
+    <name value="落雕弓" />
+    <name_read value="武＋1" />
+    <history value="为游牧民族骑射所使用之轻弓，便于携带和在马上射击，南北朝时北齐名将斛律光曾使用此弓。斛律光工于射术，能射中空中飞过的大雁，号称「落雕都督」，故此弓因此而得名。" />
+    <type value="4" />
+    <value value="5" />
+    <stat 武力="1" />
+    <model value="item_021" />
+  </item>
+  <item id="22">
+    <name value="六韬" />
+    <name_read value="智＋3,鬼谋" />
+    <history value="相传为西周姜尚所著，故又称《太公兵法》，但普遍认为是战国时后人托名所作，是一部集先秦军事谋略大成的著作。《史记》称张良隐匿于下邳时从一位老者处获得，遂潜心研究，后帮助刘邦取得天下。在宋代被列入「武经七书」，是武科必读之书。" />
+    <type value="5" />
+    <value value="20" />
+    <skill_id value="65" />
+    <stat 智力="3" />
+    <model value="item_022" />
+  </item>
+  <item id="23">
+    <name value="三略" />
+    <name_read value="智＋3,奇谋" />
+    <history value="相传作者为汉初隐士黄石公，分上略、中略、下略三部分，是一部着重阐述战略的著作，故又称《黄石公三略》，但普遍认为成书于西汉末年。在宋代被列入「武经七书」，是武科必读之书。" />
+    <type value="5" />
+    <value value="20" />
+    <skill_id value="69" />
+    <stat 智力="3" />
+    <model value="item_023" />
+  </item>
+  <item id="24">
+    <name value="孙子兵法" />
+    <name_read value="治军" />
+    <history value="春秋时代「兵圣」孙武所著，相传孙武帮助吴王阖闾击败强大的楚国后，归隐山林，撰写成此部兵书，全书十三卷，是中国古代军事理论的源头，对后世的兵家都有重要而广泛的影响。在宋代被列入「武经七书」，是武科必读之书。" />
+    <type value="5" />
+    <value value="12" />
+    <skill_id value="130" />
+    <stat />
+    <model value="item_024" />
+  </item>
+  <item id="25">
+    <name value="吴子兵法" />
+    <name_read value="布阵" />
+    <history value="兵家「亚圣」吴起所著，继承和发展《孙子兵法》的有关思想，记述了战国初期的战争理论、军队建设和作战指导方面的内容，全书四十八篇。在宋代被列入「武经七书」，是武科必读之书。" />
+    <type value="5" />
+    <value value="12" />
+    <skill_id value="117" />
+    <stat />
+    <model value="item_025" />
+  </item>
+  <item id="26">
+    <name value="司马法" />
+    <name_read value="沉着" />
+    <history value="成书于战国初期，主要记载商、周时代的军事组织方式、作战原则和方法，是齐威王使大夫追述春秋时期著名军事家司马穰苴之军事理论的著作，因而又称为《司马穰苴兵法》。在宋代被列入「武经七书」，是武科必读之书。" />
+    <type value="5" />
+    <value value="10" />
+    <skill_id value="73" />
+    <stat />
+    <model value="item_026" />
+  </item>
+  <item id="27">
+    <name value="尉缭子" />
+    <name_read value="妙计" />
+    <history value="普遍认为是秦始皇时期主管军事的尉缭所著，其中被归为军事类三十一篇，杂家类二十九篇，强调政治、经济对军事的决定性作用，糅合了儒、法、道各家观点。后世仅存二十四篇，在宋代被列入「武经七书」，是武科必读之书。" />
+    <type value="5" />
+    <value value="10" />
+    <skill_id value="58" />
+    <stat />
+    <model value="item_027" />
+  </item>
+  <item id="28">
+    <name value="李卫公问对" />
+    <name_read value="料敌" />
+    <history value="相传为唐朝名将李靖所撰，全书三卷，阐述奇正、虚实、主客、攻守、形势等军事思想，是唐太宗李世民与李靖讨论军事问题的言论辑录，故又称《唐李问对》，但普遍认为是北宋阮逸托名所作。在宋代被列入「武经七书」，是武科必读之书。" />
+    <type value="5" />
+    <value value="8" />
+    <skill_id value="132" />
+    <stat />
+    <model value="item_028" />
+  </item>
+  <item id="29">
+    <name value="纪效新书" />
+    <name_read value="巧变" />
+    <history value="明朝名将戚继光所编撰，记述了兵员的选拔和编伍、水陆训练、作战和阵图、各种律令和赏罚规走、诸种军诫兵器及火药的制造和使用、烽堠报警和旗语信号等建军作战的各个方面的内容，全文十八卷，是其长年在东南沿海平倭战争的军事经验总结。" />
+    <type value="5" />
+    <value value="8" />
+    <skill_id value="125" />
+    <stat />
+    <model value="item_029" />
+  </item>
+  <item id="30">
+    <name value="史记" />
+    <name_read value="政＋3" />
+    <history value="由西汉司马迁所撰写的中国第一部纪传体通史，该书记载了上自上古传说中的黄帝时代，下至汉武帝元狩元年间共三千多年的历史，是二十四史之首。" />
+    <type value="5" />
+    <value value="8" />
+    <stat 政治="3" />
+    <model value="item_030" />
+  </item>
+  <item id="31">
+    <name value="资治通鉴" />
+    <name_read value="政＋5" />
+    <history value="由北宋司马光所主编的编年体通史，该书从周威烈王二十三年起，到五代的后周世宗显德六年止，涵盖十六朝共一千三百六十二年的历史，在中国官修史书中占有极重要的地位。" />
+    <type value="5" />
+    <value value="10" />
+    <stat 政治="5" />
+    <model value="item_031" />
+  </item>
+  <item id="32">
+    <name value="诗经" />
+    <name_read value="诗想" />
+    <history value="中国第一部诗歌总集，收入自西周初至春秋中五百多年的诗歌三百零五篇，先秦称为《诗》，或称《诗三百》。在汉代被尊为儒家经典，列为五经之一，始称《诗经》。" />
+    <type value="5" />
+    <value value="8" />
+    <skill_id value="76" />
+    <stat />
+    <model value="item_032" />
+  </item>
+  <item id="33">
+    <name value="尚书" />
+    <name_read value="循吏" />
+    <history value="从上古尧帝至西周有关国家大事的公务文书之汇编，由春秋时代孔子编撰而成，先秦称为《书》。在汉代被尊为儒家经典，列为五经之一，改称《尚书》，又称《书经》。" />
+    <type value="5" />
+    <value value="8" />
+    <skill_id value="137" />
+    <stat />
+    <model value="item_033" />
+  </item>
+  <item id="34">
+    <name value="礼记" />
+    <name_read value="仁政" />
+    <history value="记载和论述先秦的礼制、礼仪，解释《仪礼》，记录孔子和弟子等的问答，以及修身做人的准则的一部书籍，在西汉时期编定，并被尊为儒家经典，列为五经之一，又称《礼经》。" />
+    <type value="5" />
+    <value value="8" />
+    <skill_id value="96" />
+    <stat />
+    <model value="item_034" />
+  </item>
+  <item id="35">
+    <name value="周易" />
+    <name_read value="规律" />
+    <history value="中国古代一部重要的哲学书籍，以阴阳二元为基础对事物运行规律加以论证和描述，对事物的未来发展做出预测。在汉代被尊为儒家经典，列为五经之一，又称《易经》。" />
+    <type value="5" />
+    <value value="10" />
+    <skill_id value="72" />
+    <stat />
+    <model value="item_035" />
+  </item>
+  <item id="36">
+    <name value="春秋" />
+    <name_read value="指导" />
+    <history value="中国最早的编年体史书，由孔子以春秋时代鲁国国史为基础修编而成，叙述了上起鲁隐公，下至鲁哀公，共十二个国君二百四十二年的历史。在汉代被尊为儒家经典，列为五经之一。后世对《春秋》的解释称为传，流传至今的《左氏传》，《公羊传》和《榖梁传》合称「春秋三传」。" />
+    <type value="5" />
+    <value value="10" />
+    <skill_id value="84" />
+    <stat />
+    <model value="item_036" />
+  </item>
+  <item id="37">
+    <name value="战国策" />
+    <name_read value="论客" />
+    <history value="记载战国时期的游说之士言行、政治主张和策略的史书，按国别分为十二策，三十三卷，共约五百篇，所记载的历史，上起晋智伯灭范氏，下至秦统一六国，编撰者普遍认为是西汉刘向。" />
+    <type value="5" />
+    <value value="8" />
+    <skill_id value="86" />
+    <stat />
+    <model value="item_037" />
+  </item>
+  <item id="38">
+    <name value="道德经" />
+    <name_read value="智＋5" />
+    <history value="是道家思想起源之著作，传说是春秋时期老子所撰写，故又称《老子》，分上下两篇，上篇《德经》、下篇《道经》，共五千余言。" />
+    <type value="5" />
+    <value value="10" />
+    <stat 智力="5" />
+    <model value="item_038" />
+  </item>
+  <item id="39">
+    <name value="墨子" />
+    <name_read value="坚城" />
+    <history value="记载墨子及其弟子们言行，体现对于政治、伦理、逻辑和军事等领域的认识，是墨家思想的纲领著作，共七十一篇。" />
+    <type value="5" />
+    <value value="8" />
+    <skill_id value="131" />
+    <stat />
+    <model value="item_039" />
+  </item>
+  <item id="40">
+    <name value="韩非子" />
+    <name_read value="威压" />
+    <history value="集春秋战国时代法家思想大成之著作，继承和总结了战国时期法家的思想和实践，由韩非所著，后人辑录成书，共五十五篇。" />
+    <type value="5" />
+    <value value="8" />
+    <skill_id value="95" />
+    <stat />
+    <model value="item_040" />
+  </item>
+  <item id="41">
+    <name value="玉玺" />
+    <name_read value="魅力＋20" />
+    <history value="秦始皇所制作之皇帝专用印章，以蓝田玉制成，其方圆四寸，上纽交五龙，正面刻有「受命于天，既寿永昌」八篆字，以作为皇权神授、正统合法之信物，故又称为「传国玺」。秦始皇之后，为历代王朝代代相传，屡易其主，最终消失于兵荒马乱之中。" />
+    <type value="6" />
+    <value value="50" />
+    <stat 魅力="20" />
+    <model value="item_041" />
+  </item>
+  <item id="42">
+    <name value="铜雀" />
+    <name_read value="魅力＋10" />
+    <history value="平定冀州后，为曹操所发现之铜制雀。曹操将此事与荀攸谈起，荀攸以「圣王・舜之母于梦见珠玉之雀入体之梦后，便生了舜」做进言。曹操大喜，故为庆祝发现铜雀，进而建设高10丈（约24公尺）之「铜雀台」。" />
+    <type value="7" />
+    <value value="50" />
+    <stat 魅力="10" />
+    <model value="item_042" />
+  </item>
+  <item id="43">
+    <name value="アイテム" />
+    <name_read value="アイテム" />
+    <history value="" />
+    <type value="0" />
+    <value value="0" />
+    <stat />
+    <model value="item_043" />
+  </item>
+  <item id="44">
+    <name value="アイテム" />
+    <name_read value="アイテム" />
+    <history value="" />
+    <type value="0" />
+    <value value="0" />
+    <stat />
+    <model value="item_044" />
+  </item>
+  <item id="45">
+    <name value="アイテム" />
+    <name_read value="アイテム" />
+    <history value="" />
+    <type value="0" />
+    <value value="0" />
+    <stat />
+    <model value="item_045" />
+  </item>
+  <item id="46">
+    <name value="アイテム" />
+    <name_read value="アイテム" />
+    <history value="" />
+    <type value="0" />
+    <value value="0" />
+    <stat />
+    <model value="item_046" />
+  </item>
+  <item id="47">
+    <name value="アイテム" />
+    <name_read value="アイテム" />
+    <history value="" />
+    <type value="0" />
+    <value value="0" />
+    <stat />
+    <model value="item_047" />
+  </item>
+  <item id="48">
+    <name value="アイテム" />
+    <name_read value="アイテム" />
+    <history value="" />
+    <type value="0" />
+    <value value="0" />
+    <stat />
+    <model value="item_048" />
+  </item>
+  <item id="49">
+    <name value="アイテム" />
+    <name_read value="アイテム" />
+    <history value="" />
+    <type value="0" />
+    <value value="0" />
+    <stat />
+    <model value="item_049" />
+  </item>
+  <item id="100">
+    <name value="赤兔马" />
+    <name_read value="强行, 武力 +1" />
+    <history value="身体如火焰般赤红，从头至尾长约一丈（约２·３公尺），从头至蹄高约八尺（约１８４公分），日行千里远（约４００公里）。原为董卓所有，尔后做为使吕布投诚之最上礼被献。日后与吕布共同奔驰战场，故被称「人中之吕布，马中之赤兔」。" />
+    <type value="0" />
+    <value value="30" />
+    <skill_id value="2" />
+    <stat 武力="1" />
+    <model value="item_100" />
+  </item>
+  <item id="101">
+    <name value="的卢" />
+    <name_read value="强行" />
+    <history value="马相的一种。眼下泪囊厚大（聚集眼泪之处），额上有白点。具此相之马人称的卢马，被视作为骑主招厄之物。三国志中为刘备所有之的卢马著名。当刘备受蔡瑁所追，走投无路之时，飞越坛溪河谷拯救骑主。" />
+    <type value="0" />
+    <value value="15" />
+    <skill_id value="2" />
+    <stat />
+    <model value="item_101" />
+  </item>
+  <item id="102">
+    <name value="爪黄飞电" />
+    <name_read value="强行" />
+    <history value="曹操之爱马。于１９８年举行许田卷狩之当时，为曹操所骑乘。演义中自当时以降，不见其马之名登埸。据推测曹操由于当时之前年与张绣争战之时，痛失大宛（中亚地区）良马，为可匹敌其马之骏马。" />
+    <type value="0" />
+    <value value="10" />
+    <skill_id value="2" />
+    <stat />
+    <model value="item_102" />
+  </item>
+  <item id="103">
+    <name value="绝影" />
+    <name_read value="强行" />
+    <history value="登场于正史中之曹操爱马。据称其疾速奔走之速其影亦望尘莫及。１９７年，曹操于宛城受张绣袭击之时，其因脸颊与脚受箭而死。演义中虽不见绝影之名，大宛（中亚地区）马以曹操之爱马登场。宛城之战时，身中数箭亦背负曹操奔驰。" />
+    <type value="0" />
+    <value value="10" />
+    <skill_id value="2" />
+    <stat />
+    <model value="item_103" />
+  </item>
+  <item id="104">
+    <name value="大宛马" />
+    <name_read value="强行" />
+    <history value="大宛（中亚地区）产名马。别名·汗血马。流渗血般之汗，据称可日行千里（约４００公里）。西汉（公元前２０６年～公元８年）武帝为求此马讨伐大宛。如愿得手时大肆赞美其「有如天马一般」。时至三国时代，曹操、王双等众多将领仍为其魅力所慑。" />
+    <type value="0" />
+    <value value="8" />
+    <skill_id value="2" />
+    <stat />
+    <model value="item_104" />
+  </item>
+  <item id="105">
+    <name value="大宛马" />
+    <name_read value="强行" />
+    <history value="大宛（中亚地区）产名马。别名·汗血马。流渗血般之汗，据称可日行千里（约４００公里）。西汉（公元前２０６年～公元８年）武帝为求此马讨伐大宛。如愿得手时大肆赞美其「有如天马一般」。时至三国时代，曹操、王双等众多将领仍为其魅力所慑。" />
+    <type value="0" />
+    <value value="8" />
+    <skill_id value="2" />
+    <stat />
+    <model value="item_105" />
+  </item>
+  <item id="106">
+    <name value="大宛马" />
+    <name_read value="强行" />
+    <history value="大宛（中亚地区）产名马。别名·汗血马。流渗血般之汗，据称可日行千里（约４００公里）。西汉（公元前２０６年～公元８年）武帝为求此马讨伐大宛。如愿得手时大肆赞美其「有如天马一般」。时至三国时代，曹操、王双等众多将领仍为其魅力所慑。" />
+    <type value="0" />
+    <value value="8" />
+    <skill_id value="2" />
+    <stat />
+    <model value="item_106" />
+  </item>
+  <item id="107">
+    <name value="青骢马" />
+    <name_read value="" />
+    <history value="孙坚之坐骑" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_107" />
+  </item>
+  <item id="108">
+    <name value="灰影" />
+    <name_read value="" />
+    <history value="张辽之坐骑" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_108" />
+  </item>
+  <item id="109">
+    <name value="白雪" />
+    <name_read value="" />
+    <history value="郭嘉之坐骑" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_109" />
+  </item>
+  <item id="110">
+    <name value="黑云" />
+    <name_read value="" />
+    <history value="周泰之坐骑" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_110" />
+  </item>
+  <item id="111">
+    <name value="奔雷" />
+    <name_read value="" />
+    <history value="张郃之坐骑" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_111" />
+  </item>
+  <item id="112">
+    <name value="乌孙" />
+    <name_read value="" />
+    <history value="司马懿之坐骑" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_112" />
+  </item>
+  <item id="113">
+    <name value="乌骓" />
+    <name_read value="" />
+    <history value="魏延之坐骑" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_113" />
+  </item>
+  <item id="114">
+    <name value="白鸽" />
+    <name_read value="" />
+    <history value="陆逊之坐骑" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_114" />
+  </item>
+  <item id="115">
+    <name value="燎原火" />
+    <name_read value="" />
+    <history value="浑身赤红如火，奔跑起来就仿佛烈火燎原一般，故此得名！" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_115" />
+  </item>
+  <item id="116">
+    <name value="萌" />
+    <name_read value="" />
+    <history value="《荆益风物志·骠马第十二》原文。荆襄有马，其名曰萌，本为前部大督周瑜坐骑，建安十三年十一月诞于赤壁。" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_116" />
+  </item>
+  <item id="117">
+    <name value="特勒骠" />
+    <name_read value="" />
+    <history value="特勒骠，是武德二年十一月至次年四月李世民消灭割据马邑(今山西朔县境)的刘武周势力，收复河东失地时，与刘武周大将宋金刚等作战时的坐骑，排列于昭陵祭坛东侧首位。此马毛色黄里透白，喙微黑色。" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_117" />
+  </item>
+  <item id="118">
+    <name value="黄骠马" />
+    <name_read value="" />
+    <history value="黄骠马，骠字的含义是“黄马带白点”。此马的白点多位于肚子和两肋处。最主要的是马头上有白毛，形状圆如满月。所以别名“西凉玉顶干草黄”。黄骠马即使喂饱了草料，肋条也显露在外。所以另有别名“透骨龙”。是难得一遇的宝马良驹。据小说《隋史遗文》、《隋唐演义》中所记，唐初名将秦琼(秦叔宝)的坐骑即为黄骠马。" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_118" />
+  </item>
+  <item id="119">
+    <name value="飒露紫" />
+    <name_read value="" />
+    <history value="飒露紫。昭陵六骏之一的“飒露紫”是李世民东征洛阳，铲平王世充势力时的坐骑，列于陵园祭坛西侧首位，前胸中一箭。" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_119" />
+  </item>
+  <item id="120">
+    <name value="乌骓" />
+    <name_read value="" />
+    <history value="乌骓，霸王项羽的座驾，是一匹黑马，通体黑缎子一样，油光放亮，唯有四个马蹄子部位白得赛雪。乌骓背长腰短而平直，四肢关节筋腱发育壮实，这样的马有个讲头，名唤“踢雪乌骓”。传说，项羽自刎于乌江边后，忠于主人的乌骓也自跳乌江而死。" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_120" />
+  </item>
+  <item id="121">
+    <name value="白龙驹" />
+    <name_read value="" />
+    <history value="岳飞之坐骑" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_121" />
+  </item>
+  <item id="122">
+    <name value="汗血" />
+    <name_read value="" />
+    <history value="马岱之坐骑，诸葛亮死后，马岱斩杀魏延便是仗此马之助力。" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_122" />
+  </item>
+  <item id="123">
+    <name value="虎豹铁骑" />
+    <name_read value="" />
+    <history value="虎豹骑总统领曹仁之坐骑" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_123" />
+  </item>
+  <item id="124">
+    <name value="莽牛" />
+    <name_read value="" />
+    <history value="孟获之坐骑" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_124" />
+  </item>
+  <item id="125">
+    <name value="大象" />
+    <name_read value="威风" />
+    <history value="南蛮特产的巨象，系三国演义中木鹿大王的坐骑。“孟获出洞迎接，见其人骑著白象，身穿金珠缨络，腰悬两口大刀，领著一班喂养虎豹豺狼之士，簇拥而入。”" />
+    <type value="0" />
+    <value value="10" />
+    <skill_id value="10" />
+    <stat />
+    <model value="item_125" />
+  </item>
+  <item id="126">
+    <name value="惊帆" />
+    <name_read value="" />
+    <history value="曹真爱马。曹真曾用此马与司马懿打赌。此马为河套马种，耐力惊人，速度飞快，奔跑如行云流水，譬如白帆顺流，故名「惊帆」，为三国名马之一。" />
+    <type value="0" />
+    <value value="15" />
+    <stat />
+    <model value="item_126" />
+  </item>
+  <item id="127">
+    <name value="白鹄" />
+    <name_read value="" />
+    <history value="三国时期的名马，又名「白鹤」。为曹氏一族所拥有的名马，三国时谚曰：「凭空虚跃，曹家白鹤」。曹操手下大将曹洪，便足跨此马，征战南北。在与吕布的交战中，曹洪使曹操骑乘此马安全逃脱。" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_127" />
+  </item>
+  <item id="128">
+    <name value="紫骍" />
+    <name_read value="" />
+    <history value="曹植爱马。为西域大宛国所产的优质马匹，在后世的诗词中亦常被提起。" />
+    <type value="0" />
+    <value value="15" />
+    <stat />
+    <model value="item_128" />
+  </item>
+  <item id="129">
+    <name value="木牛流马" />
+    <name_read value="" />
+    <history value="木牛流马，为三国时期蜀汉丞相诸葛亮发明的运输工具，分为木牛与流马。史载建兴九年至十二年（231年－234年）诸葛亮在北伐时所使用，其载重量为「一岁粮」，大约四百斤以上，每日行程为「特行者数十里，群行三十里」，为蜀汉十万大军提供粮食。" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_129" />
+  </item>
+  <item id="130">
+    <name value="骅骝" />
+    <name_read value="" />
+    <history value="指赤红色的骏马。魏国大将-徐晃曾骑此马，一合将崔勇斩于马下。" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_130" />
+  </item>
+  <item id="131">
+    <name value="乌云踏雪" />
+    <name_read value="" />
+    <history value="在相关民间传说、古籍及小说戏曲中，对张飞坐骑的说法都是乌骓马。乌骓马又叫做「玉追」。宋代乐史《太平寰宇记》中载有「人中有张飞，马中有玉追」之说。于长阪桥上与张飞共退大魏雄师，为马中英雄。" />
+    <type value="0" />
+    <value value="15" />
+    <stat />
+    <model value="item_131" />
+  </item>
+  <item id="132">
+    <name value="快航" />
+    <name_read value="" />
+    <history value="孙权之爱马。青葱色斑点马，疾驰如风，冲击力强，是三国名马之一。逍遥津之战一跳飞过小师桥，若无它孙权危矣。可与的卢跃檀溪媲美。" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_132" />
+  </item>
+  <item id="133">
+    <name value="果下马" />
+    <name_read value="" />
+    <history value="产自高句丽的名马。身高三尺的矮小品种。据说乘之可于果树下行走。" />
+    <type value="0" />
+    <value value="5" />
+    <stat />
+    <model value="item_133" />
+  </item>
+  <item id="134">
+    <name value="白马" />
+    <name_read value="" />
+    <history value="通体雪白的马。公孙瓒组建了骑乘白马的骑兵部队，被称为“白马将军”。" />
+    <type value="0" />
+    <value value="5" />
+    <stat />
+    <model value="item_134" />
+  </item>
+  <item id="135">
+    <name value="四轮车" />
+    <name_read value="" />
+    <history value="在木椅上安装车轮制成的乘坐物。诸葛亮经常使用。" />
+    <type value="0" />
+    <value value="5" />
+    <stat />
+    <model value="item_135" />
+  </item>
+  <item id="136">
+    <name value="照夜玉狮子" />
+    <name_read value="强行" />
+    <history value="通体上下，一色雪白，没有半根杂毛，浑身雪白，传说能日行千里，产于西域，马中极品中的极品。长坂坡上，令赵云七进七出而落于不败，落入陷坑生而又能飞跃而起的那匹马，名叫照夜玉狮子。" />
+    <type value="0" />
+    <value value="20" />
+    <skill_id value="2" />
+    <stat />
+    <model value="item_136" />
+  </item>
+  <item id="137">
+    <name value="卷毛赤兔马" />
+    <name_read value="强行" />
+    <history value="祝融夫人的坐骑和爱马，书中有云：“祝融夫人背插五口飞刀，手挺丈八长标，坐下卷毛赤兔马。”" />
+    <type value="0" />
+    <value value="10" />
+    <skill_id value="2" />
+    <stat />
+    <model value="item_137" />
+  </item>
+  <item id="138">
+    <name value="里飞沙" />
+    <name_read value="强行" />
+    <history value="产于凉州的名马，历史上记载三国时期的马超的坐骑名为里飞沙，这匹马和普通的马不同，是一匹血统神秘的西域名马。马超曾乘这匹马，杀的曹操狼狈逃窜。它一直跟随马超征战沙场。" />
+    <type value="0" />
+    <value value="20" />
+    <skill_id value="2" />
+    <stat />
+    <model value="item_138" />
+  </item>
+  <item id="139">
+    <name value="萧稍" />
+    <name_read value="" />
+    <history value="《神异经》：大宛有良马，鬣至膝尾垂于地，名曰萧稍。" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_139" />
+  </item>
+  <item id="140">
+    <name value="逸群" />
+    <name_read value="" />
+    <history value="《西京杂记》：汉文帝自代还，有良马九匹，皆天下骏足也。名曰浮云、赤电、绝群、逸群、紫燕骝、禄螭骢、龙子、嶙驹、绝尘，号九逸。有来宣能御。" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_140" />
+  </item>
+  <item id="141">
+    <name value="紫燕骝" />
+    <name_read value="" />
+    <history value="《西京杂记》：汉文帝自代还，有良马九匹，皆天下骏足也。名曰浮云、赤电、绝群、逸群、紫燕骝、禄螭骢、龙子、嶙驹、绝尘，号九逸。有来宣能御。" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_141" />
+  </item>
+  <item id="142">
+    <name value="禄螭骢" />
+    <name_read value="" />
+    <history value="《西京杂记》：汉文帝自代还，有良马九匹，皆天下骏足也。名曰浮云、赤电、绝群、逸群、紫燕骝、禄螭骢、龙子、嶙驹、绝尘，号九逸。有来宣能御。" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_142" />
+  </item>
+  <item id="143">
+    <name value="龙子" />
+    <name_read value="" />
+    <history value="《西京杂记》：汉文帝自代还，有良马九匹，皆天下骏足也。名曰浮云、赤电、绝群、逸群、紫燕骝、禄螭骢、龙子、嶙驹、绝尘，号九逸。有来宣能御。" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_143" />
+  </item>
+  <item id="144">
+    <name value="嶙驹" />
+    <name_read value="" />
+    <history value="《西京杂记》：汉文帝自代还，有良马九匹，皆天下骏足也。名曰浮云、赤电、绝群、逸群、紫燕骝、禄螭骢、龙子、嶙驹、绝尘，号九逸。有来宣能御。" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_144" />
+  </item>
+  <item id="145">
+    <name value="绝尘" />
+    <name_read value="" />
+    <history value="《西京杂记》：汉文帝自代还，有良马九匹，皆天下骏足也。名曰浮云、赤电、绝群、逸群、紫燕骝、禄螭骢、龙子、嶙驹、绝尘，号九逸。有来宣能御。" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_145" />
+  </item>
+  <item id="146">
+    <name value="绝群" />
+    <name_read value="强行" />
+    <history value="《西京杂记》：汉文帝自代还，有良马九匹，皆天下骏足也。名曰浮云、赤电、绝群、逸群、紫燕骝、禄螭骢、龙子、嶙驹、绝尘，号九逸。有来宣能御。" />
+    <type value="0" />
+    <value value="20" />
+    <skill_id value="2" />
+    <stat />
+    <model value="item_146" />
+  </item>
+  <item id="147">
+    <name value="浮云" />
+    <name_read value="强行" />
+    <history value="《西京杂记》：汉文帝自代还，有良马九匹，皆天下骏足也。名曰浮云、赤电、绝群、逸群、紫燕骝、禄螭骢、龙子、嶙驹、绝尘，号九逸。有来宣能御。" />
+    <type value="0" />
+    <value value="15" />
+    <skill_id value="2" />
+    <stat />
+    <model value="item_147" />
+  </item>
+  <item id="148">
+    <name value="赤电" />
+    <name_read value="强行" />
+    <history value="《西京杂记》：汉文帝自代还，有良马九匹，皆天下骏足也。名曰浮云、赤电、绝群、逸群、紫燕骝、禄螭骢、龙子、嶙驹、绝尘，号九逸。有来宣能御。" />
+    <type value="0" />
+    <value value="15" />
+    <skill_id value="2" />
+    <stat />
+    <model value="item_148" />
+  </item>
+  <item id="149">
+    <name value="大宛马" />
+    <name_read value="" />
+    <history value="西域大宛国所产的良马。它在高速疾跑后，肩膀位置慢慢鼓起，并流出像鲜血一样的汗水，因此得名「汗血宝马」。汉武帝-刘彻为得大宛马而发动战争，并大获全胜。直至三国时期，仍受曹操，王双等人喜爱。" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_149" />
+  </item>
+  <item id="150">
+    <name value="大宛马" />
+    <name_read value="" />
+    <history value="西域大宛国所产的良马。它在高速疾跑后，肩膀位置慢慢鼓起，并流出像鲜血一样的汗水，因此得名「汗血宝马」。汉武帝-刘彻为得大宛马而发动战争，并大获全胜。直至三国时期，仍受曹操，王双等人喜爱。" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_150" />
+  </item>
+  <item id="151">
+    <name value="大宛马" />
+    <name_read value="" />
+    <history value="西域大宛国所产的良马。它在高速疾跑后，肩膀位置慢慢鼓起，并流出像鲜血一样的汗水，因此得名「汗血宝马」。汉武帝-刘彻为得大宛马而发动战争，并大获全胜。直至三国时期，仍受曹操，王双等人喜爱。" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_151" />
+  </item>
+  <item id="152">
+    <name value="大宛马" />
+    <name_read value="" />
+    <history value="西域大宛国所产的良马。它在高速疾跑后，肩膀位置慢慢鼓起，并流出像鲜血一样的汗水，因此得名「汗血宝马」。汉武帝-刘彻为得大宛马而发动战争，并大获全胜。直至三国时期，仍受曹操，王双等人喜爱。" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_152" />
+  </item>
+  <item id="153">
+    <name value="大宛马" />
+    <name_read value="" />
+    <history value="西域大宛国所产的良马。它在高速疾跑后，肩膀位置慢慢鼓起，并流出像鲜血一样的汗水，因此得名「汗血宝马」。汉武帝-刘彻为得大宛马而发动战争，并大获全胜。直至三国时期，仍受曹操，王双等人喜爱。" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_153" />
+  </item>
+  <item id="154">
+    <name value="大宛马" />
+    <name_read value="" />
+    <history value="产自凉州的名马。凉州是著名的名马产地。" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_154" />
+  </item>
+  <item id="155">
+    <name value="凉州马" />
+    <name_read value="" />
+    <history value="产自凉州的名马。凉州是著名的名马产地。" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_155" />
+  </item>
+  <item id="156">
+    <name value="凉州马" />
+    <name_read value="" />
+    <history value="产自凉州的名马。凉州是著名的名马产地。" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_156" />
+  </item>
+  <item id="157">
+    <name value="凉州马" />
+    <name_read value="" />
+    <history value="产自凉州的名马。凉州是著名的名马产地。" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_157" />
+  </item>
+  <item id="158">
+    <name value="凉州马" />
+    <name_read value="" />
+    <history value="产自凉州的名马。凉州是著名的名马产地。" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_158" />
+  </item>
+  <item id="159">
+    <name value="凉州马" />
+    <name_read value="" />
+    <history value="产自凉州的名马。凉州是著名的名马产地。" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_159" />
+  </item>
+  <item id="160">
+    <name value="凉州马" />
+    <name_read value="" />
+    <history value="产自凉州的名马。凉州是著名的名马产地。" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_160" />
+  </item>
+  <item id="161">
+    <name value="凉州马" />
+    <name_read value="" />
+    <history value="产自凉州的名马。凉州是著名的名马产地。" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_161" />
+  </item>
+  <item id="162">
+    <name value="备用马" />
+    <name_read value="" />
+    <history value="测试" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_162" />
+  </item>
+  <item id="163">
+    <name value="备用马" />
+    <name_read value="" />
+    <history value="测试" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_163" />
+  </item>
+  <item id="164">
+    <name value="备用马" />
+    <name_read value="" />
+    <history value="测试" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_164" />
+  </item>
+  <item id="165">
+    <name value="备用马" />
+    <name_read value="" />
+    <history value="测试" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_165" />
+  </item>
+  <item id="166">
+    <name value="备用马" />
+    <name_read value="" />
+    <history value="测试" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_166" />
+  </item>
+  <item id="167">
+    <name value="备用马" />
+    <name_read value="" />
+    <history value="测试" />
+    <type value="0" />
+    <value value="10" />
+    <stat />
+    <model value="item_167" />
+  </item>
+  <item id="199">
+    <name value="备用马" />
+    <name_read value="" />
+    <history value="" />
+    <type value="0" />
+    <value value="0" />
+    <stat />
+    <model value="item_199" />
+  </item>
+  <item id="200">
+    <name value="黄巾军兵符" />
+    <name_read value="攻心" />
+    <history value="黄巾军，是中国东汉末年巨鹿人张角所领导的大规模农民起义军队，于甲子年184年产生起义，此黄巾之乱规模为中国历史上最大的农民起义之一，由于起义军头裹黄巾，故作黄巾军。" />
+    <type value="8" />
+    <value value="80" />
+    <skill_id value="22" />
+    <stat />
+    <model value="item_200" />
+  </item>
+  <item id="201">
+    <name value="东州兵兵符" />
+    <name_read value="扫讨" />
+    <history value="东州兵是指东汉后期，刘焉占据四川益州 ，收编南阳，三辅等地流民而组成地主豪强军队的名称。" />
+    <type value="8" />
+    <value value="80" />
+    <skill_id value="9" />
+    <stat />
+    <model value="item_201" />
+  </item>
+  <item id="202">
+    <name value="陷阵营兵符" />
+    <name_read value="铁壁" />
+    <history value="陷阵营是东汉末期一支独特的部队，人数不多，但作战极为勇猛，它的指挥官是吕布手下的大将高顺。人称高顺“所将七百余兵，号为千人，铠甲具皆精练齐整，每所攻击无不破者，名为‘陷阵营’”。全军仅有七百余人，个个骁勇善战，装备配制精良。" />
+    <type value="8" />
+    <value value="80" />
+    <skill_id value="29" />
+    <stat />
+    <model value="item_202" />
+  </item>
+  <item id="203">
+    <name value="飞熊兵兵符" />
+    <name_read value="强行" />
+    <history value="飞熊军是中董卓的私人精锐部队，旗帜上绣有肋生双翅的飞熊图案，由董卓的心腹大将华雄等人统领。飞熊军全部是由西凉军中的精英和能人异士组成，如董卓军中的胡车儿，据说其“力能负五百斤，日行七百里”；飞熊军装备十分精良，拥有西凉铁骑和经常与外族作战的西凉将士，战斗力十分强。" />
+    <type value="8" />
+    <value value="80" />
+    <skill_id value="2" />
+    <stat />
+    <model value="item_203" />
+  </item>
+  <item id="204">
+    <name value="虎贲虎卫兵符" />
+    <name_read value="铁壁" />
+    <history value="曹操儆旧制重建虎卫（贲）营，后演变成中领军，即曹魏精锐五营：武卫、中垒、中坚、骁骑、游击中的武卫、中垒、中坚营。" />
+    <type value="8" />
+    <value value="80" />
+    <skill_id value="29" />
+    <stat />
+    <model value="item_204" />
+  </item>
+  <item id="205">
+    <name value="西凉铁骑兵符" />
+    <name_read value="长驱" />
+    <history value="凉州铁骑，是对凉州地区所出精锐部队的统称。西凉军有两支，一支是凉州军阀董卓的部队，董卓死后由部将李傕率领。另一支是马腾、韩遂的部队，后马超继任西凉军首领。凉州地处汉、羌边界，民风剽悍，悍不畏死。自古凉州精骑便横行天下，史称凉州大马，横行天下" />
+    <type value="8" />
+    <value value="80" />
+    <skill_id value="3" />
+    <stat />
+    <model value="item_205" />
+  </item>
+  <item id="206">
+    <name value="无当飞军兵符" />
+    <name_read value="强行" />
+    <history value="无当飞军身披铁甲，能翻山越岭。善于使用弓弩和毒箭，擅长野战，因为有兵械扎马钉和弩箭及地利把握力，非常精于防守作战。是蜀汉后期主力之一，为诸葛亮和姜维的北伐事业立下不少功劳。无当飞军的第一任统帅是王平，最后一任统帅是张嶷。" />
+    <type value="8" />
+    <value value="80" />
+    <skill_id value="2" />
+    <stat />
+    <model value="item_206" />
+  </item>
+  <item id="207">
+    <name value="解烦营兵符" />
+    <name_read value="枪将" />
+    <history value="是一支直接隶属孙家中央的精锐部队。公元221年，蜀先主刘备下白帝以攻吴，吴主孙权因为现有兵力较少，让部下胡综到各县募兵，得兵千人，立“解烦”两部，徐详领左部、胡综领右部督，“解烦兵”组建原因就是为了解决孙权火烧眉毛的刘备东征之烦。初期统帅就是分领左右的徐详和胡综。" />
+    <type value="8" />
+    <value value="80" />
+    <skill_id value="34" />
+    <stat />
+    <model value="item_207" />
+  </item>
+  <item id="208">
+    <name value="先登营兵符" />
+    <name_read value="攻城" />
+    <history value="绍令义以八百兵为先登，强弩千张夹承之，绍自以步兵数万结陈于后。瓒见其兵少，便放骑欲陵蹈之。义兵皆伏唁下不动，未至数十步，乃同时俱起，扬尘大叫，直前冲突，强弩雷发，所中必倒，临陈斩瓒所署冀州刺史严纲甲首千　级。瓒军败绩，步骑奔走，不复还营。" />
+    <type value="8" />
+    <value value="80" />
+    <skill_id value="17" />
+    <stat />
+    <model value="item_208" />
+  </item>
+  <item id="209">
+    <name value="大戟士兵符" />
+    <name_read value="戟将" />
+    <history value="大戟士每个士兵都配备着大戟和重甲，而每个大戟士都是百里挑一的精锐。是袁绍跟公孙瓒相抗衡的一支精兵。《后汉书》记载：“余瘾皆走。（袁）绍在后十数里，闻（公孙）瓒已破，发赜息马，唯卫帐下强弩数十张，大戟士百许人。”" />
+    <type value="8" />
+    <value value="80" />
+    <skill_id value="35" />
+    <stat />
+    <model value="item_209" />
+  </item>
+  <item id="210">
+    <name value="役兽部队兵符" />
+    <name_read value="疾驰" />
+    <history value="木鹿大王所率部队，身穿金珠缨络，腰悬两口大刀，领着一班喂养虎豹豺狼之士。深通法术，出则骑象，如逢大阵，能呼风唤雨，便有虎豹豺狼，毒蛇恶蝎。所到之处令敌人闻风丧胆。" />
+    <type value="8" />
+    <value value="80" />
+    <skill_id value="49" />
+    <stat />
+    <model value="item_210" />
+  </item>
+  <item id="211">
+    <name value="元戎弩兵兵符" />
+    <name_read value="弓将" />
+    <history value="《三国志》　诸葛亮传:“亮性长于巧思，损益连弩，木牛流马，皆出其意。推演兵法，作八阵图，咸得其要。““亮作八务、七戒、六恐、五惧，皆有条章，以训厉臣子。又损益连弩，谓之元戎，以铁为矢，矢长八寸，一弩十矢俱发。“《三国志》　《魏氏春秋》" />
+    <type value="8" />
+    <value value="80" />
+    <skill_id value="36" />
+    <stat />
+    <model value="item_211" />
+  </item>
+  <item id="212">
+    <name value="丹阳兵兵符" />
+    <name_read value="戟将" />
+    <history value="诸葛恪担任东吴丹阳太守时也说过：“丹杨山险，民多果劲……俗好武习战，高尚气力，其升山赴险，抵突丛棘，若鱼之走渊，猿　之腾木也。”《三国志》记载：“既到，谦以丹杨兵四千益先主，先主遂去楷归谦”" />
+    <type value="8" />
+    <value value="80" />
+    <skill_id value="35" />
+    <stat />
+    <model value="item_212" />
+  </item>
+  <item id="213">
+    <name value="锦帆军兵符" />
+    <name_read value="推进" />
+    <history value="据《三国志?吴书?甘宁传》所载：“甘宁少有气力，好游侠，招合轻薄少年为渠帅……人与相逢，接待隆厚者与之交欢，不尔，即放所将夺其资货。”曾大破黄祖，在赤壁之战中，锦帆军成为了东吴水军的主力。" />
+    <type value="8" />
+    <value value="80" />
+    <skill_id value="4" />
+    <stat />
+    <model value="item_213" />
+  </item>
+  <item id="214">
+    <name value="白耳军兵符" />
+    <name_read value="枪将" />
+    <history value="这支部队长期以来不为人熟知，文献资料见于三国时期蜀汉丞相诸葛亮在公元226年至蜀汉中都护李严的书信中。文曰“兄嫌白帝兵非精练。到所督，则先帝帐下白　，西方上兵也。嫌其少也，当复部分江州兵以广益之。”指出白耳兵是蜀汉精锐部队。" />
+    <type value="8" />
+    <value value="80" />
+    <skill_id value="34" />
+    <stat />
+    <model value="item_214" />
+  </item>
+  <item id="215">
+    <name value="羌骑兵兵符" />
+    <name_read value="亲羌" />
+    <history value="羌族精锐部队，擅长马上作战。" />
+    <type value="8" />
+    <value value="80" />
+    <skill_id value="92" />
+    <stat />
+    <model value="item_215" />
+  </item>
+  <item id="216">
+    <name value="乌丸兵兵符" />
+    <name_read value="亲乌" />
+    <history value="乌丸族精锐部队，擅长骑射作战。" />
+    <type value="8" />
+    <value value="80" />
+    <skill_id value="91" />
+    <stat />
+    <model value="item_216" />
+  </item>
+  <item id="217">
+    <name value="匈奴兵兵符" />
+    <name_read value="骑将" />
+    <history value="匈奴精锐部队，擅长马上骑射，冲击敌人使敌人部队陷入混乱" />
+    <type value="8" />
+    <value value="80" />
+    <skill_id value="37" />
+    <stat />
+    <model value="item_217" />
+  </item>
+  <item id="218">
+    <name value="蛮族兵兵符" />
+    <name_read value="亲蛮" />
+    <history value="南蛮精锐部队，为南蛮王孟获所统领，戟兵为主力擅长丛林毒泉作战。" />
+    <type value="8" />
+    <value value="80" />
+    <skill_id value="94" />
+    <stat />
+    <model value="item_218" />
+  </item>
+  <item id="219">
+    <name value="巨象兵兵符" />
+    <name_read value="亲蛮" />
+    <history value="朶思大王，木鹿大王所统领的精锐象兵部队。所到之处让敌人闻风丧胆。善于攻城拔寨。" />
+    <type value="8" />
+    <value value="80" />
+    <skill_id value="94" />
+    <stat />
+    <model value="item_219" />
+  </item>
+  <item id="220">
+    <name value="藤甲兵兵符" />
+    <name_read value="亲蛮" />
+    <history value="兀突骨所率精锐藤甲部队，身着藤甲的士兵；藤甲是以西南荒蛮之地所生野藤为原料，经能工巧匠加工制作藤甲，又以桐油浸泡，七七四十九天后才制成。此甲又轻又坚，善能防箭，刀砍枪刺不入，遇水不沉，战场之上所向无敌。" />
+    <type value="8" />
+    <value value="80" />
+    <skill_id value="94" />
+    <stat />
+    <model value="item_220" />
+  </item>
+  <item id="221">
+    <name value="虎豹骑兵符" />
+    <name_read value="骑将" />
+    <history value="虎豹骑的统领历来都是曹氏将领，比如曹纯、曹休和曹真。《三国志　魏书》说：“纯所督虎豹骑，皆天下骁锐，或从百人将补之。”其精锐可见一斑。" />
+    <type value="8" />
+    <value value="80" />
+    <skill_id value="37" />
+    <stat />
+    <model value="item_221" />
+  </item>
+  <item id="222">
+    <name value="青州兵兵符" />
+    <name_read value="枪将" />
+    <history value="青州黄巾军主力无条件向曹投降。投诚后的青州黄巾军，连家属在内共计百余万人，其中数万身强体健者，被曹操编成为具有相对独立性的“青州兵”。被编后的青州兵在曹操的管理下已与以前的流民武装再不相同，并且不久后就投入战斗。" />
+    <type value="8" />
+    <value value="80" />
+    <skill_id value="34" />
+    <stat />
+    <model value="item_222" />
+  </item>
+  <item id="223">
+    <name value="山越兵兵符" />
+    <name_read value="亲越" />
+    <history value="山越是汉末三国时期浙江境内越系山贼式武装集团的统称。有潘临、彭绮、彭式、费栈、祖郎、严白虎、金奇、毛甘、黄乱等诸多地方割据势力，被统称为山越。常常“自铸兵甲”。他们大分散、小聚居，好习武，以山险为依托，组成武装集团，其首领有“帅”、“大帅”、“宗帅”等诸多称谓。" />
+    <type value="8" />
+    <value value="80" />
+    <skill_id value="93" />
+    <stat />
+    <model value="item_223" />
+  </item>
+  <item id="224">
+    <name value="五溪蛮族兵符" />
+    <name_read value="亲蛮" />
+    <history value="章武元年（221年）七月，刘备率领蜀汉军队讨伐东吴，五溪蛮派遣使者向吴班、冯习请求汉军出兵。章武二年（222年）二月，刘备派遣侍中马良安顿抚慰五溪蛮，以黄金和锦帛赐予五溪蛮，授予他们官职和爵位，五溪蛮相继响应蜀汉。" />
+    <type value="8" />
+    <value value="80" />
+    <skill_id value="94" />
+    <stat />
+    <model value="item_224" />
+  </item>
+  <item id="225">
+    <name value="白马义从兵符" />
+    <name_read value="骑射" />
+    <history value="白马义从原指跟随东汉末群雄之一公孙瓒的那些善射之士。公孙瓒在与胡人的对战中，深深的感觉一队精锐骑兵的重要性。因此，以那些善射之士为原形，组建了一支轻骑部队，命名为“白马义从”。" />
+    <type value="8" />
+    <value value="80" />
+    <skill_id value="25" />
+    <stat />
+    <model value="item_225" />
+  </item>
+  <item id="226">
+    <name value="铁车兵兵符" />
+    <name_read value="金刚" />
+    <history value="羌胡兵皆惯使弓弩枪刀、铁蒺藜流星锤等器；又有战车，其车用铁叶裹钉，装载粮食军器什物，或用骆驼驾之，或用骡马驾之，一歇行数干里不乏，因此号为“铁车兵”。" />
+    <type value="8" />
+    <value value="80" />
+    <skill_id value="28" />
+    <stat />
+    <model value="item_226" />
+  </item>
+  <item id="299">
+    <name value="备用兵符" />
+    <name_read value="" />
+    <history value="" />
+    <type value="0" />
+    <value value="0" />
+    <stat />
+    <model value="item_299" />
+  </item>
+  <item id="300">
+    <name value="七星宝刀" />
+    <name_read value="武力＋5" />
+    <history value="东汉司徒·王允所持宝刀。长一尺（约23公分，七宝散布地镶于其上。董卓之暴政时期，王允将此宝刀交付曹操，请托暗杀董卓。但因曹操于董卓身后拔刀之瞬间，宝刀刀身发光闪烁，而使董卓察觉。" />
+    <type value="1" />
+    <value value="20" />
+    <stat 武力="5" />
+    <model value="item_300" />
+  </item>
+  <item id="301">
+    <name value="倚天剑" />
+    <name_read value="武力＋6" />
+    <history value="曹操所铸２把宝剑之一。剑柄刻有「倚天」字样。成对之另一把「青釭剑」虽赠与了属下夏侯恩，倚天剑则为曹操自身所爱用。附带一提，倚天为「贯穿苍穹」之意。" />
+    <type value="1" />
+    <value value="12" />
+    <stat 武力="6" />
+    <model value="item_301" />
+  </item>
+  <item id="302">
+    <name value="青釭剑" />
+    <name_read value="武力＋5" />
+    <history value="曹操所铸２把宝剑之一。剑柄刻有「青釭」字样。据称削铁如泥，其锋利度无可伦比。曹操虽将此剑赠与爱臣夏侯恩，但因长阪坡之战时夏侯恩为赵云所弑，故此青釭剑成为赵云之物。" />
+    <type value="1" />
+    <value value="12" />
+    <stat 武力="5" />
+    <model value="item_302" />
+  </item>
+  <item id="303">
+    <name value="雌雄一对剑" />
+    <name_read value="武力＋3" />
+    <history value="为刘备所爱用之雌雄双剑。当刘备一行人举兵之时，委托手艺精湛之锻冶工匠所铸。主要使用于指挥军队，但于虎牢关之战时，刘备以此剑奋战。同关羽、张飞并肩与吕布进行激烈之单挑战。" />
+    <type value="1" />
+    <value value="12" />
+    <stat 武力="3" />
+    <model value="item_303" />
+  </item>
+  <item id="304">
+    <name value="方天画戟" />
+    <name_read value="武力＋8" />
+    <history value="猛将·吕布擅长之兵器。枪锋处有新月状横刃（月牙），无论突刺或敲击，皆能刺穿敌人。吕布纵横无际地挥舞此戟，击破众多敌将。但这把著名兵器最终为宋宪所夺，做为生擒吕布之证明，遭弃于下邳城外。" />
+    <type value="2" />
+    <value value="18" />
+    <stat 武力="8" />
+    <model value="item_304" />
+  </item>
+  <item id="305">
+    <name value="青龙偃月刀" />
+    <name_read value="武力＋6" />
+    <history value="关羽爱用之长柄大刀。别名冷艳锯。重82斤（约18公斤），柄上刻有青龙图。以象征关羽之武器，登场于许多战役上。关羽殁后，为生擒关羽之潘璋所有。尔后潘璋遭前来报杀父之仇之关兴所斩，青龙偃月刀故此重返关家。" />
+    <type value="2" />
+    <value value="18" />
+    <stat 武力="6" />
+    <model value="item_305" />
+  </item>
+  <item id="306">
+    <name value="蛇矛" />
+    <name_read value="武力＋6" />
+    <history value="张飞爱用之刚矛。长一丈八尺（约4.2公尺），矛锋有如蛇般地弯曲，与刘备一同举兵之时，委托手艺精湛之锻冶工匠所铸。单挑吕布、长阪桥之一夫当关等，必登场于张飞之名场面。张飞殁后，由其子张苞继承此矛。" />
+    <type value="2" />
+    <value value="18" />
+    <stat 武力="6" />
+    <model value="item_306" />
+  </item>
+  <item id="307">
+    <name value="斩蛇剑" />
+    <name_read value="武力＋10" />
+    <history value="与玉玺一同传承的正统帝位的象征。据说是汉高祖刘邦的宝剑。" />
+    <type value="1" />
+    <value value="30" />
+    <stat 武力="10" />
+    <model value="item_307" />
+  </item>
+  <item id="308">
+    <name value="干将" />
+    <name_read value="武力＋3" />
+    <history value="与莫邪剑互为一对的名剑。由春秋时期吴国的著名工匠干将、莫邪夫妇打造而成。" />
+    <type value="1" />
+    <value value="15" />
+    <stat 武力="3" />
+    <model value="item_308" />
+  </item>
+  <item id="309">
+    <name value="莫邪" />
+    <name_read value="武力＋3" />
+    <history value="与干将剑互为一对的名剑。由春秋时期吴国的著名工匠干将、莫邪夫妇打造而成。" />
+    <type value="1" />
+    <value value="15" />
+    <stat 武力="3" />
+    <model value="item_309" />
+  </item>
+  <item id="310">
+    <name value="古锭刀" />
+    <name_read value="武力＋3" />
+    <history value="孙坚的爱刀。与董卓交战时，曾挥舞此刀指挥全军作战。" />
+    <type value="2" />
+    <value value="15" />
+    <stat 武力="3" />
+    <model value="item_310" />
+  </item>
+  <item id="311">
+    <name value="神刀" />
+    <name_read value="武力＋2" />
+    <history value="诸葛亮委派蒲元制作的锋利的直刀。据说锋利程度堪称当时之最。" />
+    <type value="2" />
+    <value value="10" />
+    <stat 武力="2" />
+    <model value="item_311" />
+  </item>
+  <item id="312">
+    <name value="百辟刀" />
+    <name_read value="武力＋2" />
+    <history value="曹操下令制作的五把直刀。铸造耗时三年。又被称为五把宝刀、百炼利器。" />
+    <type value="2" />
+    <value value="10" />
+    <stat 武力="2" />
+    <model value="item_312" />
+  </item>
+  <item id="313">
+    <name value="吴钩" />
+    <name_read value="武力＋1" />
+    <history value="宽幅单刃的弯刀，刀身具有弧度。因产自春秋时代的吴国，故而得名。" />
+    <type value="2" />
+    <value value="5" />
+    <stat 武力="1" />
+    <model value="item_313" />
+  </item>
+  <item id="314">
+    <name value="锯齿刀" />
+    <name_read value="武力＋1" />
+    <history value="刀刃带有锯齿刻纹的弯刀。" />
+    <type value="2" />
+    <value value="5" />
+    <stat 武力="1" />
+    <model value="item_314" />
+  </item>
+  <item id="315">
+    <name value="环首刀" />
+    <name_read value="武力＋1" />
+    <history value="单刃的直刀。刀柄顶端有金属制的刀环。又称环柄刀。" />
+    <type value="2" />
+    <value value="5" />
+    <stat 武力="1" />
+    <model value="item_315" />
+  </item>
+  <item id="316">
+    <name value="凤嘴刀" />
+    <name_read value="武力＋2" />
+    <history value="刀尖弯曲如凤嘴的长柄武器。" />
+    <type value="2" />
+    <value value="10" />
+    <stat 武力="2" />
+    <model value="item_316" />
+  </item>
+  <item id="317">
+    <name value="眉尖刀" />
+    <name_read value="武力＋2" />
+    <history value="刀尖弯曲如眉毛的长柄武器。" />
+    <type value="2" />
+    <value value="10" />
+    <stat 武力="2" />
+    <model value="item_317" />
+  </item>
+  <item id="318">
+    <name value="大杆刀" />
+    <name_read value="武力＋1" />
+    <history value="长柄大刀。在长棒一端装上朴刀的普通长柄武器。" />
+    <type value="2" />
+    <value value="5" />
+    <stat 武力="1" />
+    <model value="item_318" />
+  </item>
+  <item id="319">
+    <name value="大刀" />
+    <name_read value="武力＋1" />
+    <history value="长柄前端嵌有宽幅单刃刀身的普通武器。" />
+    <type value="2" />
+    <value value="5" />
+    <stat 武力="1" />
+    <model value="item_319" />
+  </item>
+  <item id="320">
+    <name value="金马槊" />
+    <name_read value="武力＋1" />
+    <history value="长一丈八尺的骑兵用长枪称为槊。相当于西洋的长矛。用于突击的重量型武器。" />
+    <type value="2" />
+    <value value="5" />
+    <stat 武力="1" />
+    <model value="item_320" />
+  </item>
+  <item id="321">
+    <name value="枣木槊" />
+    <name_read value="武力＋1" />
+    <history value="用枣木制成手柄的槊。枣木色泽美观，木质较硬，广为人知。" />
+    <type value="2" />
+    <value value="5" />
+    <stat 武力="1" />
+    <model value="item_321" />
+  </item>
+  <item id="322">
+    <name value="三丈矛" />
+    <name_read value="武力＋1" />
+    <history value="长达三丈的步兵用长枪。在乐浪周边诸国很常见。需要多人支撑。" />
+    <type value="2" />
+    <value value="5" />
+    <stat 武力="1" />
+    <model value="item_322" />
+  </item>
+  <item id="323">
+    <name value="蚩尤斧" />
+    <name_read value="武力＋5" />
+    <history value="祭奠中国古代神话中战神蚩尤的斧。" />
+    <type value="2" />
+    <value value="20" />
+    <stat 武力="5" />
+    <model value="item_323" />
+  </item>
+  <item id="324">
+    <name value="蒺藜棒" />
+    <name_read value="武力＋2" />
+    <history value="雅丹丞相与越吉元帅率领的羌兵装备的武器之一。" />
+    <type value="2" />
+    <value value="10" />
+    <stat 武力="2" />
+    <model value="item_324" />
+  </item>
+  <item id="325">
+    <name value="铁瓜锤" />
+    <name_read value="武力＋1" />
+    <history value="瓜形长柄锤，顶端为铁制。" />
+    <type value="2" />
+    <value value="5" />
+    <stat 武力="1" />
+    <model value="item_325" />
+  </item>
+  <item id="326">
+    <name value="铜锤" />
+    <name_read value="武力＋1" />
+    <history value="圆柱形长柄锤，顶端为铜制。" />
+    <type value="2" />
+    <value value="5" />
+    <stat 武力="1" />
+    <model value="item_326" />
+  </item>
+  <item id="327">
+    <name value="轩辕剑" />
+    <name_read value="武干" />
+    <history value="又名轩辕夏禹剑，是一把圣道之剑，剑身一面刻日月星辰，一面刻山川草木，剑柄一面书写农耕畜养之术，一面书写四海一统之策。相传此剑乃黄帝采首山之铜所铸，後传与夏禹。" />
+    <type value="1" />
+    <value value="30" />
+    <skill_id value="149" />
+    <stat />
+    <model value="item_327" />
+  </item>
+  <item id="328">
+    <name value="绿沉枪" />
+    <name_read value="" />
+    <history value="精钢寒铁铸就，枪身长一丈一，重六十八斤，蜀国名将、九伐中原的姜维之掌中宝枪。" />
+    <type value="2" />
+    <value value="15" />
+    <stat />
+    <model value="item_328" />
+  </item>
+  <item id="329">
+    <name value="铁蒺藜骨朵" />
+    <name_read value="武力＋2" />
+    <history value="矛的一种，前端有大量铁刺。为武陵蛮王沙摩柯所用。" />
+    <type value="2" />
+    <value value="18" />
+    <stat 武力="2" />
+    <model value="item_329" />
+  </item>
+  <item id="330">
+    <name value="紫电" />
+    <name_read value="" />
+    <history value="孙权的六柄宝剑·白虹、紫电、辟邪、流星、青冥、百里之一。这把剑还一直流传到了唐代，为当时人所歌咏，王勃就在其《滕王阁序》中描述过「紫电青霜」。" />
+    <type value="2" />
+    <value value="15" />
+    <stat />
+    <model value="item_330" />
+  </item>
+  <item id="331">
+    <name value="虎头湛金枪" />
+    <name_read value="" />
+    <history value="多见于评书演义人物使用。枪身乃寒铁打造而成，长一丈一尺三，枪头为黑金虎头形，虎口吞刃，枪体镀金，乃铂金铸就，锋锐无比，砍刺剁劈，不怕火炼，百炼精铁。五虎上将之一，马超的掌中宝枪。" />
+    <type value="2" />
+    <value value="15" />
+    <stat />
+    <model value="item_331" />
+  </item>
+  <item id="332">
+    <name value="涯角枪" />
+    <name_read value="" />
+    <history value="意为「海角天涯无对」，出于《三国演义》前身《三国志平话》。又名亮银枪、龙胆亮银枪。三国时期蜀汉「五虎上将」之常胜将军赵云所用的兵刃。赵云使一条枪名曰涯角枪，海角天涯无对。《三国志平话》为元代新安虞氏所刊，是已知最早的三国故事小说。" />
+    <type value="2" />
+    <value value="15" />
+    <stat />
+    <model value="item_332" />
+  </item>
+  <item id="333">
+    <name value="钢长刀" />
+    <name_read value="" />
+    <history value="优质锋利的钢刀称为「宝刀」。战国时期,相传越国就有人制造「干将」、「莫邪」等宝刀宝剑,真是锋利无比，削铁如泥。许褚曾手持钢刀，怒视马超，使其不敢轻举妄动。" />
+    <type value="2" />
+    <value value="5" />
+    <stat />
+    <model value="item_333" />
+  </item>
+  <item id="334">
+    <name value="鬼神" />
+    <name_read value="武力＋8" />
+    <history value="西楚霸王项羽所用的兵器。此戟以天外陨石炼九日九夜而成，长一丈二尺三寸，重一百二十九斤，仅杆就有碗口般粗细，项羽为其起名曰“鬼神”。戟尖如雪，齿如残阳，霸王既殁，佚于乌江，龙衔乃出。" />
+    <type value="2" />
+    <value value="15" />
+    <stat 武力="8" />
+    <model value="item_334" />
+  </item>
+  <item id="335">
+    <name value="沥泉枪" />
+    <name_read value="武力＋3" />
+    <history value="约一丈八尺的蘸金长枪，比一般的枪要粗，枪杆上有「沥泉神矛」四个字。是《说岳全传》中宋朝抗金名将岳飞所使用的兵器。" />
+    <type value="2" />
+    <value value="5" />
+    <stat 武力="3" />
+    <model value="item_335" />
+  </item>
+  <item id="336">
+    <name value="双铁戟" />
+    <name_read value="武力＋1" />
+    <history value="典韦钟爱的戟。重达八十斤。在对张绣战中，被胡车儿盗出。" />
+    <type value="2" />
+    <value value="18" />
+    <stat 武力="1" />
+    <model value="item_336" />
+  </item>
+  <item id="337">
+    <name value="方天戟" />
+    <name_read value="武力＋1" />
+    <history value="鄂焕身长九尺，面貌丑恶，使一枝方天戟，有万夫不当之勇。" />
+    <type value="2" />
+    <value value="18" />
+    <stat 武力="1" />
+    <model value="item_337" />
+  </item>
+  <item id="338">
+    <name value="铁脊蛇矛" />
+    <name_read value="武力＋1" />
+    <history value="程普使用的长矛。矛尖弯曲如蛇。曾在对战蔡瑁时使用。" />
+    <type value="2" />
+    <value value="18" />
+    <stat 武力="1" />
+    <model value="item_338" />
+  </item>
+  <item id="339">
+    <name value="三尖刀" />
+    <name_read value="武力＋3" />
+    <history value="纪灵使用的长柄大刀。重五十斤。刀尖分成三叉。" />
+    <type value="2" />
+    <value value="18" />
+    <stat 武力="3" />
+    <model value="item_339" />
+  </item>
+  <item id="340">
+    <name value="大斧" />
+    <name_read value="武力＋2" />
+    <history value="带有巨柄的斧。深得徐晃喜爱。" />
+    <type value="2" />
+    <value value="18" />
+    <stat 武力="2" />
+    <model value="item_340" />
+  </item>
+  <item id="341">
+    <name value="铁鞭" />
+    <name_read value="武力＋1" />
+    <history value="与其说是鞭子，不如说是形状近似铁制长棒的武具。" />
+    <type value="2" />
+    <value value="18" />
+    <stat 武力="1" />
+    <model value="item_341" />
+  </item>
+  <item id="342">
+    <name value="铁锤" />
+    <name_read value="武力＋2" />
+    <history value="铁制长柄锤。深得西羌王国的越吉元帅喜爱。" />
+    <type value="3" />
+    <value value="3" />
+    <stat 武力="2" />
+    <model value="item_342" />
+  </item>
+  <item id="399">
+    <name value="备用兵刃" />
+    <name_read value="" />
+    <history value="" />
+    <type value="2" />
+    <value value="0" />
+    <stat />
+    <model value="item_399" />
+  </item>
+  <item id="400">
+    <name value="流星锤" />
+    <name_read value="武力＋3" />
+    <history value="于绳之两端附有铁球之投掷武器。向紧追而来之敌人做投掷。王双为流星槌名手，据称百发百中。于陈仓之战中，以流星槌击中张嶷，使其身受重伤。" />
+    <type value="3" />
+    <value value="7" />
+    <stat 武力="3" />
+    <model value="item_400" />
+  </item>
+  <item id="401">
+    <name value="飞刀" />
+    <name_read value="武力＋2" />
+    <history value="为向敌人做投掷而铸之小刀。孟获之妻·祝融为个中名手。与蜀战斗之时，她于己背上装配５把飞刀出阵。以飞刀击中紧追之张嶷之手肘，使其落马。" />
+    <type value="3" />
+    <value value="5" />
+    <stat 武力="2" />
+    <model value="item_401" />
+  </item>
+  <item id="402">
+    <name value="飞刀" />
+    <name_read value="武力＋2" />
+    <history value="为向敌人做投掷而铸之小刀。孟获之妻·祝融为个中名手。与蜀战斗之时，她于己背上装配５把飞刀出阵。以飞刀击中紧追之张嶷之手肘，使其落马。" />
+    <type value="3" />
+    <value value="5" />
+    <stat 武力="2" />
+    <model value="item_402" />
+  </item>
+  <item id="403">
+    <name value="短戟" />
+    <name_read value="武力＋2" />
+    <history value="为投掷所制之戟。相当日本之手里剑。典韦为掷短戟名人。能正确地瞄准投掷目标。濮阳之战时，为拯救与吕布军苦战之曹操，携十数支短戟登场。由随从测量距离，将进入射程之敌人个个投以短戟击倒。" />
+    <type value="3" />
+    <value value="4" />
+    <stat 武力="2" />
+    <model value="item_403" />
+  </item>
+  <item id="404">
+    <name value="短戟" />
+    <name_read value="武力＋2" />
+    <history value="为投掷所制之戟。相当日本之手里剑。典韦为掷短戟名人。能正确地瞄准投掷目标。濮阳之战时，为拯救与吕布军苦战之曹操，携十数支短戟登场。由随从测量距离，将进入射程之敌人个个投以短戟击倒。" />
+    <type value="3" />
+    <value value="4" />
+    <stat 武力="2" />
+    <model value="item_404" />
+  </item>
+  <item id="405">
+    <name value="手戟" />
+    <name_read value="武力＋2" />
+    <history value="可单手使用之小形戟。主要用于投掷敌人。正史上记载为孙策及太史慈所爱用。尤其孙策为投戟名手，能将手戟以无法目视之疾速投掷，手刃前来会谈之严舆。" />
+    <type value="3" />
+    <value value="3" />
+    <stat 武力="2" />
+    <model value="item_405" />
+  </item>
+  <item id="406">
+    <name value="手戟" />
+    <name_read value="武力＋2" />
+    <history value="可单手使用之小形戟。主要用于投掷敌人。正史上记载为孙策及太史慈所爱用。尤其孙策为投戟名手，能将手戟以无法目视之疾速投掷，手刃前来会谈之严舆。" />
+    <type value="3" />
+    <value value="3" />
+    <stat 武力="2" />
+    <model value="item_406" />
+  </item>
+  <item id="407">
+    <name value="铁锁" />
+    <name_read value="武力＋2" />
+    <history value="装有铁球之锁链。２１５年甘宁使用于皖城攻略战。展露一边挥舞铁刺球，同时还能够攀爬城墙之超人技巧。登上城墙后以一击就打倒了守将朱光。" />
+    <type value="3" />
+    <value value="6" />
+    <stat 武力="2" />
+    <model value="item_407" />
+  </item>
+  <item id="408">
+    <name value="飞锤" />
+    <name_read value="武力＋1" />
+    <history value="雅丹丞相与越吉元帅率领的羌兵装备的投掷武器。" />
+    <type value="3" />
+    <value value="5" />
+    <stat 武力="1" />
+    <model value="item_408" />
+  </item>
+  <item id="409">
+    <name value="梅花袖箭" />
+    <name_read value="武力＋2" />
+    <history value="投掷武器。改良袖箭而成，可连发。最多可填装六支箭。" />
+    <type value="3" />
+    <value value="10" />
+    <stat 武力="2" />
+    <model value="item_409" />
+  </item>
+  <item id="410">
+    <name value="袖箭" />
+    <name_read value="武力＋1" />
+    <history value="投掷武器。利用弹簧的力量发射短箭的筒状武器。可隐藏在袖中使用。" />
+    <type value="3" />
+    <value value="5" />
+    <stat 武力="1" />
+    <model value="item_410" />
+  </item>
+  <item id="496">
+    <name value="单挑暗器" />
+    <name_read value="" />
+    <history value="" />
+    <type value="3" />
+    <value value="0" />
+    <stat />
+    <model value="item_496" />
+  </item>
+  <item id="497">
+    <name value="单挑暗器" />
+    <name_read value="" />
+    <history value="" />
+    <type value="3" />
+    <value value="0" />
+    <stat />
+    <model value="item_497" />
+  </item>
+  <item id="498">
+    <name value="单挑暗器" />
+    <name_read value="" />
+    <history value="" />
+    <type value="3" />
+    <value value="0" />
+    <stat />
+    <model value="item_498" />
+  </item>
+  <item id="499">
+    <name value="备用暗器" />
+    <name_read value="" />
+    <history value="" />
+    <type value="3" />
+    <value value="0" />
+    <stat />
+    <model value="item_499" />
+  </item>
+  <item id="500">
+    <name value="养由基弓" />
+    <name_read value="武力＋4" />
+    <history value="春秋时代（公元前７７０年～公元前４０３年），为楚之弓箭高手·养由基所有。传闻养由基可自百步远之处射击柳叶，发射一百发全部命中。此故事为「百发百中」一辞之由来。其外，亦传闻着只要他一保养此弓，猿猴便将哭泣。" />
+    <type value="4" />
+    <value value="20" />
+    <stat 武力="4" />
+    <model value="item_500" />
+  </item>
+  <item id="501">
+    <name value="李广弓" />
+    <name_read value="武力＋4" />
+    <history value="西汉（公元前２０６年～公元８年）将领·李广之弓。传闻其弓矢可贯岩穿石。李广主要活跃于与匈奴之争战，匈奴称其飞将军畏惧怯胆。其外，李广遭匈奴包围之时，命部下张弓待命。故而有「满（拉满弓）弓持」一辞。" />
+    <type value="4" />
+    <value value="18" />
+    <stat 武力="4" />
+    <model value="item_501" />
+  </item>
+  <item id="502">
+    <name value="檀弓" />
+    <name_read value="武力＋1" />
+    <history value="「檀」是为真弓之木（卫矛科）之意。自古来，真弓以制弓材料受到重用。正史中记载在东汉末使用檀弓的纪录。" />
+    <type value="4" />
+    <value value="8" />
+    <stat 武力="1" />
+    <model value="item_502" />
+  </item>
+  <item id="503">
+    <name value="檀弓" />
+    <name_read value="武力＋1" />
+    <history value="「檀」是为真弓之木（卫矛科）之意。自古来，真弓以制弓材料受到重用。正史中记载在东汉末使用檀弓的纪录。" />
+    <type value="4" />
+    <value value="8" />
+    <stat 武力="1" />
+    <model value="item_503" />
+  </item>
+  <item id="504">
+    <name value="东胡飞弓" />
+    <name_read value="武力＋2" />
+    <history value="为游牧民族骑射所使用之轻量弓。所谓东胡是于公元前三世纪左右支配蒙古东部之狩猎民族。战国时代（公元前４０３年～公元前２２１年），与燕国展开激烈冲突。公元前２０９年，因遭匈奴所灭而分裂。三国志中所登场之乌丸、鲜卑即为东胡之后裔。" />
+    <type value="4" />
+    <value value="8" />
+    <stat 武力="2" />
+    <model value="item_504" />
+  </item>
+  <item id="505">
+    <name value="东胡飞弓" />
+    <name_read value="武力＋2" />
+    <history value="为游牧民族骑射所使用之轻量弓。所谓东胡是于公元前三世纪左右支配蒙古东部之狩猎民族。战国时代（公元前４０３年～公元前２２１年），与燕国展开激烈冲突。公元前２０９年，因遭匈奴所灭而分裂。三国志中所登场之乌丸、鲜卑即为东胡之后裔。" />
+    <type value="4" />
+    <value value="8" />
+    <stat 武力="2" />
+    <model value="item_505" />
+  </item>
+  <item id="506">
+    <name value="貊弓" />
+    <name_read value="武力＋1" />
+    <history value="于名为小水貊之国所产之弓。正史上记载，小水貊生产良质弓箭。" />
+    <type value="4" />
+    <value value="8" />
+    <stat 武力="1" />
+    <model value="item_506" />
+  </item>
+  <item id="507">
+    <name value="貊弓" />
+    <name_read value="武力＋1" />
+    <history value="于名为小水貊之国所产之弓。正史上记载，小水貊生产良质弓箭。" />
+    <type value="4" />
+    <value value="8" />
+    <stat 武力="1" />
+    <model value="item_507" />
+  </item>
+  <item id="508">
+    <name value="宝雕弓" />
+    <name_read value="武力＋2" />
+    <history value="施有宝石与雕刻的豪华的弓。曾佩戴于西羌王国的越吉元帅腰间。" />
+    <type value="4" />
+    <value value="10" />
+    <stat 武力="2" />
+    <model value="item_508" />
+  </item>
+  <item id="509">
+    <name value="连弩" />
+    <name_read value="武力＋1" />
+    <history value="又称「诸葛弩」，相传为诸葛亮所制，可一次发射十只弩箭。但由于连弩用箭没有箭羽，使铁箭在远距离飞行时会失去平衡而翻滚，且木制箭杆的制作要求精度高，人工制作难度大，不易大量制造使用。曹魏名将·张郃在于木门道被连弩射杀。" />
+    <type value="4" />
+    <value value="40" />
+    <stat 武力="1" />
+    <model value="item_509" />
+  </item>
+  <item id="510">
+    <name value="万石弓" />
+    <name_read value="武力＋3" />
+    <history value="用比钢铁还要坚硬但非常轻的紫檀木制作而成的弓，为三国时黄忠所用，《三国演义》中黄忠能开二石力之弓，百发百中。战长沙时他本可以射杀关羽，幸二人都是义士，英雄惜英雄怎生下得了手。" />
+    <type value="4" />
+    <value value="10" />
+    <stat 武力="3" />
+    <model value="item_510" />
+  </item>
+  <item id="511">
+    <name value="阿拉什弓" />
+    <name_read value="武力＋10" />
+    <history value="安息国的名品。波斯传说中的英雄阿拉什的弓。传说射出的箭矢飞越了极远的距离。" />
+    <type value="4" />
+    <value value="30" />
+    <stat 武力="10" />
+    <model value="item_511" />
+  </item>
+  <item id="596">
+    <name value="单挑弓" />
+    <name_read value="" />
+    <history value="" />
+    <type value="4" />
+    <value value="0" />
+    <stat />
+    <model value="item_596" />
+  </item>
+  <item id="597">
+    <name value="单挑弓" />
+    <name_read value="" />
+    <history value="" />
+    <type value="4" />
+    <value value="0" />
+    <stat />
+    <model value="item_597" />
+  </item>
+  <item id="598">
+    <name value="单挑弓" />
+    <name_read value="" />
+    <history value="" />
+    <type value="4" />
+    <value value="0" />
+    <stat />
+    <model value="item_598" />
+  </item>
+  <item id="599">
+    <name value="备用弓" />
+    <name_read value="" />
+    <history value="" />
+    <type value="4" />
+    <value value="0" />
+    <stat />
+    <model value="item_599" />
+  </item>
+  <item id="600">
+    <name value="孙子兵法" />
+    <name_read value="统率 +10" />
+    <history value="春秋时代（公元前７７０年～公元前４０３年），吴之兵法家·孙武所著之兵法书。别名『孙子』。以战略教学本流传，曹操亦十分喜爱阅读且自行加上注释。其外，战国时代（公元前４０３年～公元前２２１年），齐之孙滨亦著作兵法书。此书为与『孙子』有所区分而被称『孙滨兵法』。" />
+    <type value="5" />
+    <value value="30" />
+    <stat 统率="10" />
+    <model value="item_600" />
+  </item>
+  <item id="601">
+    <name value="兵法二十四篇" />
+    <name_read value="料敌 统率 +2 " />
+    <history value="诸葛亮临终前托付姜维之书。总字数约10万字，收录八务、七戒、六恐、五惧（必须警戒之事）之法。正史上以『诸葛氏集』之目录名留存着。此为晋朝为纪录诸葛亮之言行而作成之物，由陈寿编成。" />
+    <type value="5" />
+    <value value="20" />
+    <skill_id value="132" />
+    <stat 统率="2" />
+    <model value="item_601" />
+  </item>
+  <item id="602">
+    <name value="孟徳新书" />
+    <name_read value="统率 +2" />
+    <history value="曹操所著之１３篇兵法书。其是将『孙子』之文献加以整理，使其便于阅读。曹操之部下·杨修将此书做为曹操之功绩宣扬并使蜀之使者·张松阅读。但张松于流览一回后，断言此著述孩童亦晓，且于杨修面前正确地背诵。" />
+    <type value="5" />
+    <value value="20" />
+    <stat 统率="2" />
+    <model value="item_602" />
+  </item>
+  <item id="603">
+    <name value="六韬" />
+    <name_read value="统率 +8" />
+    <history value="推测由周之军师·吕尚（太公望）所选定之兵法书。「韬」为秘诀之意。由文韬、武韬、龙韬、虎韬、豹韬、犬韬６篇编成。为实用之兵法书，故而成为武将必读之书。三国时代之孙权亦推崇此书，是与『孙子』等着书同为必读之书而推荐予吕蒙及蒋钦。" />
+    <type value="5" />
+    <value value="18" />
+    <stat 统率="8" />
+    <model value="item_603" />
+  </item>
+  <item id="604">
+    <name value="三略" />
+    <name_read value="统率 +8" />
+    <history value="推测由周之军师·吕尚（太公望）所选定之兵法书。由上略、中略、下略３篇所编成。汉三杰之一张良，传闻于桥下之黄石公处获此书，故亦称为『黄石公三略』。传闻诸葛亮之妻·黄月英，亦精通六韬、三略。" />
+    <type value="5" />
+    <value value="18" />
+    <stat 统率="8" />
+    <model value="item_604" />
+  </item>
+  <item id="605">
+    <name value="吴子" />
+    <name_read value="统率 +6" />
+    <history value="战国时代（公元前４０３年～公元前２２１年），楚之宰相·吴起所著之兵法书。现仅存图国、应变、料敌、治兵、论将、励士６篇。三国时代，马超军之韩遂，于得知曹操军之渭水渡河之事后，主张「兵渡河中必击之」。此言与料敌篇之「渡水至中必击之」相似。" />
+    <type value="5" />
+    <value value="15" />
+    <stat 统率="6" />
+    <model value="item_605" />
+  </item>
+  <item id="606">
+    <name value="尉缭子" />
+    <name_read value="统率 +5" />
+    <history value="收录秦之军事官·尉缭之论说之兵法书。书中亦可见『孙子』、『吴子』之内容，故亦传有此书为后世伪述之说。汉三杰其中一人，韩信将本书·天官篇之「背水布阵成绝地」之论点逆向应用，布下背水之阵击破赵之大军。" />
+    <type value="5" />
+    <value value="15" />
+    <stat 统率="5" />
+    <model value="item_606" />
+  </item>
+  <item id="607">
+    <name value="战国策" />
+    <name_read value="政治 +3" />
+    <history value="战国时代（公元前４０３年～公元前２２１年）记载以绕舌辩才，四处游说之士言行之史书。推测编者为西汉（公元前２０６年～公元８年）之刘向。记载着苏秦、张仪等人之实际功绩，并自本书衍生出「远交近攻」、「画蛇添足」等成语。推测战国时代一辞之语源出自本书。" />
+    <type value="5" />
+    <value value="15" />
+    <stat 政治="3" />
+    <model value="item_607" />
+  </item>
+  <item id="608">
+    <name value="司马法" />
+    <name_read value="统率 +7" />
+    <history value="春秋时代（公元前７７０年～公元前４０３年），齐之名将·司马穰苴所编纂之兵法书。正史上，曹操引用本书中「将军负绥（撤退之意）之责应处死罪」一言。下达将军不仅限于因功论赏，败战亦将惩罪之告示。" />
+    <type value="5" />
+    <value value="12" />
+    <stat 统率="7" />
+    <model value="item_608" />
+  </item>
+  <item id="609">
+    <name value="墨子" />
+    <name_read value="统率 +4" />
+    <history value="活跃于战国时代（公元前４０３年～公元前２２１年）之墨子之着书。以「兼爱交利」（博爱无类）为主旨、批判孔子、倡导和平主义。其外，墨子亦为优秀之兵法家，其着书中亦记载城池设计及守城之法。后世之人将此法予以发扬，确立了守城战法。" />
+    <type value="5" />
+    <value value="12" />
+    <stat 统率="4" />
+    <model value="item_609" />
+  </item>
+  <item id="610">
+    <name value="太平要术" />
+    <name_read value="鬼门 智力 +2" />
+    <history value="南华老仙授予张角之书。全３卷。记载呼风唤雨，治愈病痛之方法。熟读本书之张角，故而习得太平要术。被誉称为以神仙之力拯救世人之大贤良师。正史上以『太平清领书』之名登场。推测为道教最古之教典『太平经』之原本。" />
+    <type value="5" />
+    <value value="20" />
+    <skill_id value="71" />
+    <stat 智力="2" />
+    <model value="item_610" />
+  </item>
+  <item id="611">
+    <name value="论语集解" />
+    <name_read value="智力 +4" />
+    <history value="何晏所着之书。《晋书　郑冲传》亦曰：“冲与孙邕、曹义、荀顗、何晏共集诸家训注之善者，记其姓名，因从其义，有不安者辄改易之，名曰《论语集解》。成，奏之魏朝，于今传焉。”" />
+    <type value="5" />
+    <value value="15" />
+    <stat 智力="4" />
+    <model value="item_611" />
+  </item>
+  <item id="612">
+    <name value="典论" />
+    <name_read value="智力 +4" />
+    <history value="《典论》是最早的文艺理论批评专着。三国时代曹丕所着，写于曹丕做魏太子时期，共有22篇。是一部有关政治、文化的论着。" />
+    <type value="5" />
+    <value value="15" />
+    <stat 智力="4" />
+    <model value="item_612" />
+  </item>
+  <item id="613">
+    <name value="博弈论" />
+    <name_read value="智力 +3" />
+    <history value="韦昭为当时着名学者。少好学能文。早年曾任丞相掾、西安令、尚书郎、太子中庶子、黄门侍郎、太史令等职。尝承令作《博弈论》" />
+    <type value="5" />
+    <value value="15" />
+    <stat 智力="3" />
+    <model value="item_613" />
+  </item>
+  <item id="614">
+    <name value="时要论" />
+    <name_read value="智力 +3" />
+    <history value="王基约四十四岁，为诸葛诞论孙权军动向；作《时要论》。按事载《魏志王基传》卷二十七，论孙权云“今陆逊等已死”，《吴志吴主传》卷四十七谓“（赤乌）八年春二月，丞相陆逊卒”，疑所论在此年。 " />
+    <type value="5" />
+    <value value="15" />
+    <stat 智力="3" />
+    <model value="item_614" />
+  </item>
+  <item id="615">
+    <name value="治论" />
+    <name_read value="智力 +2" />
+    <history value="论文，王昶所着。指摘魏国的法律制度过严，必须加以改正。" />
+    <type value="5" />
+    <value value="15" />
+    <stat 智力="2" />
+    <model value="item_615" />
+  </item>
+  <item id="616">
+    <name value="辩道论" />
+    <name_read value="智力 +2" />
+    <history value="《辩道论》为曹植的作品，作品中以优美的文笔探讨了神仙之道，表达了对修道的不认同，并作出了大量例证。" />
+    <type value="5" />
+    <value value="15" />
+    <stat 智力="2" />
+    <model value="item_616" />
+  </item>
+  <item id="617">
+    <name value="乾象历注" />
+    <name_read value="智力 +1" />
+    <history value="论文，阙泽为了统整历和季节所着，后来孙权将之作为吴国的历法。" />
+    <type value="5" />
+    <value value="10" />
+    <stat 智力="1" />
+    <model value="item_617" />
+  </item>
+  <item id="618">
+    <name value="孝经传" />
+    <name_read value="智力 +1" />
+    <history value="饱读《诗经》《书经》《三礼》的严畯所写的论文。" />
+    <type value="5" />
+    <value value="10" />
+    <stat 智力="1" />
+    <model value="item_618" />
+  </item>
+  <item id="619">
+    <name value="仇国论" />
+    <name_read value="智力 +1" />
+    <history value="谯周所着，于刘禅在位时，阐述战争的利害。" />
+    <type value="5" />
+    <value value="10" />
+    <stat 智力="1" />
+    <model value="item_619" />
+  </item>
+  <item id="620">
+    <name value="西蜀地形图" />
+    <name_read value="统率 +1" />
+    <history value="相传为东汉末年文人张松所绘。很有才干，言语有若铜钟，可过目不忘。后刘备来攻益州牧刘璋，为报刘备优待，将其所绘的《西蜀地形图》暗献给刘备，使得刘备在益州节节取胜，逼的刘璋走向灭亡。相传刘备死后，《西蜀地形图》隐没于蜀国广汉。" />
+    <type value="5" />
+    <value value="20" />
+    <stat 统率="1" />
+    <model value="item_620" />
+  </item>
+  <item id="621">
+    <name value="平蛮指掌图" />
+    <name_read value="统率 +1" />
+    <history value="据三国演义记载，蜀汉南方叛乱之前，吕凯预料到此地将会发生叛乱，事先绘制了此地区地形图，后在诸葛亮南伐孟获的时候，吕凯向诸葛亮献上此地图。地图包含今贵州、云南等地。" />
+    <type value="5" />
+    <value value="20" />
+    <stat 统率="1" />
+    <model value="item_621" />
+  </item>
+  <item id="622">
+    <name value="孙膑兵法" />
+    <name_read value="统率 +3" />
+    <history value="战国时期的齐国兵法家孙膑所著的兵书。孙膑作为孙武的后代，广为人知。" />
+    <type value="5" />
+    <value value="15" />
+    <stat 统率="3" />
+    <model value="item_622" />
+  </item>
+  <item id="623">
+    <name value="魏公子兵法" />
+    <name_read value="统率 +2" />
+    <history value="战国四公子之一信陵君所编纂。整合诸侯进献的兵书而编成。" />
+    <type value="5" />
+    <value value="10" />
+    <stat 统率="2" />
+    <model value="item_623" />
+  </item>
+  <item id="624">
+    <name value="韩非子" />
+    <name_read value="政治 +10" />
+    <history value="战国时期的思想家韩非所著。包含《孤愤》、《五蠹》等二十卷，共五十五篇。" />
+    <type value="5" />
+    <value value="30" />
+    <stat 政治="10" />
+    <model value="item_624" />
+  </item>
+  <item id="625">
+    <name value="管子" />
+    <name_read value="政治 +7" />
+    <history value="春秋时期齐国宰相管仲所编纂的言行录。因名言“仓廪实而知礼节，衣食足而知荣辱”出名。" />
+    <type value="5" />
+    <value value="25" />
+    <stat 政治="7" />
+    <model value="item_625" />
+  </item>
+  <item id="626">
+    <name value="商君书" />
+    <name_read value="政治 +7" />
+    <history value="据说是战国时期的秦国宰相商鞅所著的书籍。主张推行严格的法治，广为人知。" />
+    <type value="5" />
+    <value value="25" />
+    <stat 政治="7" />
+    <model value="item_626" />
+  </item>
+  <item id="627">
+    <name value="晏子春秋" />
+    <name_read value="政治 +5" />
+    <history value="据说是春秋时期的齐国宰相晏婴所著的书籍。" />
+    <type value="5" />
+    <value value="20" />
+    <stat 政治="5" />
+    <model value="item_627" />
+  </item>
+  <item id="628">
+    <name value="周书阴符" />
+    <name_read value="政治 +2" />
+    <history value="讲述太公望的谋略的书籍。战国时期的纵横家苏秦曾进行过研究。" />
+    <type value="5" />
+    <value value="10" />
+    <stat 政治="2" />
+    <model value="item_628" />
+  </item>
+  <item id="629">
+    <name value="四民月令" />
+    <name_read value="政治 +2" />
+    <history value="讲述汉代节气与农事的书籍。由东汉崔寔编纂而成。" />
+    <type value="5" />
+    <value value="10" />
+    <stat 政治="2" />
+    <model value="item_629" />
+  </item>
+  <item id="630">
+    <name value="盐铁论" />
+    <name_read value="政治 +1" />
+    <history value="围绕盐铁官卖的利弊等争论财政政策的记录。共十卷六十篇，由西汉恒宽编纂而成。" />
+    <type value="5" />
+    <value value="5" />
+    <stat 政治="1" />
+    <model value="item_630" />
+  </item>
+  <item id="631">
+    <name value="春秋左氏传" />
+    <name_read value="政治 +5" />
+    <history value="史书。孔子弟子左丘明对五经之一的《春秋》进行了解读。" />
+    <type value="5" />
+    <value value="20" />
+    <stat 政治="5" />
+    <model value="item_631" />
+  </item>
+  <item id="632">
+    <name value="史记" />
+    <name_read value="政治 +5" />
+    <history value="史书，西汉司马迁所著。讲述了从黄帝至汉武帝时期的历史。" />
+    <type value="5" />
+    <value value="20" />
+    <stat 政治="5" />
+    <model value="item_632" />
+  </item>
+  <item id="633">
+    <name value="汉书" />
+    <name_read value="政治 +3" />
+    <history value="史书。作者是东汉班固。记录了西汉的正史，共有百卷。" />
+    <type value="5" />
+    <value value="15" />
+    <stat 政治="3" />
+    <model value="item_633" />
+  </item>
+  <item id="634">
+    <name value="吕氏春秋" />
+    <name_read value="政治 +2" />
+    <history value="战国时期的秦国宰相吕不韦编纂的百科全书。“一字千金”，广为人知。" />
+    <type value="5" />
+    <value value="10" />
+    <stat 政治="2" />
+    <model value="item_634" />
+  </item>
+  <item id="635">
+    <name value="吴越春秋" />
+    <name_read value="政治 +2" />
+    <history value="史书。东汉赵晔编纂。记录了吴越的兴衰。" />
+    <type value="5" />
+    <value value="10" />
+    <stat 政治="2" />
+    <model value="item_635" />
+  </item>
+  <item id="636">
+    <name value="列女传" />
+    <name_read value="政治 +1" />
+    <history value="西汉刘向编纂。总结历史上著名女性传记的书籍。" />
+    <type value="5" />
+    <value value="5" />
+    <stat 政治="1" />
+    <model value="item_636" />
+  </item>
+  <item id="637">
+    <name value="淮南子" />
+    <name_read value="政治 +1" />
+    <history value="西汉淮南王刘安命人编纂的书籍。涉及古今的地理、历史与思想。" />
+    <type value="5" />
+    <value value="5" />
+    <stat 政治="1" />
+    <model value="item_637" />
+  </item>
+  <item id="638">
+    <name value="老子" />
+    <name_read value="智力 +10" />
+    <history value="道教经典。相传是道家始祖老子的著作。" />
+    <type value="5" />
+    <value value="30" />
+    <stat 智力="10" />
+    <model value="item_638" />
+  </item>
+  <item id="639">
+    <name value="庄子" />
+    <name_read value="智力 +5" />
+    <history value="记录道家的庄子的学说与言行的书籍。别称南华真经。" />
+    <type value="5" />
+    <value value="20" />
+    <stat 智力="5" />
+    <model value="item_639" />
+  </item>
+  <item id="640">
+    <name value="论语" />
+    <name_read value="智力 +5" />
+    <history value="经书。儒教创始人孔子的言行录。与孟子、大学、中庸并称四书。" />
+    <type value="5" />
+    <value value="20" />
+    <stat 智力="5" />
+    <model value="item_640" />
+  </item>
+  <item id="641">
+    <name value="诗经" />
+    <name_read value="智力 +5" />
+    <history value="经书。收录了古代诗歌的文学作品集，编者不详。属于五经之一。" />
+    <type value="5" />
+    <value value="20" />
+    <stat 智力="5" />
+    <model value="item_641" />
+  </item>
+  <item id="642">
+    <name value="书经" />
+    <name_read value="智力 +3" />
+    <history value="经书。以周朝的记录为中心，收录传说与史实的书籍。属于五经之一。" />
+    <type value="5" />
+    <value value="15" />
+    <stat 智力="3" />
+    <model value="item_642" />
+  </item>
+  <item id="643">
+    <name value="易经" />
+    <name_read value="智力 +3" />
+    <history value="经书。记录周朝占卜的书籍。属于五经之一。" />
+    <type value="5" />
+    <value value="15" />
+    <stat 智力="3" />
+    <model value="item_643" />
+  </item>
+  <item id="644">
+    <name value="礼记" />
+    <name_read value="智力 +3" />
+    <history value="经书。收录有关秦汉两朝礼仪记录的书籍。属于五经之一。" />
+    <type value="5" />
+    <value value="15" />
+    <stat 智力="3" />
+    <model value="item_644" />
+  </item>
+  <item id="645">
+    <name value="青囊书" />
+    <name_read value="医者" />
+    <history value="华佗记录自身医术的医书。由于装在青袋中，因此叫做青囊书。" />
+    <type value="5" />
+    <value value="30" />
+    <skill_id value="161" />
+    <stat />
+    <model value="item_645" />
+  </item>
+  <item id="646">
+    <name value="太平清领道" />
+    <name_read value="医者" />
+    <history value="记录治病方法的神书。于吉仙人在曲阳泉边获得此书。" />
+    <type value="5" />
+    <value value="30" />
+    <skill_id value="161" />
+    <stat />
+    <model value="item_646" />
+  </item>
+  <item id="647">
+    <name value="伤寒杂病论" />
+    <name_read value="医者" />
+    <history value="记录热病治疗方法的医书。据说是汉方医学的圣典。共十卷。" />
+    <type value="5" />
+    <value value="30" />
+    <skill_id value="161" />
+    <stat />
+    <model value="item_647" />
+  </item>
+  <item id="648">
+    <name value="遁甲天书" />
+    <name_read value="" />
+    <history value="据说是方士左慈在峨眉山石壁上得到的仙书。分为天、地、人三卷。" />
+    <type value="5" />
+    <value value="30" />
+    <stat />
+    <model value="item_648" />
+  </item>
+  <item id="649">
+    <name value="山海经" />
+    <name_read value="" />
+    <history value="神秘的书籍。除了山川草木，还描绘了生活在山海中的神明、妖怪与幻兽等。" />
+    <type value="5" />
+    <value value="25" />
+    <stat />
+    <model value="item_649" />
+  </item>
+  <item id="650">
+    <name value="济河论" />
+    <name_read value="屯田" />
+    <history value="邓艾曾于正始年间在淮南地区考察地形并著此论，主要阐述了在魏国东南的两淮地区实行军屯的必要性和兴修水利漕运的方针。将曹操始建于许昌地区的屯田大区转移至三国后期战事多发的魏吴边境，是魏国后期乃至西晋前期江淮地区屯田的指导思想。" />
+    <type value="5" />
+    <value value="12" />
+    <skill_id value="78" />
+    <stat />
+    <model value="item_650" />
+  </item>
+  <item id="651">
+    <name value="八阵总述" />
+    <name_read value="八卦" />
+    <history value="西晋的兵器革新家马隆依据诸葛亮八阵图所著之兵书。马隆深得诸葛亮八阵图之战法，与秃发树机能作战时，曾依托八阵图制偏箱车，此车阵依托地形灵活多变，马隆最终也凭此阵法大破秃发树机能，平定凉州。" />
+    <type value="5" />
+    <value value="15" />
+    <skill_id value="100" />
+    <stat />
+    <model value="item_651" />
+  </item>
+  <item id="652">
+    <name value="摩奴法论" />
+    <name_read value="政治 +10" />
+    <history value="天竺国的名品。阐述古印度传统社会规范的圣典。之后成为诸法典的基础。" />
+    <type value="5" />
+    <value value="30" />
+    <stat 政治="10" />
+    <model value="item_652" />
+  </item>
+  <item id="653">
+    <name value="佛典" />
+    <name_read value="智力 +10" />
+    <history value="贵霜国的名品。佛教典籍。传说在迦腻色伽王的援助下，佛典完成了第四次结集。" />
+    <type value="5" />
+    <value value="30" />
+    <stat 智力="10" />
+    <model value="item_653" />
+  </item>
+  <item id="654">
+    <name value="战术论" />
+    <name_read value="统率 +10" />
+    <history value="大秦国的名品。罗马帝国时期的政治家、历史学家阿利安编著的战术论书籍。" />
+    <type value="5" />
+    <value value="30" />
+    <stat 统率="10" />
+    <model value="item_654" />
+  </item>
+  <item id="655">
+    <name value="素问" />
+    <name_read value="" />
+    <history value="《素问》，医经著作，9卷，81篇。与《黄帝内经灵枢》(即《灵枢经》)为姊妹篇，合之而为《黄帝内经》。具有比较完整之理论体系，内容广博而深奥，为中医理论之渊薮。举凡养生气功之理论。" />
+    <type value="5" />
+    <value value="30" />
+    <stat />
+    <model value="item_655" />
+  </item>
+  <item id="656">
+    <name value="灵枢" />
+    <name_read value="" />
+    <history value="《灵枢经》，即《黄帝内经·灵枢》，简称《灵枢》，是一部中医理论著作。《素问》与《灵枢》同为《黄帝内经》之组成部分。《黄帝内经》则是现存最早最重要的一部医学著作，是中医学理论体系形成和奠基之作。论述了脏腑、经络、病因、病机、病证、诊法等内容。" />
+    <type value="5" />
+    <value value="30" />
+    <stat />
+    <model value="item_656" />
+  </item>
+  <item id="657">
+    <name value="神农本草经" />
+    <name_read value="" />
+    <history value="《神农本草经》又称《本草经》或《本经》，托名“神农”所作，实成书于汉代，是中医四大经典著作之一，是现存最早的中药学著作。《神农本草经》全书分三卷，载药365种，以三品分类法，分上、中、下三品，文字简练古朴，成为中药理论精髓。" />
+    <type value="5" />
+    <value value="30" />
+    <stat />
+    <model value="item_657" />
+  </item>
+  <item id="658">
+    <name value="荀子" />
+    <name_read value="" />
+    <history value="《荀子》是战国时期荀子和弟子们整理或记录他人言行的哲学著作。《荀子》全书一共32篇，其观点与荀子的一贯主张是一致的。在前27篇中，也有几篇，如《议兵》《大略》等可能是他的学生整理而成的。" />
+    <type value="5" />
+    <value value="10" />
+    <stat />
+    <model value="item_658" />
+  </item>
+  <item id="659">
+    <name value="鬼谷子" />
+    <name_read value="论客" />
+    <history value="《鬼谷子》，又名《捭阖策》。是战国权谋大师“谋圣鬼谷子”王诩重要著作。该书侧重于权谋策略及言谈辩论技巧。《鬼谷子》共有十四篇，其中第十三、十四篇（转丸、胠乱）失传。" />
+    <type value="5" />
+    <value value="15" />
+    <skill_id value="86" />
+    <stat />
+    <model value="item_659" />
+  </item>
+  <item id="660">
+    <name value="冲虚经" />
+    <name_read value="" />
+    <history value="《冲虚经》属于早期黄老道家的一部经典著作。为列子及其学派所撰。其思想主旨接近老庄，追求了一种冲虚自然的境界。在《冲虚经》的种种名言及寓言故事里，都体现了道家对精神自由的心驰神往。" />
+    <type value="5" />
+    <value value="15" />
+    <stat />
+    <model value="item_660" />
+  </item>
+  <item id="661">
+    <name value="枪阵广记" />
+    <name_read value="" />
+    <history value="特殊：可以大幅延长枪兵战法【螺旋突刺】的控制期间。" />
+    <type value="5" />
+    <value value="35" />
+    <stat />
+    <model value="item_661" />
+  </item>
+  <item id="662">
+    <name value="长戟录" />
+    <name_read value="" />
+    <history value="特殊：可以使戟兵战法【熊手】变为二段效果。" />
+    <type value="5" />
+    <value value="35" />
+    <stat />
+    <model value="item_662" />
+  </item>
+  <item id="663">
+    <name value="墨家机关术" />
+    <name_read value="" />
+    <history value="特殊：研究「投石」科技后使兵器战法【投石】获得霹雳效果，研究“霹雳”科技后提升战法威力。" />
+    <type value="5" />
+    <value value="40" />
+    <stat />
+    <model value="item_663" />
+  </item>
+  <item id="664">
+    <name value="鲁公秘录" />
+    <name_read value="" />
+    <history value="特殊：使兵器战法【破碎】战法变为二段效果，扩大兵器战法【放射】的火烧范围。" />
+    <type value="5" />
+    <value value="40" />
+    <stat />
+    <model value="item_664" />
+  </item>
+  <item id="665">
+    <name value="李将军射法" />
+    <name_read value="" />
+    <history value="特殊：可以使弩兵战法【乱射】附带火焰效果。" />
+    <type value="5" />
+    <value value="35" />
+    <stat />
+    <model value="item_665" />
+  </item>
+  <item id="666">
+    <name value="车悬战法" />
+    <name_read value="" />
+    <history value="特殊：可以使骑兵战法【突破】变为二段效果。" />
+    <type value="5" />
+    <value value="35" />
+    <stat />
+    <model value="item_666" />
+  </item>
+  <item id="667">
+    <name value="备用书籍" />
+    <name_read value="" />
+    <history value="测试" />
+    <type value="5" />
+    <value value="0" />
+    <stat />
+    <model value="item_667" />
+  </item>
+  <item id="699">
+    <name value="备用书籍" />
+    <name_read value="" />
+    <history value="" />
+    <type value="5" />
+    <value value="0" />
+    <stat />
+    <model value="item_699" />
+  </item>
+  <item id="700">
+    <name value="大克鼎" />
+    <name_read value="" />
+    <history value="克在周孝王时期铸造的鼎。" />
+    <type value="9" />
+    <value value="15" />
+    <stat />
+    <model value="item_700" />
+  </item>
+  <item id="701">
+    <name value="毛公鼎" />
+    <name_read value="" />
+    <history value="刻有铭文的鼎，记录了周王将政事托付给毛公一事。金文共四百九十七字。" />
+    <type value="9" />
+    <value value="15" />
+    <stat />
+    <model value="item_701" />
+  </item>
+  <item id="702">
+    <name value="大盂鼎" />
+    <name_read value="" />
+    <history value="周康王赐予功臣盂的鼎。刻有二百九十一个金文。" />
+    <type value="9" />
+    <value value="15" />
+    <stat />
+    <model value="item_702" />
+  </item>
+  <item id="703">
+    <name value="饕餮纹鼎" />
+    <name_read value="" />
+    <history value="商代铸造的鼎。据说饕餮为“四凶”之一，是指卑鄙、贪婪与凶恶的妖魔。" />
+    <type value="9" />
+    <value value="10" />
+    <stat />
+    <model value="item_703" />
+  </item>
+  <item id="704">
+    <name value="涂漆鼎" />
+    <name_read value="" />
+    <history value="涂漆的木制鼎。黑底上描绘着朱红与银色的祥云图案。" />
+    <type value="9" />
+    <value value="5" />
+    <stat />
+    <model value="item_704" />
+  </item>
+  <item id="705">
+    <name value="鎏金博山炉" />
+    <name_read value="" />
+    <history value="青铜镀金博山炉。用金线描绘出精致的装饰。" />
+    <type value="9" />
+    <value value="20" />
+    <stat />
+    <model value="item_705" />
+  </item>
+  <item id="706">
+    <name value="加彩博山炉" />
+    <name_read value="" />
+    <history value="用陶器制成的博山炉。作为随葬品置于死者墓中。" />
+    <type value="9" />
+    <value value="10" />
+    <stat />
+    <model value="item_706" />
+  </item>
+  <item id="707">
+    <name value="青铜博山炉" />
+    <name_read value="" />
+    <history value="青铜制博山炉。在日常生活中广为使用。" />
+    <type value="9" />
+    <value value="5" />
+    <stat />
+    <model value="item_707" />
+  </item>
+  <item id="708">
+    <name value="白羽扇" />
+    <name_read value="" />
+    <history value="用白羽毛制成的扇。深得诸葛亮喜爱。" />
+    <type value="9" />
+    <value value="20" />
+    <stat />
+    <model value="item_708" />
+  </item>
+  <item id="709">
+    <name value="羽扇" />
+    <name_read value="" />
+    <history value="用羽毛制成的扇。" />
+    <type value="9" />
+    <value value="5" />
+    <stat />
+    <model value="item_709" />
+  </item>
+  <item id="710">
+    <name value="神兽砚" />
+    <name_read value="" />
+    <history value="镀金的青铜砚。其上镶有宝石。" />
+    <type value="9" />
+    <value value="5" />
+    <stat />
+    <model value="item_710" />
+  </item>
+  <item id="711">
+    <name value="长信宫灯" />
+    <name_read value="" />
+    <history value="镀金的青铜烛台。仿照下跪的宫女而制。" />
+    <type value="9" />
+    <value value="5" />
+    <stat />
+    <model value="item_711" />
+  </item>
+  <item id="712">
+    <name value="牛灯" />
+    <name_read value="" />
+    <history value="仿照牛制成的青铜烛台。" />
+    <type value="9" />
+    <value value="5" />
+    <stat />
+    <model value="item_712" />
+  </item>
+  <item id="713">
+    <name value="青釉谷仓罐" />
+    <name_read value="" />
+    <history value="杭州湾沿岸地区烧制的青瓷。装饰有雕塑。" />
+    <type value="9" />
+    <value value="5" />
+    <stat />
+    <model value="item_713" />
+  </item>
+  <item id="714">
+    <name value="备用珍品" />
+    <name_read value="" />
+    <history value="测试" />
+    <type value="9" />
+    <value value="5" />
+    <stat />
+    <model value="item_714" />
+  </item>
+</pk>

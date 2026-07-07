@@ -1,0 +1,1788 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<pk>
+
+	<person_model id="Wangshuang">
+		<skeleton>
+			<id value="0"/>
+		</skeleton>
+		<cap>
+		</cap>
+		<face>
+		</face>
+		<body>
+		</body>
+		<cloak>
+		</cloak>
+		<hand>
+		</hand>
+		<leg>
+		</leg>
+		<lweapon><!-- 只有弓是左手 --> 
+		</lweapon>
+		<rweapon>
+			<id value="2"/>
+			<texture value="mediaEX/Wuqi/Dadu.bmp"/>		
+		</rweapon>
+		<etc>
+		</etc>
+		<horse>
+		</horse>
+	</person_model>
+	
+
+	<person_model id="Guojia">
+		<skeleton>
+		</skeleton>
+		<cap>
+		    <id value="83"/>
+		</cap>
+		<face>
+			<id value="83"/>
+			<texture value="mediaEX/Zaoxing/Guojia/2601.png"/>
+		</face>
+		<body>
+			<id value="01"/>
+			<texture value="mediaEX/Zaoxing/Guojia/2600.png"/>
+		</body>
+		<cloak>
+		</cloak>
+		<hand>
+		    <id value="89"/>
+		</hand>
+		<leg>
+		    <id value="89"/>
+		</leg>
+		<lweapon><!-- 只有弓是左手 --> 
+		</lweapon>
+		<rweapon>	
+		</rweapon>
+		<etc>
+		</etc>
+		<horse>
+		</horse>
+	</person_model>
+	
+	<person_model id="Xiahouyuan">
+		<skeleton>
+		</skeleton>
+		<cap>
+			<id value="18"/>
+			<texture value="mediaEX/Zaoxing/Xiahouyuan/Toukui.png"/>
+		</cap>
+		<face>
+			<id value="18"/>
+			<texture value="mediaEX/Zaoxing/Xiahouyuan/Liandan.png"/>		
+		</face>
+		<body>
+			<id value="84"/>
+			<texture value="mediaEX/Zaoxing/Xiahouyuan/Shangshen.png"/>			
+		</body>
+		<cloak>
+		</cloak>
+		<hand>
+			<id value="84"/>
+			<texture value="mediaEX/Zaoxing/Xiahouyuan/Gebo.png"/>			
+		</hand>
+		<leg>
+			<id value="85"/>		
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>
+			<id value="2"/>
+			<texture value="mediaEX/Wuqi/Dadu.bmp"/>		
+		</rweapon>
+		<etc>
+			<id value="84"/>		
+		</etc>
+		<horse>
+		</horse>
+	</person_model>	
+	
+	<person_model id="xuchu">
+		<skeleton>
+		    <id value="2"/>
+		</skeleton>
+		<cap>			
+			<id value="10"/>
+			<texture value="mediaEX/Zaoxing/Xuchu/2700.png"/>
+		</cap>
+		<face>
+			<id value="10"/>
+			<texture value="mediaEX/Zaoxing/Xuchu/2701.png"/>
+		</face>
+		<body>		
+		</body>
+		<cloak>
+		</cloak>
+		<hand>		
+		</hand>
+		<leg>	
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>
+			<id value="2"/>
+			<texture value="mediaEX/Wuqi/Dadu.bmp"/>		
+		</rweapon>
+		<etc>	
+		</etc>
+		<horse>
+		</horse>
+	</person_model>
+	
+	<person_model id="Dianwei">
+		<skeleton>
+		    <id value="2"/>
+		</skeleton>
+		<cap>			
+			<id value="30"/>
+			<texture value="mediaEX/Zaoxing/Dianwei/2801.png"/>
+		</cap>
+		<face>
+			<id value="10"/>
+			<texture value="mediaEX/Zaoxing/Dianwei/2800.png"/>
+		</face>
+		<body>		
+		</body>
+		<cloak>
+		    <id value="04"/>
+			<texture value="mediaEX/Zaoxing/Dianwei/2802.png"/>
+		</cloak>
+		<hand>		
+		</hand>
+		<leg>	
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>
+			<id value="2"/>
+			<texture value="mediaEX/Wuqi/Dadu.bmp"/>		
+		</rweapon>
+		<etc>	
+		</etc>
+		<horse>
+		</horse>
+	</person_model>		
+
+	<person_model id="Zhonghui">
+		<skeleton>
+			<id value="0"/>
+		</skeleton>
+		<cap>
+			<id value="5"/>
+			<texture value="mediaEX/Zaoxing/Zhonghui/1521.bmp"/>
+		</cap>
+		<face>
+			<id value="92"/>
+			<texture value="mediaEX/Zaoxing/Zhonghui/1522.bmp"/>		
+		</face>
+		<body>
+			<id value="85"/>
+			<texture value="mediaEX/Zaoxing/Zhonghui/1523.bmp"/>			
+		</body>
+		<cloak>
+			<id value="76"/>
+			<texture value="mediaEX/Zaoxing/Zhonghui/1524.bmp"/>				
+		</cloak>
+		<hand>
+			<id value="4"/>
+			<texture value="mediaEX/Zaoxing/Zhonghui/1525.bmp"/>			
+		</hand>
+		<leg>
+			<id value="83"/>
+			<texture value="mediaEX/Zaoxing/Zhonghui/1526.bmp"/>				
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>	
+		</rweapon>
+		<etc>
+			<id value="0"/>		
+		</etc>
+		<horse>
+		</horse>
+	</person_model>	
+
+	<person_model id="zhenshi">
+		<skeleton>
+			<id value="0"/>
+		</skeleton>
+		<cap>
+			<id value="86"/>
+			<texture value="mediaEX/Zaoxing/Zhenshi/1751.png"/>
+		</cap>
+		<face>
+			<id value="86"/>
+		</face>
+		<body>
+			<id value="86"/>
+			<texture value="mediaEX/Zaoxing/Zhenshi/1752.png"/>			
+		</body>
+		<cloak>
+			<id value="86"/>			
+		</cloak>
+		<hand>
+			<id value="86"/>
+			<texture value="mediaEX/Zaoxing/Zhenshi/1753.png"/>			
+		</hand>
+		<leg>
+			<id value="86"/>
+			<texture value="mediaEX/Zaoxing/Zhenshi/1754.png"/>				
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>	
+		</rweapon>
+		<etc>
+			<id value="0"/>		
+		</etc>
+		<horse>
+		</horse>
+	</person_model>	
+	
+	<person_model id="Caohong">
+		<skeleton>
+		</skeleton>
+		<cap>
+		</cap>
+		<face>	
+		</face>
+		<body>		
+		</body>
+		<cloak>
+		</cloak>
+		<hand>		
+		</hand>
+		<leg>	
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>
+			<id value="2"/>
+			<texture value="mediaEX/Wuqi/Dadu.bmp"/>		
+		</rweapon>
+		<etc>	
+		</etc>
+		<horse>
+		</horse>
+	</person_model>		
+
+	<person_model id="Caozhang">
+		<skeleton>
+			<id value="0"/>
+		</skeleton>
+		<cap>
+			<id value="26"/>
+			<texture value="mediaEX/Zaoxing/Caozhang/1581.bmp"/>
+		</cap>
+		<face>
+			<id value="8"/>
+			<texture value="mediaEX/Zaoxing/Caozhang/1582.bmp"/>			
+		</face>
+		<body>
+			<id value="85"/>
+			<texture value="mediaEX/Zaoxing/Caozhang/1583.bmp"/>		
+		</body>
+		<cloak>
+			<id value="121"/>
+			<texture value="mediaEX/Zaoxing/Caozhang/1584.bmp"/>			
+		</cloak>
+		<hand>
+			<id value="4"/>
+			<texture value="mediaEX/Zaoxing/Caozhang/1585.bmp"/>	
+		</hand>
+		<leg>
+			<id value="71"/>
+			<texture value="mediaEX/Zaoxing/Caozhang/1586.bmp"/>			
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>	
+		</rweapon>
+		<etc>
+			<id value="20"/>		
+		</etc>
+		<horse>
+		</horse>
+	</person_model>		
+	
+	<person_model id="Caozhi">
+		<skeleton>
+			<id value="0"/>
+		</skeleton>
+		<cap>
+			<id value="83"/>
+			<texture value="mediaEX/Zaoxing/Caozhi/1591.bmp"/>
+		</cap>
+		<face>
+			<id value="7"/>
+			<texture value="mediaEX/Zaoxing/Caozhi/1592.bmp"/>		
+		</face>
+		<body>
+			<id value="70"/>
+			<texture value="mediaEX/Zaoxing/Caozhi/1593.bmp"/>	
+		</body>
+		<cloak>		
+		</cloak>
+		<hand>
+			<id value="88"/>
+			<texture value="mediaEX/Zaoxing/Caozhi/1594.bmp"/>
+		</hand>
+		<leg>
+			<id value="88"/>
+			<texture value="mediaEX/Zaoxing/Caozhi/1595.bmp"/>		
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>	
+		</rweapon>
+		<etc>		
+		</etc>
+		<horse>
+		</horse>
+	</person_model>	
+	
+	<person_model id="Caoren">
+		<skeleton>
+		</skeleton>
+		<cap>
+		</cap>
+		<face>	
+		</face>
+		<body>		
+		</body>
+		<cloak>
+		</cloak>
+		<hand>		
+		</hand>
+		<leg>	
+		</leg>
+		<lweapon>
+
+		</lweapon>
+		<rweapon>
+			<id value="2"/>
+			<texture value="mediaEX/Wuqi/Dadu.bmp"/>		
+		</rweapon>
+		<etc>	
+		</etc>
+		<horse>
+		</horse>
+	</person_model>		
+	
+	<person_model id="Caocao">
+		<skeleton>
+		</skeleton>
+		<cap>
+		</cap>
+		<face>	
+		</face>
+		<body>		
+		</body>
+		<cloak>
+		</cloak>
+		<hand>		
+		</hand>
+		<leg>	
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>
+			<id value="1"/>
+			<texture value="mediaEX/Wuqi/Jian.bmp"/>		
+		</rweapon>
+		<etc>	
+		</etc>
+		<horse>
+		</horse>
+	</person_model>		
+	
+	<person_model id="Caopi">
+		<skeleton>
+			<id value="0"/>
+		</skeleton>
+		<cap>
+			<id value="3"/>
+			<texture value="mediaEX/Zaoxing/Caopi/1491.bmp"/>
+		</cap>
+		<face>
+			<id value="3"/>
+			<texture value="mediaEX/Zaoxing/Caopi/1492.png"/>	
+		</face>
+		<body>
+			<id value="83"/>
+			<texture value="mediaEX/Zaoxing/Caopi/1493.png"/>
+		</body>
+		<cloak>		
+			<id value="85"/>
+			<texture value="mediaEX/Zaoxing/Caopi/1494.bmp"/>	
+		</cloak>
+		<hand>
+			<id value="85"/>
+			<texture value="mediaEX/Zaoxing/Caopi/1495.png"/>
+		</hand>
+		<leg>
+			<id value="83"/>
+			<texture value="mediaEX/Zaoxing/Caopi/1496.bmp"/>
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>	
+		</rweapon>
+		<etc>	
+			<id value="0"/>	
+		</etc>
+		<horse>
+		</horse>
+	</person_model>		
+	
+	<person_model id="Zhanghe">
+		<skeleton>
+			<id value="0"/>
+		</skeleton>
+		<cap>
+			<id value="26"/>
+			<texture value="mediaEX/Zaoxing/Zhanghe/1701.bmp"/>
+		</cap>
+		<face>
+			<id value="26"/>
+			<texture value="mediaEX/Zaoxing/Zhanghe/1702.bmp"/>
+		</face>
+		<body>
+			<id value="85"/>
+			<texture value="mediaEX/Zaoxing/Zhanghe/1703.bmp"/>
+		</body>
+		<cloak>		
+			<id value="121"/>
+			<texture value="mediaEX/Zaoxing/Zhanghe/1704.bmp"/>	
+		</cloak>
+		<hand>
+			<id value="4"/>
+			<texture value="mediaEX/Zaoxing/Zhanghe/1705.bmp"/>
+		</hand>
+		<leg>
+			<id value="83"/>
+			<texture value="mediaEX/Zaoxing/Zhanghe/1706.bmp"/>
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>	
+		</rweapon>
+		<etc>	
+		</etc>
+		<horse>
+		</horse>
+	</person_model>	
+	
+	<person_model id="Zhangliao">
+		<skeleton>
+		</skeleton>
+		<cap>
+		</cap>
+		<face>	
+		</face>
+		<body>		
+		</body>
+		<cloak>
+		</cloak>
+		<hand>		
+		</hand>
+		<leg>	
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>
+			<id value="2"/>
+			<texture value="mediaEX/Wuqi/Dadu.bmp"/>		
+		</rweapon>
+		<etc>	
+		</etc>
+		<horse>
+		</horse>
+	</person_model>		
+	
+	<person_model id="Dengai">
+		<skeleton>
+			<id value="0"/>
+		</skeleton>
+		<cap>
+			<id value="48"/>
+			<texture value="mediaEX/Zaoxing/Dengai/Toukui.png"/>
+		</cap>
+		<face>
+			<id value="71"/>
+		</face>
+		<body>
+			<id value="121"/>
+		</body>
+		<cloak>		
+			<id value="47"/>
+			<texture value="mediaEX/Zaoxing/Dengai/Pifeng.png"/>	
+		</cloak>
+		<hand>
+			<id value="121"/>
+		</hand>
+		<leg>
+			<id value="121"/>
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>	
+		</rweapon>
+		<etc>	
+		</etc>
+		<horse>
+		</horse>
+	</person_model>	
+	
+	<person_model id="Pangde">
+		<skeleton>
+			<id value="0"/>
+		</skeleton>
+		<cap>
+			<id value="26"/>
+			<texture value="mediaEX/Zaoxing/Pangde/Toukui.png"/>
+		</cap>
+		<face>
+			<id value="26"/>
+			<texture value="mediaEX/Zaoxing/Pangde/Liandan.png"/>
+		</face>
+		<body>
+			<id value="85"/>
+			<texture value="mediaEX/Zaoxing/Pangde/Shangshen.png"/>
+		</body>
+		<cloak>		
+			<id value="121"/>
+		</cloak>
+		<hand>
+			<id value="4"/>
+		</hand>
+		<leg>
+			<id value="83"/>
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>
+			<id value="2"/>
+			<texture value="mediaEX/Wuqi/Dadu.bmp"/>		
+		</rweapon>
+		<etc>	
+		</etc>
+		<horse>
+		</horse>
+	</person_model>	
+	
+	<person_model id="Guanyu">
+		<skeleton>
+		</skeleton>
+		<cap>
+		</cap>
+		<face>	
+		</face>
+		<body>		
+		</body>
+		<cloak>
+		</cloak>
+		<hand>		
+		</hand>
+		<leg>	
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>
+			<id value="2"/>
+			<texture value="mediaEX/Wuqi/Dadu.bmp"/>		
+		</rweapon>
+		<etc>	
+		</etc>
+		<horse>
+		</horse>
+	</person_model>	
+	
+	<person_model id="Guanxing">
+		<skeleton>
+		</skeleton>
+		<cap>
+		</cap>
+		<face>	
+		</face>
+		<body>		
+		</body>
+		<cloak>
+		</cloak>
+		<hand>		
+		</hand>
+		<leg>	
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>
+			<id value="2"/>
+			<texture value="mediaEX/Wuqi/Dadu.bmp"/>		
+		</rweapon>
+		<etc>	
+		</etc>
+		<horse>
+		</horse>
+	</person_model>	
+		
+	<person_model id="Guanping">
+		<skeleton>
+			<id value="0"/>
+		</skeleton>
+		<cap>
+			<id value="11"/>
+			<texture value="mediaEX/Zaoxing/Guanping/1509.bmp"/>
+		</cap>
+		<face>
+			<id value="7"/>
+			<texture value="mediaEX/Zaoxing/Guanping/1510.bmp"/>
+		</face>
+		<body>
+			<id value="3"/>
+			<texture value="mediaEX/Zaoxing/Guanping/1511.bmp"/>
+		</body>
+		<cloak>		
+			<id value="3"/>
+			<texture value="mediaEX/Zaoxing/Guanping/1512.bmp"/>			
+		</cloak>
+		<hand>
+			<id value="85"/>
+			<texture value="mediaEX/Zaoxing/Guanping/1513.bmp"/>			
+		</hand>
+		<leg>
+			<id value="71"/>
+			<texture value="mediaEX/Zaoxing/Guanping/1514.bmp"/>			
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>
+			<id value="2"/>
+			<texture value="mediaEX/Wuqi/Dadu.bmp"/>		
+		</rweapon>
+		<etc>	
+		</etc>
+		<horse>
+		</horse>
+	</person_model>		
+		
+	<person_model id="Weiyan">
+		<skeleton>
+			<id value="0"/>
+		</skeleton>
+		<cap>
+			<id value="26"/>
+			<texture value="mediaEX/Zaoxing/Weiyan/1691.bmp"/>
+		</cap>
+		<face>
+			<id value="20"/>
+			<texture value="mediaEX/Zaoxing/Weiyan/1692.bmp"/>
+		</face>
+		<body>
+			<id value="85"/>
+			<texture value="mediaEX/Zaoxing/Weiyan/1693.bmp"/>
+		</body>
+		<cloak>		
+			<id value="76"/>
+			<texture value="mediaEX/Zaoxing/Weiyan/1694.bmp"/>			
+		</cloak>
+		<hand>
+			<id value="4"/>
+			<texture value="mediaEX/Zaoxing/Weiyan/1695.bmp"/>		
+		</hand>
+		<leg>
+			<id value="119"/>
+			<texture value="mediaEX/Zaoxing/Weiyan/1696.bmp"/>		
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>
+			<id value="2"/>
+			<texture value="mediaEX/Wuqi/Dadu.bmp"/>		
+		</rweapon>
+		<etc>	
+		</etc>
+		<horse>
+		</horse>
+	</person_model>		
+	
+	<person_model id="Yanyan">
+		<skeleton>
+		</skeleton>
+		<cap>
+		</cap>
+		<face>	
+		</face>
+		<body>		
+		</body>
+		<cloak>
+		</cloak>
+		<hand>		
+		</hand>
+		<leg>	
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>
+			<id value="2"/>
+			<texture value="mediaEX/Wuqi/Dadu.bmp"/>		
+		</rweapon>
+		<etc>	
+		</etc>
+		<horse>
+		</horse>
+	</person_model>	
+	
+	<person_model id="Huangzhong">
+		<skeleton>
+		</skeleton>
+		<cap>
+		</cap>
+		<face>	
+		</face>
+		<body>		
+		</body>
+		<cloak>
+		</cloak>
+		<hand>		
+		</hand>
+		<leg>	
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>
+			<id value="2"/>
+			<texture value="mediaEX/Wuqi/Dadu.bmp"/>		
+		</rweapon>
+		<etc>	
+		</etc>
+		<horse>
+		</horse>
+	</person_model>	
+		
+	<person_model id="Zhaoyun">
+		<skeleton>
+			<id value="0"/>
+		</skeleton>
+		<cap>
+			<id value="26"/>
+			<texture value="mediaEX/Zaoxing/Zhaoyun/1711.bmp"/>
+		</cap>
+		<face>
+			<id value="0"/>
+			<texture value="mediaEX/Zaoxing/Zhaoyun/1712.bmp"/>
+		</face>
+		<body>
+			<id value="85"/>
+			<texture value="mediaEX/Zaoxing/Zhaoyun/1713.bmp"/>
+		</body>
+		<cloak>		
+			<id value="85"/>
+			<texture value="mediaEX/Zaoxing/Zhaoyun/1714.bmp"/>		
+		</cloak>
+		<hand>
+			<id value="4"/>
+			<texture value="mediaEX/Zaoxing/Zhaoyun/1715.bmp"/>	
+		</hand>
+		<leg>
+			<id value="71"/>
+			<texture value="mediaEX/Zaoxing/Zhaoyun/1716.bmp"/>	
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>	
+		</rweapon>
+		<etc>	
+		</etc>
+		<horse>
+		</horse>
+	</person_model>		
+		
+	<person_model id="Zhaoguang">
+		<skeleton>
+			<id value="0"/>
+		</skeleton>
+		<cap>
+			<id value="26"/>
+			<texture value="mediaEX/Zaoxing/zhaoguang/1731.bmp"/>
+		</cap>
+		<face>
+			<id value="8"/>
+			<texture value="mediaEX/Zaoxing/zhaoguang/1732.bmp"/>
+		</face>
+		<body>
+			<id value="85"/>
+			<texture value="mediaEX/Zaoxing/zhaoguang/1733.bmp"/>
+		</body>
+		<cloak>		
+			<id value="76"/>
+			<texture value="mediaEX/Zaoxing/zhaoguang/1734.bmp"/>	
+		</cloak>
+		<hand>
+			<id value="4"/>
+			<texture value="mediaEX/Zaoxing/zhaoguang/1735.bmp"/>
+		</hand>
+		<leg>
+			<id value="83"/>
+			<texture value="mediaEX/Zaoxing/zhaoguang/1736.bmp"/>
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>	
+		</rweapon>
+		<etc>	
+		</etc>
+		<horse>
+		</horse>
+	</person_model>					
+		
+	<person_model id="Zhaotong">
+		<skeleton>
+			<id value="0"/>
+		</skeleton>
+		<cap>
+			<id value="26"/>
+			<texture value="mediaEX/Zaoxing/Zhaotong/1721.bmp"/>
+		</cap>
+		<face>
+			<id value="7"/>
+			<texture value="mediaEX/Zaoxing/Zhaotong/1722.bmp"/>
+		</face>
+		<body>
+			<id value="85"/>
+			<texture value="mediaEX/Zaoxing/Zhaotong/1723.bmp"/>
+		</body>
+		<cloak>		
+			<id value="85"/>
+			<texture value="mediaEX/Zaoxing/Zhaotong/1724.bmp"/>
+		</cloak>
+		<hand>
+			<id value="4"/>
+			<texture value="mediaEX/Zaoxing/Zhaotong/1725.bmp"/>
+		</hand>
+		<leg>
+			<id value="71"/>
+			<texture value="mediaEX/Zaoxing/Zhaotong/1726.bmp"/>
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>	
+		</rweapon>
+		<etc>	
+		</etc>
+		<horse>
+		</horse>
+	</person_model>		
+		
+	<person_model id="Madai">
+		<skeleton>
+			<id value="0"/>
+		</skeleton>
+		<cap>
+			<id value="4"/>
+			<texture value="mediaEX/Zaoxing/Madai/1531.bmp"/>
+		</cap>
+		<face>
+			<id value="7"/>
+			<texture value="mediaEX/Zaoxing/Madai/1532.bmp"/>
+		</face>
+		<body>
+			<id value="9"/>
+			<texture value="mediaEX/Zaoxing/Madai/1533.bmp"/>
+		</body>
+		<cloak>		
+			<id value="85"/>
+			<texture value="mediaEX/Zaoxing/Madai/1534.bmp"/>		
+		</cloak>
+		<hand>
+			<id value="85"/>
+			<texture value="mediaEX/Zaoxing/Madai/1535.bmp"/>	
+		</hand>
+		<leg>
+			<id value="71"/>
+			<texture value="mediaEX/Zaoxing/Madai/1536.bmp"/>	
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>
+			<id value="2"/>
+			<texture value="mediaEX/Wuqi/Dadu.bmp"/>		
+		</rweapon>
+		<etc>	
+			<id value="20"/>			
+		</etc>
+		<horse>
+		</horse>
+	</person_model>		
+		
+	<person_model id="Machao">
+		<skeleton>
+			<id value="0"/>
+		</skeleton>
+		<cap>
+			<id value="8"/>
+			<texture value="mediaEX/Zaoxing/Machao/1631.bmp"/>
+		</cap>
+		<face>
+			<id value="8"/>
+			<texture value="mediaEX/Zaoxing/Machao/1632.bmp"/>
+		</face>
+		<body>
+			<id value="3"/>
+			<texture value="mediaEX/Zaoxing/Machao/1633.bmp"/>
+		</body>
+		<cloak>		
+			<id value="12"/>
+			<texture value="mediaEX/Zaoxing/Machao/1634.bmp"/>		
+		</cloak>
+		<hand>
+			<id value="85"/>
+			<texture value="mediaEX/Zaoxing/Machao/1635.bmp"/>
+		</hand>
+		<leg>
+			<id value="71"/>
+			<texture value="mediaEX/Zaoxing/Machao/1636.bmp"/>
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>	
+		</rweapon>
+		<etc>			
+		</etc>
+		<horse>
+		</horse>
+	</person_model>		
+	
+	<person_model id="Liubei">
+		<skeleton>
+		</skeleton>
+		<cap>
+		    <id value="5"/>
+		</cap>
+		<face>
+		    <id value="5"/>
+		</face>
+		<body>
+			<id value="11"/>
+			<texture value="mediaEX/Zaoxing/Liubei/2501.png"/>
+		</body>
+		<cloak>
+			<id value="11"/>
+			<texture value="mediaEX/Zaoxing/Liubei/2504.png"/>
+		</cloak>
+		<hand>
+			<id value="11"/>
+			<texture value="mediaEX/Zaoxing/Liubei/2502.png"/>
+		</hand>
+		<leg>
+			<id value="11"/>
+			<texture value="mediaEX/Zaoxing/Liubei/2503.png"/>		
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>
+			<id value="1"/>
+			<texture value="mediaEX/Wuqi/Jian.bmp"/>		
+		</rweapon>
+		<etc>	
+		</etc>
+		<horse>
+		</horse>
+	</person_model>	
+	
+	<person_model id="Handang">
+		<skeleton>
+		</skeleton>
+		<cap>
+		</cap>
+		<face>	
+		</face>
+		<body>		
+		</body>
+		<cloak>
+		</cloak>
+		<hand>		
+		</hand>
+		<leg>	
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>
+			<id value="2"/>
+			<texture value="mediaEX/Wuqi/Dadu.bmp"/>		
+		</rweapon>
+		<etc>	
+		</etc>
+		<horse>
+		</horse>
+	</person_model>	
+	
+	<person_model id="Ganning">
+		<skeleton>
+		</skeleton>
+		<cap>
+		</cap>
+		<face>	
+		</face>
+		<body>		
+		</body>
+		<cloak>
+		</cloak>
+		<hand>		
+		</hand>
+		<leg>	
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>
+			<id value="2"/>
+			<texture value="mediaEX/Wuqi/Dadu.bmp"/>		
+		</rweapon>
+		<etc>	
+		</etc>
+		<horse>
+		</horse>
+	</person_model>	
+		
+	<person_model id="Huanggai">
+		<skeleton>
+			<id value="2"/>
+		</skeleton>
+		<cap>
+			<id value="30"/>
+			<texture value="mediaEX/Zaoxing/Huanggai/1515.bmp"/>
+		</cap>
+		<face>
+			<id value="10"/>
+			<texture value="mediaEX/Zaoxing/Huanggai/1516.bmp"/>
+		</face>
+		<body>
+			<id value="10"/>
+			<texture value="mediaEX/Zaoxing/Huanggai/1517.bmp"/>
+		</body>
+		<cloak>		
+			<id value="0"/>
+		</cloak>
+		<hand>
+			<id value="35"/>
+			<texture value="mediaEX/Zaoxing/Huanggai/1518.bmp"/>
+		</hand>
+		<leg>
+			<id value="10"/>
+			<texture value="mediaEX/Zaoxing/Huanggai/1519.bmp"/>
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>	
+		</rweapon>
+		<etc>			
+		</etc>
+		<horse>
+		</horse>
+	</person_model>		
+		
+	<person_model id="Sunjian">
+		<skeleton>
+		</skeleton>
+		<cap>
+			<id value="10"/>
+			<texture value="mediaEX/Zaoxing/Sunjian/Toukui.png"/>
+		</cap>
+		<face>
+			<id value="12"/>
+			<texture value="mediaEX/Zaoxing/Sunjian/Liandan.png"/>
+		</face>
+		<body>
+			<id value="75"/>
+			<texture value="mediaEX/Zaoxing/Sunjian/Shangshen.png"/>
+		</body>
+		<cloak>		
+			<id value="12"/>
+			<texture value="mediaEX/Zaoxing/Sunjian/Pifeng.png"/>
+		</cloak>
+		<hand>
+			<id value="75"/>
+			<texture value="mediaEX/Zaoxing/Sunjian/Gebo.png"/>
+		</hand>
+		<leg>
+			<id value="75"/>
+			<texture value="mediaEX/Zaoxing/Sunjian/Tui.png"/>
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>	
+		</rweapon>
+		<etc>			
+		</etc>
+		<horse>
+		</horse>
+	</person_model>		
+		
+	<person_model id="Sunce">
+		<skeleton>
+			<id value="2"/>
+		</skeleton>
+		<cap>
+			<id value="26"/>
+			<texture value="mediaEX/Zaoxing/Sunce/1681.bmp"/>
+		</cap>
+		<face>
+			<id value="8"/>
+			<texture value="mediaEX/Zaoxing/Sunce/1682.bmp"/>
+		</face>
+		<body>
+			<id value="85"/>
+			<texture value="mediaEX/Zaoxing/Sunce/1683.bmp"/>
+		</body>
+		<cloak>		
+			<id value="85"/>
+			<texture value="mediaEX/Zaoxing/Sunce/1684.bmp"/>
+		</cloak>
+		<hand>
+			<id value="84"/>
+			<texture value="mediaEX/Zaoxing/Sunce/1685.bmp"/>
+		</hand>
+		<leg>
+			<id value="71"/>
+			<texture value="mediaEX/Zaoxing/Sunce/1686.bmp"/>
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>	
+		</rweapon>
+		<etc>			
+		</etc>
+		<horse>
+		</horse>
+	</person_model>		
+	
+	<person_model id="Chenwu">
+		<skeleton>
+		</skeleton>
+		<cap>
+		</cap>
+		<face>	
+		</face>
+		<body>		
+		</body>
+		<cloak>
+		</cloak>
+		<hand>		
+		</hand>
+		<leg>	
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>
+			<id value="2"/>
+			<texture value="mediaEX/Wuqi/Dadu.bmp"/>		
+		</rweapon>
+		<etc>	
+		</etc>
+		<horse>
+		</horse>
+	</person_model>	
+	
+	<person_model id="Lingtong">
+		<skeleton>
+		</skeleton>
+		<cap>
+		</cap>
+		<face>	
+		</face>
+		<body>		
+		</body>
+		<cloak>
+		</cloak>
+		<hand>		
+		</hand>
+		<leg>	
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>
+			<id value="2"/>
+			<texture value="mediaEX/Wuqi/Dadu.bmp"/>		
+		</rweapon>
+		<etc>	
+		</etc>
+		<horse>
+		</horse>
+	</person_model>	
+		
+	<person_model id="Lvmeng">
+		<skeleton>
+			<id value="0"/>
+		</skeleton>
+		<cap>
+			<id value="26"/>
+			<texture value="mediaEX/Zaoxing/Lvmeng/1503.bmp"/>
+		</cap>
+		<face>
+			<id value="0"/>
+			<texture value="mediaEX/Zaoxing/Lvmeng/1502.bmp"/>
+		</face>
+		<body>
+			<id value="0"/>
+			<texture value="mediaEX/Zaoxing/Lvmeng/1506.bmp"/>
+		</body>
+		<cloak>		
+			<id value="18"/>
+			<texture value="mediaEX/Zaoxing/Lvmeng/1505.bmp"/>
+		</cloak>
+		<hand>
+			<id value="4"/>
+			<texture value="mediaEX/Zaoxing/Lvmeng/1507.bmp"/>
+		</hand>
+		<leg>
+			<id value="12"/>
+			<texture value="mediaEX/Zaoxing/Lvmeng/1504.bmp"/>
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>	
+		</rweapon>
+		<etc>			
+		</etc>
+		<horse>
+		</horse>
+	</person_model>		
+		
+	<person_model id="Yuanshao">
+		<skeleton>
+		</skeleton>
+		<cap>
+			<id value="18"/>
+			<texture value="mediaEX/Zaoxing/Yuanshao/Toukui.png"/>
+		</cap>
+		<face>
+			<id value="103"/>
+			<texture value="mediaEX/Zaoxing/Yuanshao/Liandan.png"/>
+		</face>
+		<body>
+			<id value="103"/>
+			<texture value="mediaEX/Zaoxing/Yuanshao/Shangshen.png"/>
+		</body>
+		<cloak>		
+			<id value="3"/>
+			<texture value="mediaEX/Zaoxing/Yuanshao/Pifeng.png"/>
+		</cloak>
+		<hand>
+			<id value="103"/>
+			<texture value="mediaEX/Zaoxing/Yuanshao/Gebo.png"/>
+		</hand>
+		<leg>
+			<id value="103"/>
+			<texture value="mediaEX/Zaoxing/Yuanshao/Tui.png"/>
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>	
+		</rweapon>
+		<etc>			
+		</etc>
+		<horse>
+		</horse>
+	</person_model>		
+	
+	<person_model id="Huaxiong">
+		<skeleton>
+		</skeleton>
+		<cap>
+		</cap>
+		<face>	
+		</face>
+		<body>		
+		</body>
+		<cloak>
+		</cloak>
+		<hand>		
+		</hand>
+		<leg>	
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>
+			<id value="2"/>
+			<texture value="mediaEX/Wuqi/Dadu.bmp"/>		
+		</rweapon>
+		<etc>	
+		</etc>
+		<horse>
+		</horse>
+	</person_model>	
+	
+	<person_model id="Guanhai">
+		<skeleton>
+		</skeleton>
+		<cap>
+		</cap>
+		<face>	
+		</face>
+		<body>		
+		</body>
+		<cloak>
+		</cloak>
+		<hand>		
+		</hand>
+		<leg>	
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>
+			<id value="2"/>
+			<texture value="mediaEX/Wuqi/Dadu.bmp"/>		
+		</rweapon>
+		<etc>	
+		</etc>
+		<horse>
+		</horse>
+	</person_model>	
+		
+	<person_model id="Yanliang">
+		<skeleton>
+		</skeleton>
+		<cap>
+			<id value="48"/>
+			<texture value="mediaEX/Zaoxing/Yanliang/Toukui.png"/>
+		</cap>
+		<face>
+			<id value="29"/>
+		</face>
+		<body>
+			<id value="29"/>
+			<texture value="mediaEX/Zaoxing/Yanliang/Shangshen.png"/>
+		</body>
+		<cloak>		
+		</cloak>
+		<hand>
+			<id value="29"/>
+			<texture value="mediaEX/Zaoxing/Yanliang/Gebo.png"/>
+		</hand>
+		<leg>
+			<id value="94"/>
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>
+			<id value="2"/>
+			<texture value="mediaEX/Wuqi/Dadu.bmp"/>	
+		</rweapon>
+		<etc>			
+		</etc>
+		<horse>
+		</horse>
+	</person_model>		
+		
+	<person_model id="Gaoshun">
+		<skeleton>
+		</skeleton>
+		<cap>
+			<id value="26"/>
+			<texture value="mediaEX/Zaoxing/Gaoshun/1612.bmp"/>
+		</cap>
+		<face>
+			<id value="85"/>
+			<texture value="mediaEX/Zaoxing/Gaoshun/1611.bmp"/>			
+		</face>
+		<body>
+			<id value="85"/>
+			<texture value="mediaEX/Zaoxing/Gaoshun/1615.bmp"/>
+		</body>
+		<cloak>	
+			<id value="76"/>
+			<texture value="mediaEX/Zaoxing/Gaoshun/1614.bmp"/>	
+		</cloak>
+		<hand>
+			<id value="4"/>
+			<texture value="mediaEX/Zaoxing/Gaoshun/1616.bmp"/>
+		</hand>
+		<leg>
+			<id value="83"/>
+			<texture value="mediaEX/Zaoxing/Gaoshun/1613.bmp"/>			
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>
+			<id value="2"/>
+			<texture value="mediaEX/Wuqi/Dadu.bmp"/>	
+		</rweapon>
+		<etc>			
+		</etc>
+		<horse>
+		</horse>
+	</person_model>		
+		
+	<person_model id="Gongsunzan">
+		<skeleton>
+			<id value="0"/>
+		</skeleton>
+		<cap>
+			<id value="26"/>
+			<texture value="mediaEX/Zaoxing/Gongsunzan/Toukui.png"/>	
+		</cap>
+		<face>
+			<id value="116"/>		
+		</face>
+		<body>
+			<id value="112"/>
+			<texture value="mediaEX/Zaoxing/Gongsunzan/Shangshen.png"/>	
+		</body>
+		<cloak>	
+			<id value="12"/>
+			<texture value="mediaEX/Zaoxing/Gongsunzan/Pifeng.png"/>	
+		</cloak>
+		<hand>
+			<id value="4"/>	
+		</hand>
+		<leg>
+			<id value="112"/>	
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>
+		</rweapon>
+		<etc>	
+			<id value="20"/>		
+		</etc>
+		<horse>
+		</horse>
+	</person_model>		
+		
+	<person_model id="Zoushi">
+		<skeleton>
+		</skeleton>
+		<cap>
+			<id value="33"/>
+			<texture value="mediaEX/Zaoxing/Zoushi/1741.bmp"/>	
+		</cap>
+		<face>
+			<id value="13"/>		
+			<texture value="mediaEX/Zaoxing/Zoushi/1742.bmp"/>				
+		</face>
+		<body>
+			<id value="13"/>
+			<texture value="mediaEX/Zaoxing/Zoushi/1743.bmp"/>	
+		</body>
+		<cloak>	
+		</cloak>
+		<hand>
+			<id value="81"/>	
+			<texture value="mediaEX/Zaoxing/Zoushi/1744.bmp"/>				
+		</hand>
+		<leg>
+			<id value="81"/>	
+			<texture value="mediaEX/Zaoxing/Zoushi/1745.bmp"/>				
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>
+		</rweapon>
+		<etc>		
+		</etc>
+		<horse>
+		</horse>
+	</person_model>			
+		
+	<person_model id="Mayunlu">
+		<skeleton>
+			<id value="0"/>
+		</skeleton>
+		<cap>
+			<id value="8"/>
+			<texture value="mediaEX/Zaoxing/Mayunlu/1621.bmp"/>	
+		</cap>
+		<face>
+			<id value="13"/>		
+			<texture value="mediaEX/Zaoxing/Mayunlu/1622.bmp"/>			
+		</face>
+		<body>
+			<id value="123"/>
+			<texture value="mediaEX/Zaoxing/Mayunlu/1623.bmp"/>	
+		</body>
+		<cloak>	
+		</cloak>
+		<hand>
+			<id value="123"/>	
+			<texture value="mediaEX/Zaoxing/Mayunlu/1624.bmp"/>				
+		</hand>
+		<leg>
+			<id value="123"/>	
+			<texture value="mediaEX/Zaoxing/Mayunlu/1625.bmp"/>				
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>
+		</rweapon>
+		<etc>		
+		</etc>
+		<horse>
+		</horse>
+	</person_model>		
+		
+	<person_model id="Maxiu">
+		<skeleton>
+			<id value="0"/>
+		</skeleton>
+		<cap>
+			<id value="26"/>
+			<texture value="mediaEX/Zaoxing/Maxiu/1561.bmp"/>	
+		</cap>
+		<face>
+			<id value="0"/>		
+			<texture value="mediaEX/Zaoxing/Maxiu/1562.bmp"/>		
+		</face>
+		<body>
+			<id value="85"/>
+			<texture value="mediaEX/Zaoxing/Maxiu/1563.bmp"/>	
+		</body>
+		<cloak>	
+			<id value="76"/>
+			<texture value="mediaEX/Zaoxing/Maxiu/1564.bmp"/>			
+		</cloak>
+		<hand>
+			<id value="4"/>	
+			<texture value="mediaEX/Zaoxing/Maxiu/1565.bmp"/>				
+		</hand>
+		<leg>
+			<id value="119"/>	
+			<texture value="mediaEX/Zaoxing/Maxiu/1566.bmp"/>			
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>
+		</rweapon>
+		<etc>		
+		</etc>
+		<horse>
+		</horse>
+	</person_model>		
+		
+	<person_model id="Matie">
+		<skeleton>
+			<id value="0"/>
+		</skeleton>
+		<cap>
+			<id value="8"/>
+			<texture value="mediaEX/Zaoxing/Matie/1551.bmp"/>	
+		</cap>
+		<face>
+			<id value="38"/>		
+			<texture value="mediaEX/Zaoxing/Matie/1552.bmp"/>	
+		</face>
+		<body>
+			<id value="3"/>
+			<texture value="mediaEX/Zaoxing/Matie/1553.bmp"/>	
+		</body>
+		<cloak>	
+			<id value="11"/>
+			<texture value="mediaEX/Zaoxing/Matie/1554.bmp"/>			
+		</cloak>
+		<hand>
+			<id value="85"/>	
+			<texture value="mediaEX/Zaoxing/Matie/1555.bmp"/>					
+		</hand>
+		<leg>
+			<id value="71"/>	
+			<texture value="mediaEX/Zaoxing/Matie/1556.bmp"/>			
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>
+		</rweapon>
+		<etc>
+			<id value="20"/>			
+		</etc>
+		<horse>
+		</horse>
+	</person_model>		
+		
+	<person_model id="Mateng">
+		<skeleton>
+			<id value="0"/>
+		</skeleton>
+		<cap>
+			<id value="4"/>
+			<texture value="mediaEX/Zaoxing/Mateng/1541.bmp"/>	
+		</cap>
+		<face>
+			<id value="3"/>		
+			<texture value="mediaEX/Zaoxing/Mateng/1542.bmp"/>		
+		</face>
+		<body>
+			<id value="3"/>
+			<texture value="mediaEX/Zaoxing/Mateng/1543.bmp"/>	
+		</body>
+		<cloak>	
+			<id value="12"/>
+			<texture value="mediaEX/Zaoxing/Mateng/1544.bmp"/>			
+		</cloak>
+		<hand>
+			<id value="4"/>	
+			<texture value="mediaEX/Zaoxing/Mateng/1545.bmp"/>					
+		</hand>
+		<leg>
+			<id value="71"/>	
+			<texture value="mediaEX/Zaoxing/Mateng/1546.bmp"/>			
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>
+		</rweapon>
+		<etc>
+			<id value="20"/>			
+		</etc>
+		<horse>
+		</horse>
+	</person_model>		
+		
+	<person_model id="Wenyang">
+		<skeleton>
+			<id value="0"/>
+		</skeleton>
+		<cap>
+			<id value="26"/>
+			<texture value="mediaEX/Zaoxing/Wenyang/1641.bmp"/>	
+		</cap>
+		<face>
+			<id value="8"/>		
+			<texture value="mediaEX/Zaoxing/Wenyang/1642.bmp"/>		
+		</face>
+		<body>
+			<id value="85"/>
+			<texture value="mediaEX/Zaoxing/Wenyang/1643.bmp"/>	
+		</body>
+		<cloak>	
+			<id value="76"/>
+			<texture value="mediaEX/Zaoxing/Wenyang/1644.bmp"/>			
+		</cloak>
+		<hand>
+			<id value="4"/>	
+			<texture value="mediaEX/Zaoxing/Wenyang/1645.bmp"/>					
+		</hand>
+		<leg>
+			<id value="83"/>	
+			<texture value="mediaEX/Zaoxing/Wenyang/1646.bmp"/>			
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>
+		</rweapon>
+		<etc>		
+		</etc>
+		<horse>
+		</horse>
+	</person_model>		
+		
+	<person_model id="Wenchou">
+		<skeleton>
+		</skeleton>
+		<cap>
+			<id value="56"/>
+			<texture value="mediaEX/Zaoxing/Wenchou/Toukui.png"/>	
+		</cap>
+		<face>
+			<id value="29"/>		
+			<texture value="mediaEX/Zaoxing/Wenchou/Liandan.png"/>	
+		</face>
+		<body>
+			<id value="29"/>
+			<texture value="mediaEX/Zaoxing/Wenchou/Shangshen.png"/>	
+		</body>
+		<cloak>	
+			<id value="121"/>	
+		</cloak>
+		<hand>
+			<id value="29"/>	
+			<texture value="mediaEX/Zaoxing/Wenchou/Gebo.png"/>					
+		</hand>
+		<leg>
+			<id value="103"/>		
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>
+		</rweapon>
+		<etc>		
+		</etc>
+		<horse>
+		</horse>
+	</person_model>		
+			
+	<person_model id="Lvbu">
+		<skeleton>
+		</skeleton>
+		<cap>
+			<id value="6"/>
+			<texture value="mediaEX/Zaoxing/Lvbu/1671.bmp"/>	
+		</cap>
+		<face>
+			<id value="6"/>		
+			<texture value="mediaEX/Zaoxing/Lvbu/1672.bmp"/>	
+		</face>
+		<body>
+			<id value="6"/>
+			<texture value="mediaEX/Zaoxing/Lvbu/1673.bmp"/>	
+		</body>
+		<cloak>	
+			<id value="85"/>	
+			<texture value="mediaEX/Zaoxing/Lvbu/1674.bmp"/>				
+		</cloak>
+		<hand>
+			<id value="84"/>	
+			<texture value="mediaEX/Zaoxing/Lvbu/1675.bmp"/>					
+		</hand>
+		<leg>
+			<id value="6"/>		
+			<texture value="mediaEX/Zaoxing/Lvbu/1676.bmp"/>				
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>
+		</rweapon>
+		<etc>		
+		</etc>
+		<horse>
+		</horse>
+	</person_model>		
+			
+	<person_model id="Lvlingqi">
+		<skeleton>
+			<id value="1"/>
+		</skeleton>
+		<cap>
+			<id value="34"/>
+			<texture value="mediaEX/Zaoxing/Lvlingqi/1571.bmp"/>	
+		</cap>
+		<face>
+			<id value="13"/>		
+			<texture value="mediaEX/Zaoxing/Lvlingqi/1572.bmp"/>		
+		</face>
+		<body>
+			<id value="113"/>
+			<texture value="mediaEX/Zaoxing/Lvlingqi/1573.bmp"/>		
+		</body>
+		<cloak>	
+			<id value="0"/>	
+			<texture value="mediaEX/Zaoxing/Lvlingqi/1574.bmp"/>					
+		</cloak>
+		<hand>
+			<id value="113"/>	
+			<texture value="mediaEX/Zaoxing/Lvlingqi/1575.bmp"/>						
+		</hand>
+		<leg>
+			<id value="17"/>		
+			<texture value="mediaEX/Zaoxing/Lvlingqi/1576.bmp"/>				
+		</leg>
+		<lweapon>
+		</lweapon>
+		<rweapon>
+		</rweapon>
+		<etc>		
+		</etc>
+		<horse>
+		</horse>
+	</person_model>		
+																								
+</pk>

@@ -1,0 +1,168 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CustomModifyPackage utf8="true" trace = "false">
+	<PackageName>选将特技栏目扩充</PackageName>
+	<PackageAuthor>氕氘氚</PackageAuthor>
+	<PackageDiscription>选将特技栏目扩充</PackageDiscription>
+	<CustomModifyItems>
+		<CustomModifyItem>
+			<Caption>选将特技栏目显示</Caption>
+			<Enabled>true</Enabled>
+			<Codes>
+				<!--根据情报窗口特技栏目序号获得对应特技效果ID并判定武将有无特技-->
+				<Code>
+					<Description>代码</Description>
+					<Address>004C90AD</Address>
+					<EnableCode>E9 A6 1A 44 00</EnableCode>
+					<DisableCode>05 73 FF FF FF</DisableCode>
+				</Code>
+				<Code>
+					<Description>代码</Description>
+					<Address>0090AB58</Address>
+					<EnableCode>05 73 FF FF FF 8B 04 C5 00 00 92 00 E9 49 E5 BB FF</EnableCode>
+				</Code>
+				<!--判定武将有无特技ID映射-->
+				<Code>
+					<Description>代码</Description>
+					<Address>004C909F</Address>
+					<EnableCode>E9 CC 1A 44 00</EnableCode>
+					<DisableCode>3D 8D 00 00 00</DisableCode>
+				</Code>
+				<Code>
+					<Description>代码</Description>
+					<Address>0090AB70</Address>
+					<EnableCode>3D 8D 00 00 00 7C 1A 3D F0 00 00 00 7F 13 05 73 FF FF FF 50 8B CF E8 35 EA B7 FF E9 2A E5 BB FF 90 3D 4C 04 00 00 7C 1A 3D B8 0B 00 00 7F 13 05 18 FC FF FF 50 8B CF E8 14 EA B7 FF E9 09 E5 BB FF 90 E9 11 E5 BB FF 90</EnableCode>
+				</Code>
+				<!--突破property_id的0x10E上限-->
+				<Code>
+					<Description>代码</Description>
+					<Address>004DD851</Address>
+					<EnableCode>81 FA B8 0B 00 00</EnableCode>
+					<DisableCode>3B 91 B4 01 00 00</DisableCode>
+				</Code>
+				<Code>
+					<Description>代码</Description>
+					<Address>004DD851</Address>
+					<EnableCode>3D B8 0B 00 00 90 7F 0D</EnableCode>
+					<DisableCode>39 87 B4 01 00 00 7E 0D</DisableCode>
+				</Code>
+				<!--特技名称获取ID映射-->
+				<Code>
+					<Description>代码</Description>
+					<Address>004C89E9</Address>
+					<EnableCode>E9 D2 21 44 00 90</EnableCode>
+					<DisableCode>81 FE 8D 00 00 00</DisableCode>
+				</Code>
+				<Code>
+					<Description>代码</Description>
+					<Address>0090ABC0</Address>
+					<EnableCode>81 FE 8D 00 00 00 7C 14 81 FE F0 00 00 00 7F 0C 81 C6 73 FF FF FF E9 24 DE BB FF 90 81 FE 4C 04 00 00 7C 14 81 FE B8 0B 00 00 7F 0C 81 C6 18 FC FF FF E9 08 DE BB FF 90 E9 52 DE BB FF 90</EnableCode>
+				</Code>
+				<Code>
+					<Description>代码</Description>
+					<Address>004C8874</Address>
+					<EnableCode>81 FE B7 0B 00 00</EnableCode>
+					<DisableCode>81 FE 0D 01 00 00</DisableCode>
+				</Code>
+			</Codes>
+		</CustomModifyItem>
+		<CustomModifyItem>
+			<Caption>【开发】选将界面栏目增加特技效果</Caption>
+			<Enabled>true</Enabled>
+			<Codes>
+				<Code>
+					<Description>开发列表窗体（窗体栏目数组地址和数量）</Description>
+					<Address>008BB30C</Address>
+					<EnableCode>00 10 92 00 04 00 00 00</EnableCode>
+					<DisableCode>40 AB 8B 00 02 00 00 00</DisableCode>
+				</Code>
+				<Code>
+					<Description>窗体栏目数组</Description>
+					<Address>00921000</Address>
+					<EnableCode>01 00 00 00 47 00 00 00 DF 00 00 00 71 04 00 00 CC CC CC CC</EnableCode><!--3E8+89(循吏)=0471-->
+				</Code>
+				<Code>
+					<Description>排序优先级（栏目）</Description>
+					<Address>09A8F200</Address>
+					<EnableCode>71 04 00 00 DF 00 00 00 47 00 00 00 01 00 00 00</EnableCode>
+					<DisableCode>47 00 00 00 01 00 00 00 FF FF FF FF FF FF FF FF</DisableCode>
+				</Code>
+				<Code>
+					<Description>排序优先级（对应栏目的顺倒序）</Description>
+					<Address>09A8F228</Address>
+					<EnableCode>01 00 00 00 01 00 00 00 02 00 00 00 01 00 00 00</EnableCode>
+					<DisableCode>02 00 00 00 01 00 00 00 FF FF FF FF FF FF FF FF</DisableCode>
+				</Code>
+			</Codes>
+		</CustomModifyItem>
+		<CustomModifyItem>
+			<Caption>跳转到特技ID名称数组获取列表标题</Caption>
+			<Enabled>false</Enabled>
+			<Codes>
+				<Code>
+					<Description>代码</Description>
+					<Address>004C8A19</Address>
+					<EnableCode>E9 22 21 44 00 BE 02 00 00 00</EnableCode>
+					<DisableCode>BE 02 00 00 00 B9 B4 74 99 07</DisableCode>
+				</Code>
+				<Code>
+					<Description>代码</Description>
+					<Address>0090AB40</Address>
+					<EnableCode>B9 B4 74 99 07 8D 34 F5 00 00 92 00 8B 76 04 89 31 E9 C8 DE BB FF</EnableCode>
+				</Code>
+			</Codes>
+		</CustomModifyItem>
+		<CustomModifyItem>
+			<Caption>特技ID名称数组</Caption>
+			<Enabled>false</Enabled>
+			<Codes>
+				<!--start:0x920000-->
+				<Code>
+					<Description>名声</Description>
+					<Address>00920278</Address>
+					<EnableCode>4F 00 00 00 1B 5B 32 33</EnableCode>
+				</Code>
+				<Code>
+					<Description>能吏</Description>
+					<Address>00920280</Address>
+					<EnableCode>50 00 00 00 1B 5B 32 33</EnableCode>
+				</Code>
+				<Code>
+					<Description>繁殖</Description>
+					<Address>00920288</Address>
+					<EnableCode>51 00 00 00 1B 5B 32 33</EnableCode>
+				</Code>
+				<Code>
+					<Description>发明</Description>
+					<Address>00920290</Address>
+					<EnableCode>52 00 00 00 1B 5B 30 30</EnableCode>
+				</Code>
+				<Code>
+					<Description>造船</Description>
+					<Address>00920298</Address>
+					<EnableCode>53 00 00 00 1B 5B 30 30</EnableCode>
+				</Code>
+				<Code>
+					<Description>指导</Description>
+					<Address>009202A0</Address>
+					<EnableCode>54 00 00 00 1B 5B 32 33</EnableCode>
+				</Code>
+				<Code>
+					<Description>眼力</Description>
+					<Address>009202A8</Address>
+					<EnableCode>55 00 00 00 1B 5B 30 30</EnableCode>
+				</Code>
+				<Code>
+					<Description>论客</Description>
+					<Address>009202B0</Address>
+					<EnableCode>56 00 00 00 1B 5B 32 33</EnableCode>
+				</Code>
+				<Code>
+					<Description>循吏</Description>
+					<Address>00920448</Address>
+					<!-- <EnableCode>89 00 00 00 97 99 8F 7A</EnableCode> -->
+					<EnableCode>89 00 00 00 1B 5B 32 33</EnableCode>
+				</Code>
+			</Codes>
+		</CustomModifyItem>
+	</CustomModifyItems>
+</CustomModifyPackage>

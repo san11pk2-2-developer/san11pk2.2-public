@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<pk utf8="true" trace="false">
+   <!--250501版本后已经弃用-->
+   <hotkey.city value="1"/>
+   <hotkey.military value="2"/>
+   <hotkey.personnel value="3"/>
+   <hotkey.diplomacy value="4"/>
+   <hotkey.strategy value="5"/>
+   <hotkey.kunshu value="6"/>
+
+   <hotkey.city.develop value="1"/>
+
+   <hotkey.city.merge value="q"/>
+   <hotkey.city.merge.ok value="q"/>
+   <hotkey.city.recruit value="2"/>
+   <hotkey.city.recruit.ok value="2"/>
+   <hotkey.city.produce value="3"/>
+   <hotkey.city.produce.yari value="1"/>
+   <hotkey.city.produce.geki value="2"/>
+   <hotkey.city.produce.bow value="3"/>
+   <hotkey.city.produce.horse value="4"/>
+   <hotkey.city.produce.shousha value="5"/>
+   <hotkey.city.produce.seiran value="6"/>
+   <hotkey.city.produce.souka value="7"/>
+   <hotkey.city.produce.ok value="true"/>
+
+   <hotkey.city.inspections value="4"/>
+   <hotkey.city.inspections.ok value="4"/>
+
+
+   <hotkey.city.research_tech value="5"/>
+   <hotkey.city.research_tech.ok value="w"/>
+
+   <hotkey.military.drill value="1"/>
+   <hotkey.military.drill.ok value="1"/>
+   <hotkey.military.march value="2"/>
+
+   <hotkey.military.transport value="3"/>
+
+
+   <hotkey.personnel.move value="1"/>
+
+   <hotkey.personnel.summon value="2"/>
+
+   <hotkey.personnel.search value="3"/>
+   <hotkey.personnel.search.ok value="3"/>
+
+   <hotkey.personnel.employ value="4"/>
+
+   <hotkey.personnel.reward value="5"/>
+   <hotkey.personnel.reward.ok value="5"/>
+   <hotkey.personnel.award value="6"/>
+
+   <hotkey.diplomacy.goodwill value="1"/>
+
+   <hotkey.diplomacy.alliance value="2"/>
+
+   <hotkey.diplomacy.annul_alliance value="3"/>
+
+   <hotkey.diplomacy.ceasefire value="4"/>
+
+   <hotkey.diplomacy.solicit_surrender value="5"/>
+
+   <hotkey.diplomacy.exchange value="6"/>
+
+   <hotkey.diplomacy.request value="7"/>
+
+
+   <hotkey.strategy.disrupt_relations value="q"/>
+
+   <hotkey.strategy.collaborate value="w"/>
+
+   <hotkey.strategy.rumor value="e"/>
+
+
+   <hotkey.kunshu.council value="1"/>
+
+   <hotkey.kunshu.district value="2"/>
+   <hotkey.kunshu.district.create value="q"/>
+   <hotkey.kunshu.district.edit value="w"/>
+   <hotkey.kunshu.district.remove value="e"/>
+
+   <hotkey.kunshu.strategist value="3"/>
+   <hotkey.kunshu.strategist.ok value="3"/>
+   <hotkey.kunshu.ranks value="4"/>
+   <hotkey.kunshu.ranks.auto value="q"/>
+   <hotkey.kunshu.ranks.release value="w"/>
+   <hotkey.kunshu.ranks.reset value="e"/>
+   <hotkey.kunshu.ranks.ok value="r"/>
+   <hotkey.kunshu.mediate value="5"/>
+   <hotkey.kunshu.mediate.gikyoudai value="q"/>
+   <hotkey.kunshu.mediate.fuufu value="w"/>
+   <hotkey.kunshu.banish value="q"/>
+
+   <hotkey.kunshu.research_ability value="e"/>
+
+   <hotkey.kunshu.training value="r"/>
+   <hotkey.kunshu.training.basestat value="z"/>
+   <hotkey.kunshu.training.heishutekisei value="x"/>
+   <hotkey.kunshu.training.skill value="c"/>
+
+   <hotkey.destroy value="1"/>
+
+   <hotkey.unit.wait value="1"/>
+   <hotkey.unit.attack value="2"/>
+   <hotkey.unit.surround value="3"/>
+   <hotkey.unit.tactics value="4"/>
+   <hotkey.unit.tactics.tactics1 value="1"/>
+   <hotkey.unit.tactics.tactics2 value="2"/>
+   <hotkey.unit.tactics.tactics3 value="3"/>
+   <hotkey.unit.tactics.tactics4 value="4"/>
+   <hotkey.unit.tactics.tactics5 value="5"/>
+   <hotkey.unit.duel value="5"/>
+   <hotkey.unit.strategy value="6"/>
+   <hotkey.unit.strategy.fire value="1"/>
+   <hotkey.unit.strategy.extinguish value="2"/>
+   <hotkey.unit.strategy.misinform value="3"/>
+   <hotkey.unit.strategy.perturb value="4"/>
+   <hotkey.unit.strategy.settle value="5"/>
+   <hotkey.unit.strategy.ambush value="6"/>
+   <hotkey.unit.strategy.blunder value="7"/>
+   <hotkey.unit.strategy.sorcery value="8"/>
+   <hotkey.unit.strategy.lightning value="9"/>
+   <hotkey.unit.build value="q"/>
+   <hotkey.unit.repair value="w"/>
+   <hotkey.unit.supply value="e"/>
+   <hotkey.unit.retreat value="r"/>
+</pk>

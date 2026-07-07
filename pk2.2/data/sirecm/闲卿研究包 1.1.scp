@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomModifyPackage>
+	<PackageName>闲卿研究包 1.1</PackageName>
+	<PackageAuthor>闲卿</PackageAuthor>
+	<PackageDiscription>自定义军粮携带量最大值</PackageDiscription>
+	<CustomModifyItems>
+		<CustomModifyItem>
+			<Caption>自定义部队金携带</Caption>
+			<Enabled>false</Enabled>
+		<Params>
+		<Param>
+			<Name>部队携带金最大值</Name>
+			<Address>004967A1;006493BA;006493CA;00495DED</Address>
+			<Length>4</Length>
+			<Type>Number</Type>
+			<Value>10000</Value>
+			<Min>1</Min>
+			<Max>2147483647</Max>
+		</Param>
+		</Params>
+		</CustomModifyItem>
+		<CustomModifyItem>
+			<Caption>自定义军粮携带</Caption>
+			<Enabled>false</Enabled>
+		<Params>
+		<Param>
+			<Name>部队携带粮最大值</Name>
+			<Address>0064932E;0064931E;00495E0D;004967D1</Address>
+			<Length>4</Length>
+			<Type>Number</Type>
+			<Value>50000</Value>
+			<Min>1</Min>
+			<Max>2147483647</Max>
+		</Param>
+		</Params>
+		</CustomModifyItem>
+
+	</CustomModifyItems>
+</CustomModifyPackage>

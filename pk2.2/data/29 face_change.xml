@@ -1,0 +1,337 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<pk trace="false" utf8="true">
+  <!-- 
+  在此处添加武将的头像变更信息
+  头像id范围是0-2399
+    young_low为青年低位头像
+	old_low为老年低位头像
+	young_high为青年高位头像
+	old_high为老年高位头像
+  cpp里通过"void pk::get_face_set(int person_id, int type)"来获取该文件设置的头像id
+  type 0-3分别对应青年低位，老年低位，青年高位，老年高位
+ -->
+  <person id="16">
+    <young_low id="16" />
+    <old_low id="-1" />
+    <young_high id="1000" />
+    <old_high id="1001" />
+  </person>
+  <person id="18">
+    <young_low id="18" />
+    <old_low id="-1" />
+    <young_high id="1002" />
+    <old_high id="1003" />
+  </person>
+  <person id="60">
+    <young_low id="60" />
+    <old_low id="-1" />
+    <young_high id="1004" />
+    <old_high id="1005" />
+  </person>
+  <person id="63">
+    <young_low id="63" />
+    <old_low id="-1" />
+    <young_high id="1006" />
+    <old_high id="1007" />
+  </person>
+  <person id="69">
+    <young_low id="69" />
+    <old_low id="-1" />
+    <young_high id="1008" />
+    <old_high id="1009" />
+  </person>
+  <person id="78">
+    <young_low id="78" />
+    <old_low id="-1" />
+    <young_high id="1010" />
+    <old_high id="1011" />
+  </person>
+  <person id="85">
+    <young_low id="85" />
+    <old_low id="1012" />
+    <young_high id="1013" />
+    <old_high id="1014" />
+  </person>
+  <person id="98">
+    <young_low id="98" />
+    <old_low id="1015" />
+    <young_high id="1016" />
+    <old_high id="1017" />
+  </person>
+  <person id="118">
+    <young_low id="118" />
+    <old_low id="1018" />
+    <young_high id="1019" />
+    <old_high id="1020" />
+  </person>
+  <person id="121">
+    <young_low id="121" />
+    <old_low id="-1" />
+    <young_high id="1021" />
+    <old_high id="-1" />
+  </person>
+  <person id="123">
+    <young_low id="123" />
+    <old_low id="-1" />
+    <young_high id="1022" />
+    <old_high id="1023" />
+  </person>
+  <person id="124">
+    <young_low id="124" />
+    <old_low id="-1" />
+    <young_high id="1024" />
+    <old_high id="1025" />
+  </person>
+  <person id="136">
+    <young_low id="136" />
+    <old_low id="1026" />
+    <young_high id="1027" />
+    <old_high id="1028" />
+  </person>
+  <person id="144">
+    <young_low id="144" />
+    <old_low id="-1" />
+    <young_high id="1029" />
+    <old_high id="1030" />
+  </person>
+  <person id="163">
+    <young_low id="163" />
+    <old_low id="-1" />
+    <young_high id="1031" />
+    <old_high id="1032" />
+  </person>
+  <person id="185">
+    <young_low id="185" />
+    <old_low id="1033" />
+    <young_high id="1034" />
+    <old_high id="1035" />
+  </person>
+  <person id="225">
+    <young_low id="225" />
+    <old_low id="1036" />
+    <young_high id="1037" />
+    <old_high id="1038" />
+  </person>
+  <person id="245">
+    <young_low id="245" />
+    <old_low id="1039" />
+    <young_high id="1040" />
+    <old_high id="1041" />
+  </person>
+  <person id="248">
+    <young_low id="248" />
+    <old_low id="-1" />
+    <young_high id="1042" />
+    <old_high id="-1" />
+  </person>
+  <person id="254">
+    <young_low id="254" />
+    <old_low id="1043" />
+    <young_high id="1044" />
+    <old_high id="1045" />
+  </person>
+  <person id="259">
+    <young_low id="259" />
+    <old_low id="-1" />
+    <young_high id="1046" />
+    <old_high id="1047" />
+  </person>
+  <person id="289">
+    <young_low id="289" />
+    <old_low id="1048" />
+    <young_high id="-1" />
+    <old_high id="-1" />
+  </person>
+  <person id="290">
+    <young_low id="290" />
+    <old_low id="1049" />
+    <young_high id="1050" />
+    <old_high id="1051" />
+  </person>
+  <person id="293">
+    <young_low id="293" />
+    <old_low id="293" />
+    <young_high id="1052" />
+    <old_high id="1053" />
+  </person>
+  <person id="328">
+    <young_low id="328" />
+    <old_low id="328" />
+    <young_high id="1054" />
+    <old_high id="1054" />
+  </person>
+  <person id="336">
+    <young_low id="336" />
+    <old_low id="336" />
+    <young_high id="1055" />
+    <old_high id="1056" />
+  </person>
+  <person id="341">
+    <young_low id="341" />
+    <old_low id="341" />
+    <young_high id="1057" />
+    <old_high id="1058" />
+  </person>
+  <person id="343">
+    <young_low id="343" />
+    <old_low id="1059" />
+    <young_high id="1060" />
+    <old_high id="1061" />
+  </person>
+  <person id="347">
+    <young_low id="347" />
+    <old_low id="347" />
+    <young_high id="1062" />
+    <old_high id="1063" />
+  </person>
+  <person id="365">
+    <young_low id="365" />
+    <old_low id="365" />
+    <young_high id="1064" />
+    <old_high id="1065" />
+  </person>
+  <person id="367">
+    <young_low id="367" />
+    <old_low id="1066" />
+    <young_high id="1067" />
+    <old_high id="1068" />
+  </person>
+  <person id="370">
+    <young_low id="370" />
+    <old_low id="1069" />
+    <young_high id="1070" />
+    <old_high id="1071" />
+  </person>
+  <person id="375">
+    <young_low id="375" />
+    <old_low id="1072" />
+    <young_high id="375" />
+    <old_high id="1072" />
+  </person>
+  <person id="389">
+    <young_low id="389" />
+    <old_low id="389" />
+    <young_high id="1073" />
+    <old_high id="1074" />
+  </person>
+  <person id="395">
+    <young_low id="395" />
+    <old_low id="1075" />
+    <young_high id="1076" />
+    <old_high id="1077" />
+  </person>
+  <person id="411">
+    <young_low id="411" />
+    <old_low id="1078" />
+    <young_high id="1079" />
+    <old_high id="1080" />
+  </person>
+  <person id="424">
+    <young_low id="424" />
+    <old_low id="1081" />
+    <young_high id="424" />
+    <old_high id="1081" />
+  </person>
+  <person id="432">
+    <young_low id="432" />
+    <old_low id="1082" />
+    <young_high id="1083" />
+    <old_high id="1084" />
+  </person>
+  <person id="439">
+    <young_low id="439" />
+    <old_low id="1085" />
+    <young_high id="1086" />
+    <old_high id="1087" />
+  </person>
+   <person id="461">
+    <young_low id="461" />
+    <old_low id="1089" />
+    <young_high id="1088" />
+    <old_high id="1089" />
+  </person>
+  <person id="471">
+    <young_low id="471" />
+    <old_low id="1091" />
+    <young_high id="1090" />
+    <old_high id="1091" />
+  </person>
+  <person id="481">
+    <young_low id="481" />
+    <old_low id="1092" />
+    <young_high id="1093" />
+    <old_high id="1094" />
+  </person>
+  <person id="493">
+    <young_low id="493" />
+    <old_low id="493" />
+    <young_high id="1095" />
+    <old_high id="1096" />
+  </person>
+  <person id="512">
+    <young_low id="512" />
+    <old_low id="1098" />
+    <young_high id="1097" />
+    <old_high id="1098" />
+  </person>
+  <person id="515">
+    <young_low id="515" />
+    <old_low id="1099" />
+    <young_high id="1100" />
+    <old_high id="1101" />
+  </person>
+  <person id="545">
+    <young_low id="545" />
+    <old_low id="545" />
+    <young_high id="1102" />
+    <old_high id="1103" />
+  </person>
+  <person id="557">
+    <young_low id="557" />
+    <old_low id="1105" />
+    <young_high id="1104" />
+    <old_high id="1105" />
+  </person>
+  <person id="558">
+    <young_low id="558" />
+    <old_low id="1107" />
+    <young_high id="1106" />
+    <old_high id="1107" />
+  </person>
+  <person id="568">
+    <young_low id="568" />
+    <old_low id="1109" />
+    <young_high id="1108" />
+    <old_high id="1109" />
+  </person>
+ <person id="602">
+    <young_low id="602" />
+    <old_low id="1110" />
+    <young_high id="1111" />
+    <old_high id="1112" />
+  </person>
+ <person id="609">
+    <young_low id="609" />
+    <old_low id="1113" />
+    <young_high id="609" />
+    <old_high id="1113" />
+  </person>
+  <person id="629">
+    <young_low id="629" />
+    <old_low id="629" />
+    <young_high id="1114" />
+    <old_high id="1114" />
+  </person>
+  <person id="635">
+    <young_low id="635" />
+    <old_low id="1115" />
+    <young_high id="1116" />
+    <old_high id="1117" />
+  </person>
+  <person id="651">
+    <young_low id="651" />
+    <old_low id="1119" />
+    <young_high id="1118" />
+    <old_high id="1119" />
+  </person>
+</pk>

@@ -1,0 +1,1406 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<pk trace="false" utf8="true">
+  <!--AUTHOR: keehl102-->
+  <!--TOOL: pkHH 1.13.1(by 氕氘氚)-->
+  <tech_effect id="0">
+    <_name value="枪兵加攻1" />
+    <desc value="枪兵加攻1，+{0}" />
+    <_desc value="枪兵加攻1，+{0}" />
+    <type value="0" />
+    <tech_id value="255" />
+    <param _0="10"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="1">
+    <_name value="枪兵加攻2" />
+    <desc value="枪兵加攻2，+{0}" />
+    <_desc value="枪兵加攻2，+{0}" />
+    <type value="0" />
+    <tech_id value="255" />
+    <param _0="255"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="2">
+    <_name value="枪兵加防1" />
+    <desc value="枪兵加防1，+{0}" />
+    <_desc value="枪兵加防1，+{0}" />
+    <type value="0" />
+    <tech_id value="255" />
+    <param _0="10"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="3">
+    <_name value="枪兵加防2" />
+    <desc value="枪兵加防2，+{0}" />
+    <_desc value="枪兵加防2，+{0}" />
+    <type value="0" />
+    <tech_id value="255" />
+    <param _0="255"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="4">
+    <_name value="枪兵加移1" />
+    <desc value="枪兵加移1，+{0}" />
+    <_desc value="枪兵加移1，+{0}" />
+    <type value="0" />
+    <tech_id value="255" />
+    <param _0="3"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="5">
+    <_name value="枪兵加移2" />
+    <desc value="枪兵加移2，+{0}" />
+    <_desc value="枪兵加移2，+{0}" />
+    <type value="0" />
+    <tech_id value="255" />
+    <param _0="255"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="6">
+    <_name value="枪兵加伤害1" />
+    <desc value="枪兵加伤害1，+{0}%" />
+    <_desc value="枪兵加伤害1，+{0}%" />
+    <type value="0" />
+    <tech_id value="255" />
+    <param _0="10"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="7">
+    <_name value="枪兵加伤害2" />
+    <desc value="枪兵加伤害2，+{0}%（与上一项叠加）" />
+    <_desc value="枪兵加伤害2，+{0}%（与上一项叠加）" />
+    <type value="0" />
+    <tech_id value="255" />
+    <param _0="5"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="8">
+    <_name value="枪兵减战法耗气" />
+    <desc value="枪兵战法耗气-{0}%" />
+    <_desc value="枪兵战法耗气-{0}%" />
+    <type value="0" />
+    <tech_id value="255" />
+    <param _0="10"/>
+    <_p_label _0="减少比例"/>
+  </tech_effect>
+  <tech_effect id="9">
+    <_name value="枪兵森战加战法伤害" />
+    <desc value="所处森林地形时,战法伤害+{0}%(原版有对部队限定)" />
+    <_desc value="所处森林地形时,战法伤害+{0}%(原版有对部队限定)" />
+    <type value="0" />
+    <tech_id value="0" />
+    <param _0="15"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="10">
+    <_name value="枪兵森战加战法成功率" />
+    <desc value="枪兵森战加战法成功率，+{0}%" />
+    <_desc value="枪兵森战加战法成功率，+{0}%" />
+    <type value="0" />
+    <tech_id value="0" />
+    <param _0="15"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="11">
+    <_name value="枪兵森战免反伤" />
+    <desc value="枪兵森战免反伤" />
+    <_desc value="枪兵森战免反伤" />
+    <type value="0" />
+    <tech_id value="255" />
+  </tech_effect>
+  <tech_effect id="12">
+    <_name value="枪兵森战加战法眩晕率" />
+    <desc value="枪兵森战加战法眩晕率，+{0}%" />
+    <_desc value="枪兵森战加战法眩晕率，+{0}%" />
+    <type value="0" />
+    <tech_id value="255" />
+    <param _0="10"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="13">
+    <_name value="枪兵对骑加普攻战法伤害" />
+    <desc value="目标为骑兵时,普攻战法伤害+{0}%" />
+    <_desc value="目标为骑兵时,普攻战法伤害+{0}%" />
+    <type value="0" />
+    <tech_id value="1" />
+    <param _0="20"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="14">
+    <_name value="枪兵对骑加动摇概率" />
+    <desc value="目标为骑兵时,触发动摇概率+{0}%" />
+    <_desc value="目标为骑兵时,触发动摇概率+{0}%" />
+    <type value="0" />
+    <tech_id value="1" />
+    <param _0="20"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="15">
+    <_name value="枪兵对建筑加耐久伤害" />
+    <desc value="枪兵的耐久伤害+{0}%" />
+    <_desc value="枪兵的耐久伤害+{0}%" />
+    <type value="0" />
+    <tech_id value="2" />
+    <param _0="30"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="16">
+    <_name value="枪兵对动摇止步部队加伤害" />
+    <desc value="对处于动摇和止步状态的敌军额外造成{0}%伤害" />
+    <_desc value="对处于动摇和止步状态的敌军额外造成{0}%伤害" />
+    <type value="0" />
+    <tech_id value="4" />
+    <param _0="50"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="17">
+    <_name value="枪兵按伤害劫粮" />
+    <desc value="枪兵按伤害的200+{0}%劫粮" />
+    <_desc value="枪兵按伤害的200+{0}%劫粮" />
+    <type value="0" />
+    <tech_id value="255" />
+    <param _0="5"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="18">
+    <_name value="枪兵加撞击伤害" />
+    <desc value="对建筑和部队的撞击伤害+{0}%" />
+    <_desc value="对建筑和部队的撞击伤害+{0}%" />
+    <type value="0" />
+    <tech_id value="6" />
+    <param _0="50"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="19">
+    <_name value="枪兵攻击后方后侧方加伤害" />
+    <desc value="提高对后侧、后方的敌军伤害+{0}%" />
+    <_desc value="提高对后侧、后方的敌军伤害+{0}%" />
+    <type value="0" />
+    <tech_id value="3" />
+    <param _0="30"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="20">
+    <_name value="螺旋突加动摇概率" />
+    <desc value="螺旋突造成动摇的概率+{0}%" />
+    <_desc value="螺旋突造成动摇的概率+{0}%" />
+    <type value="0" />
+    <tech_id value="8" />
+    <param _0="20"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="21">
+    <_name value="螺旋突加动摇回合" />
+    <desc value="赋予动摇时,回合时间+{0}" />
+    <_desc value="赋予动摇时,回合时间+{0}" />
+    <type value="0" />
+    <tech_id value="8" />
+    <param _0="1"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="22">
+    <_name value="二段突加混乱回合" />
+    <desc value="二段突赋予混乱时,回合时间+{0}" />
+    <_desc value="二段突赋予混乱时,回合时间+{0}" />
+    <type value="0" />
+    <tech_id value="8" />
+    <param _0="1"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="23">
+    <_name value="按己方围敌枪兵数增伤" />
+    <desc value="围敌的己方枪兵部队每多一支，+{0}%基础伤害" />
+    <_desc value="围敌的己方枪兵部队每多一支，+{0}%基础伤害" />
+    <type value="0" />
+    <tech_id value="7" />
+    <param _0="20"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="24">
+    <_name value="撞敌到不可进入地形时致敌混乱" />
+    <desc value="二段突把敌军撞到不可进入地形时,使其混乱" />
+    <_desc value="二段突把敌军撞到不可进入地形时,使其混乱" />
+    <type value="0" />
+    <tech_id value="5" />
+  </tech_effect>
+  <tech_effect id="50">
+    <_name value="戟兵加攻1" />
+    <desc value="戟兵加攻1，+{0}" />
+    <_desc value="戟兵加攻1，+{0}" />
+    <type value="1" />
+    <tech_id value="255" />
+    <param _0="10"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="51">
+    <_name value="戟兵加攻2" />
+    <desc value="戟兵加攻2，+{0}" />
+    <_desc value="戟兵加攻2，+{0}" />
+    <type value="1" />
+    <tech_id value="255" />
+    <param _0="255"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="52">
+    <_name value="戟兵加防1" />
+    <desc value="戟兵加防1，+{0}" />
+    <_desc value="戟兵加防1，+{0}" />
+    <type value="1" />
+    <tech_id value="255" />
+    <param _0="10"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="53">
+    <_name value="戟兵加防2" />
+    <desc value="戟兵加防2，+{0}" />
+    <_desc value="戟兵加防2，+{0}" />
+    <type value="1" />
+    <tech_id value="255" />
+    <param _0="255"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="54">
+    <_name value="戟兵加移1" />
+    <desc value="戟兵加移1，+{0}" />
+    <_desc value="戟兵加移1，+{0}" />
+    <type value="1" />
+    <tech_id value="255" />
+    <param _0="3"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="55">
+    <_name value="戟兵加移2" />
+    <desc value="戟兵加移2，+{0}" />
+    <_desc value="戟兵加移2，+{0}" />
+    <type value="1" />
+    <tech_id value="255" />
+    <param _0="255"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="56">
+    <_name value="戟兵加伤害1" />
+    <desc value="戟兵加伤害1，+{0}%" />
+    <_desc value="戟兵加伤害1，+{0}%" />
+    <type value="1" />
+    <tech_id value="255" />
+    <param _0="10"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="57">
+    <_name value="戟兵加伤害2" />
+    <desc value="戟兵加伤害2，+{0}%（与上一项叠加）" />
+    <_desc value="戟兵加伤害2，+{0}%（与上一项叠加）" />
+    <type value="1" />
+    <tech_id value="255" />
+    <param _0="5"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="58">
+    <_name value="戟兵减战法耗气" />
+    <desc value="戟兵战法耗气-{0}%" />
+    <_desc value="戟兵战法耗气-{0}%" />
+    <type value="1" />
+    <tech_id value="255" />
+    <param _0="10"/>
+    <_p_label _0="减少比例"/>
+  </tech_effect>
+  <tech_effect id="59">
+    <_name value="戟兵减所受反击伤害" />
+    <desc value="戟兵主动攻击时,被反击伤害-{0}%" />
+    <_desc value="戟兵主动攻击时,被反击伤害-{0}%" />
+    <type value="1" />
+    <tech_id value="9" />
+    <param _0="50"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="60">
+    <_name value="戟兵减所受远程伤害" />
+    <desc value="戟兵减所受远程伤害，+{0}%" />
+    <_desc value="戟兵减所受远程伤害，+{0}%" />
+    <type value="1" />
+    <tech_id value="10" />
+    <param _0="30"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="61">
+    <_name value="戟兵加免疫远攻概率" />
+    <desc value="戟兵加免疫远攻概率，+{0}%" />
+    <_desc value="戟兵加免疫远攻概率，+{0}%" />
+    <type value="1" />
+    <tech_id value="255" />
+    <param _0="30"/>
+    <_p_label _0="概率"/>
+  </tech_effect>
+  <tech_effect id="62">
+    <_name value="戟兵领地内加移" />
+    <desc value="在己方领地内移动力+{0}" />
+    <_desc value="在己方领地内移动力+{0}" />
+    <type value="1" />
+    <tech_id value="11" />
+    <param _0="3"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="63">
+    <_name value="戟兵领地内加防" />
+    <desc value="在己方领地内,防御力+{0}" />
+    <_desc value="在己方领地内,防御力+{0}" />
+    <type value="1" />
+    <tech_id value="11" />
+    <param _0="10"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="64">
+    <_name value="戟兵被部队攻击时加气力" />
+    <desc value="受到部队攻击时,增加士气.sqrt(伤害)/10" />
+    <_desc value="受到部队攻击时,增加士气.sqrt(伤害)/10" />
+    <type value="1" />
+    <tech_id value="12" />
+  </tech_effect>
+  <tech_effect id="65">
+    <_name value="戟兵按周围敌队数加伤害" />
+    <desc value="周围敌队>{0}%时,防御和伤害都增加+{1}%" />
+    <_desc value="周围敌队>{0}%时,防御和伤害都增加+{1}%" />
+    <type value="1" />
+    <tech_id value="13" />
+    <param _0="2" _1="20"/>
+    <_p_label _0=">=" _1="比例"/>
+  </tech_effect>
+  <tech_effect id="66">
+    <_name value="戟兵高智减负面概率" />
+    <desc value="智力>{0}时,减少Sqrt(智力-{0})*2负面状态概率" />
+    <_desc value="智力>{0}时,减少Sqrt(智力-{0})*2负面状态概率" />
+    <type value="1" />
+    <tech_id value="14" />
+    <param _0="70"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="67">
+    <_name value="戟兵正侧免伤" />
+    <desc value="戟兵正面{0}%、正侧面{1}%概率抵挡近战攻击" />
+    <_desc value="戟兵正面{0}%、正侧面{1}%概率抵挡近战攻击" />
+    <type value="1" />
+    <tech_id value="16" />
+    <param _0="20" _1="15"/>
+    <_p_label _0="固定值" _1="固定值"/>
+  </tech_effect>
+  <tech_effect id="68">
+    <_name value="戟兵替伤概率" />
+    <desc value="{0}%概率替相邻友军承担伤害" />
+    <_desc value="{0}%概率替相邻友军承担伤害" />
+    <type value="1" />
+    <tech_id value="17" />
+    <param _0="100"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="69">
+    <_name value="戟兵替伤比例" />
+    <desc value="承受{0}%伤害" />
+    <_desc value="承受{0}%伤害" />
+    <type value="1" />
+    <tech_id value="17" />
+    <param _0="20"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="100">
+    <_name value="弩兵加攻1" />
+    <desc value="弩兵加攻1，+{0}" />
+    <_desc value="弩兵加攻1，+{0}" />
+    <type value="2" />
+    <tech_id value="255" />
+    <param _0="10"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="101">
+    <_name value="弩兵加攻2" />
+    <desc value="弩兵加攻2，+{0}" />
+    <_desc value="弩兵加攻2，+{0}" />
+    <type value="2" />
+    <tech_id value="255" />
+    <param _0="255"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="102">
+    <_name value="弩兵加防1" />
+    <desc value="弩兵加防1，+{0}" />
+    <_desc value="弩兵加防1，+{0}" />
+    <type value="2" />
+    <tech_id value="255" />
+    <param _0="10"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="103">
+    <_name value="弩兵加防2" />
+    <desc value="弩兵加防2，+{0}" />
+    <_desc value="弩兵加防2，+{0}" />
+    <type value="2" />
+    <tech_id value="255" />
+    <param _0="255"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="104">
+    <_name value="弩兵加移1" />
+    <desc value="弩兵加移1，+{0}" />
+    <_desc value="弩兵加移1，+{0}" />
+    <type value="2" />
+    <tech_id value="19" />
+    <param _0="3"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="105">
+    <_name value="弩兵加移2" />
+    <desc value="弩兵加移2，+{0}" />
+    <_desc value="弩兵加移2，+{0}" />
+    <type value="2" />
+    <tech_id value="255" />
+    <param _0="255"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="106">
+    <_name value="弩兵加伤害1" />
+    <desc value="弩兵加伤害1，+{0}%" />
+    <_desc value="弩兵加伤害1，+{0}%" />
+    <type value="2" />
+    <tech_id value="255" />
+    <param _0="10"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="107">
+    <_name value="弩兵加伤害2" />
+    <desc value="弩兵加伤害2，+{0}%（与上一项叠加）" />
+    <_desc value="弩兵加伤害2，+{0}%（与上一项叠加）" />
+    <type value="2" />
+    <tech_id value="255" />
+    <param _0="5"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="108">
+    <_name value="弩兵减战法耗气" />
+    <desc value="弩兵减战法耗气，+{0}%" />
+    <_desc value="弩兵减战法耗气，+{0}%" />
+    <type value="2" />
+    <tech_id value="255" />
+    <param _0="10"/>
+    <_p_label _0="减少比例"/>
+  </tech_effect>
+  <tech_effect id="109">
+    <_name value="弩兵加高度差加成" />
+    <desc value="弩兵从高处射击时的高差加成为3倍" />
+    <_desc value="弩兵从高处射击时的高差加成为3倍" />
+    <type value="2" />
+    <tech_id value="18" />
+  </tech_effect>
+  <tech_effect id="110">
+    <_name value="弩兵崖上移动不减气力" />
+    <desc value="崖上移动不消耗气力" />
+    <_desc value="崖上移动不消耗气力" />
+    <type value="2" />
+    <tech_id value="19" />
+  </tech_effect>
+  <tech_effect id="111">
+    <_name value="弩兵对低防部队加伤害" />
+    <desc value="防御力小于{0},额外造成(Sqrt({0}-防御力)*3)%伤害" />
+    <_desc value="防御力小于{0},额外造成(Sqrt({0}-防御力)*3)%伤害" />
+    <type value="2" />
+    <tech_id value="20" />
+    <param _0="80"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="112">
+    <_name value="弩兵对无法移动部队加伤害" />
+    <desc value="对无法移动的部队(止步混乱被围),伤害+{0}%" />
+    <_desc value="对无法移动的部队(止步混乱被围),伤害+{0}%" />
+    <type value="2" />
+    <tech_id value="21" />
+    <param _0="100"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="113">
+    <_name value="弩兵加射程" />
+    <desc value="弩兵加射程，+{0}格" />
+    <_desc value="弩兵加射程，+{0}格" />
+    <type value="2" />
+    <tech_id value="22" />
+    <param _0="1"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="114">
+    <_name value="弩兵降距离衰减" />
+    <desc value="距离衰减从20%/格降低为{0}%/格" />
+    <_desc value="距离衰减从20%/格降低为{0}%/格" />
+    <type value="2" />
+    <tech_id value="22" />
+    <param _0="15"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="115">
+    <_name value="弩兵辅助进攻时加伤害" />
+    <desc value="弩兵触发辅助进攻时造成的伤害增加+{0}" />
+    <_desc value="弩兵触发辅助进攻时造成的伤害增加+{0}" />
+    <type value="2" />
+    <tech_id value="26" />
+    <param _0="30"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="116">
+    <_name value="弩兵受远伤后反击" />
+    <desc value="弩兵受远伤后反击" />
+    <_desc value="弩兵受远伤后反击" />
+    <type value="2" />
+    <tech_id value="25" />
+  </tech_effect>
+  <tech_effect id="117">
+    <_name value="弩兵火箭加点火成功率" />
+    <desc value="弩兵火箭点火成功的概率+{0}" />
+    <_desc value="弩兵火箭点火成功的概率+{0}" />
+    <type value="2" />
+    <tech_id value="24" />
+    <param _0="20"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="118">
+    <_name value="弩兵毒箭加中毒成功率" />
+    <desc value="弩兵毒箭使得敌方中毒成功的概率+{0}" />
+    <_desc value="弩兵毒箭使得敌方中毒成功的概率+{0}" />
+    <type value="2" />
+    <tech_id value="24" />
+    <param _0="20"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="119">
+    <_name value="弩兵加辅助攻击概率1" />
+    <desc value="弩兵在判断辅助攻击时,概率+{0}" />
+    <_desc value="弩兵在判断辅助攻击时,概率+{0}" />
+    <type value="2" />
+    <tech_id value="23" />
+    <param _0="15"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="120">
+    <_name value="弩兵加辅助攻击概率2" />
+    <desc value="弩兵在判断辅助攻击时,概率+{0}" />
+    <_desc value="弩兵在判断辅助攻击时,概率+{0}" />
+    <type value="2" />
+    <tech_id value="26" />
+    <param _0="35"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="150">
+    <_name value="骑兵加攻1" />
+    <desc value="骑兵加攻1，+{0}" />
+    <_desc value="骑兵加攻1，+{0}" />
+    <type value="3" />
+    <tech_id value="255" />
+    <param _0="10"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="151">
+    <_name value="骑兵加攻2" />
+    <desc value="骑兵加攻2，+{0}" />
+    <_desc value="骑兵加攻2，+{0}" />
+    <type value="3" />
+    <tech_id value="255" />
+    <param _0="255"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="152">
+    <_name value="骑兵加防1" />
+    <desc value="骑兵加防1，+{0}" />
+    <_desc value="骑兵加防1，+{0}" />
+    <type value="3" />
+    <tech_id value="28" />
+    <param _0="10"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="153">
+    <_name value="骑兵加防2" />
+    <desc value="骑兵加防2，+{0}" />
+    <_desc value="骑兵加防2，+{0}" />
+    <type value="3" />
+    <tech_id value="255" />
+    <param _0="255"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="154">
+    <_name value="骑兵加移1" />
+    <desc value="骑兵加移1，+{0}" />
+    <_desc value="骑兵加移1，+{0}" />
+    <type value="3" />
+    <tech_id value="29" />
+    <param _0="3"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="155">
+    <_name value="骑兵加移2" />
+    <desc value="骑兵加移2，+{0}" />
+    <_desc value="骑兵加移2，+{0}" />
+    <type value="3" />
+    <tech_id value="30" />
+    <param _0="3"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="156">
+    <_name value="骑兵加伤害1" />
+    <desc value="骑兵加伤害1，+{0}%" />
+    <_desc value="骑兵加伤害1，+{0}%" />
+    <type value="3" />
+    <tech_id value="255" />
+    <param _0="10"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="157">
+    <_name value="骑兵加伤害2" />
+    <desc value="骑兵加伤害2，+{0}%（与上一项叠加）" />
+    <_desc value="骑兵加伤害2，+{0}%（与上一项叠加）" />
+    <type value="3" />
+    <tech_id value="255" />
+    <param _0="5"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="158">
+    <_name value="骑兵减战法耗气" />
+    <desc value="骑兵战法耗气-{0}%" />
+    <_desc value="骑兵战法耗气-{0}%" />
+    <type value="3" />
+    <tech_id value="255" />
+    <param _0="10"/>
+    <_p_label _0="减少比例"/>
+  </tech_effect>
+  <tech_effect id="159">
+    <_name value="骑兵气力影响攻防" />
+    <desc value="骑兵的气力会影响到攻防数值(公式复杂,在163中)" />
+    <_desc value="骑兵的气力会影响到攻防数值(公式复杂,在163中)" />
+    <type value="3" />
+    <tech_id value="27" />
+  </tech_effect>
+  <tech_effect id="160">
+    <_name value="骑兵可骑射攻击" />
+    <desc value="骑兵可骑射攻击" />
+    <_desc value="骑兵可骑射攻击" />
+    <type value="3" />
+    <tech_id value="29" />
+  </tech_effect>
+  <tech_effect id="161">
+    <_name value="骑兵战法成功时降低敌方士气" />
+    <desc value="战法成功时，敌方-{0}点士气" />
+    <_desc value="战法成功时，敌方-{0}点士气" />
+    <type value="3" />
+    <tech_id value="30" />
+    <param _0="3"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="162">
+    <_name value="骑兵去除伤害上限" />
+    <desc value="骑兵不再受到伤害上限约束" />
+    <_desc value="骑兵不再受到伤害上限约束" />
+    <type value="3" />
+    <tech_id value="31" />
+  </tech_effect>
+  <tech_effect id="163">
+    <_name value="骑兵加暴击伤害" />
+    <desc value="骑兵暴击伤害+{0}%" />
+    <_desc value="骑兵暴击伤害+{0}%" />
+    <type value="3" />
+    <tech_id value="31" />
+    <param _0="20"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="164">
+    <_name value="骑兵对戟无视防" />
+    <desc value="攻击戟兵时可以无视戟兵{0}%的防御力（计算伤害时,戟兵总防御力-30%）" />
+    <_desc value="攻击戟兵时可以无视戟兵{0}%的防御力（计算伤害时,戟兵总防御力-30%）" />
+    <type value="3" />
+    <tech_id value="32" />
+    <param _0="30"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="165">
+    <_name value="骑兵位移增伤" />
+    <desc value="骑兵本次攻击时,增加sqrt(位移距离)*{0}%的伤害" />
+    <_desc value="骑兵本次攻击时,增加sqrt(位移距离)*{0}%的伤害" />
+    <type value="3" />
+    <tech_id value="33" />
+    <param _0="5"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="166">
+    <_name value="骑兵平地增伤" />
+    <desc value="当骑兵和敌军都处于草地或者主径时，伤害+{0}%" />
+    <_desc value="当骑兵和敌军都处于草地或者主径时，伤害+{0}%" />
+    <type value="3" />
+    <tech_id value="34" />
+    <param _0="20"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="167">
+    <_name value="骑兵暴击后方后侧方概率动摇" />
+    <desc value="骑兵对后侧、后方的敌军暴击时，{0}%概率触发动摇状态" />
+    <_desc value="骑兵对后侧、后方的敌军暴击时，{0}%概率触发动摇状态" />
+    <type value="3" />
+    <tech_id value="35" />
+    <param _0="20"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="200">
+    <_name value="兵器加攻1" />
+    <desc value="兵器加攻1，+{0}" />
+    <_desc value="兵器加攻1，+{0}" />
+    <type value="5" />
+    <tech_id value="255" />
+    <param _0="10"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="201">
+    <_name value="兵器加攻2" />
+    <desc value="兵器加攻2，+{0}" />
+    <_desc value="兵器加攻2，+{0}" />
+    <type value="5" />
+    <tech_id value="255" />
+    <param _0="255"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="202">
+    <_name value="兵器加防1" />
+    <desc value="兵器加防1，+{0}" />
+    <_desc value="兵器加防1，+{0}" />
+    <type value="5" />
+    <tech_id value="255" />
+    <param _0="10"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="203">
+    <_name value="兵器加防2" />
+    <desc value="兵器加防2，+{0}" />
+    <_desc value="兵器加防2，+{0}" />
+    <type value="5" />
+    <tech_id value="255" />
+    <param _0="255"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="204">
+    <_name value="兵器加移1" />
+    <desc value="兵器加移1，+{0}" />
+    <_desc value="兵器加移1，+{0}" />
+    <type value="5" />
+    <tech_id value="46" />
+    <param _0="5"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="205">
+    <_name value="兵器加移2" />
+    <desc value="兵器加移2，+{0}" />
+    <_desc value="兵器加移2，+{0}" />
+    <type value="5" />
+    <tech_id value="255" />
+    <param _0="255"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="206">
+    <_name value="兵器加伤害1" />
+    <desc value="兵器加伤害1，+{0}%" />
+    <_desc value="兵器加伤害1，+{0}%" />
+    <type value="5" />
+    <tech_id value="255" />
+    <param _0="10"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="207">
+    <_name value="兵器加伤害2" />
+    <desc value="兵器加伤害2，+{0}%（与上一项叠加）" />
+    <_desc value="兵器加伤害2，+{0}%（与上一项叠加）" />
+    <type value="5" />
+    <tech_id value="255" />
+    <param _0="5"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="208">
+    <_name value="兵器减战法耗气" />
+    <desc value="兵器战法耗气-{0}%" />
+    <_desc value="兵器战法耗气-{0}%" />
+    <type value="5" />
+    <tech_id value="255" />
+    <param _0="10"/>
+    <_p_label _0="减少比例"/>
+  </tech_effect>
+  <tech_effect id="209">
+    <_name value="解锁兵器木兽" />
+    <desc value="解锁兵器「木兽」" />
+    <_desc value="解锁兵器「木兽」" />
+    <type value="5" />
+    <tech_id value="51" />
+  </tech_effect>
+  <tech_effect id="210">
+    <_name value="解锁兵器投石" />
+    <desc value="解锁兵器「投石」" />
+    <_desc value="解锁兵器「投石」" />
+    <type value="5" />
+    <tech_id value="48" />
+  </tech_effect>
+  <tech_effect id="211">
+    <_name value="解锁兵器斗舰" />
+    <desc value="解锁兵器「斗舰」" />
+    <_desc value="解锁兵器「斗舰」" />
+    <type value="5" />
+    <tech_id value="39" />
+  </tech_effect>
+  <tech_effect id="212">
+    <_name value="投石加溅射伤害" />
+    <desc value="投石加溅射伤害" />
+    <_desc value="投石加溅射伤害" />
+    <type value="5" />
+    <tech_id value="49" />
+  </tech_effect>
+  <tech_effect id="213">
+    <_name value="井阑火箭对据点守军加伤害" />
+    <desc value="井阑的火箭战法对据点守军伤害+{0}%" />
+    <_desc value="井阑的火箭战法对据点守军伤害+{0}%" />
+    <type value="5" />
+    <tech_id value="47" />
+    <param _0="10"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="214">
+    <_name value="投石火箭对据点守军加伤害" />
+    <desc value="投石的火箭战法对据点守军伤害+{0}%" />
+    <_desc value="投石的火箭战法对据点守军伤害+{0}%" />
+    <type value="5" />
+    <tech_id value="47" />
+    <param _0="10"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="215">
+    <_name value="冲车木兽加防" />
+    <desc value="冲车和木兽防御力+{0}" />
+    <_desc value="冲车和木兽防御力+{0}" />
+    <type value="5" />
+    <tech_id value="50" />
+    <param _0="10"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="216">
+    <_name value="木兽放射引燃" />
+    <desc value="放射战法使目标着火时，使目标周围一格的敌军单位都着火" />
+    <_desc value="放射战法使目标着火时，使目标周围一格的敌军单位都着火" />
+    <type value="5" />
+    <tech_id value="52" />
+  </tech_effect>
+  <tech_effect id="250">
+    <_name value="水军加攻1" />
+    <desc value="水军加攻1，+{0}" />
+    <_desc value="水军加攻1，+{0}" />
+    <type value="4" />
+    <tech_id value="39" />
+    <param _0="10"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="251">
+    <_name value="水军加攻2" />
+    <desc value="水军加攻2，+{0}" />
+    <_desc value="水军加攻2，+{0}" />
+    <type value="4" />
+    <tech_id value="255" />
+    <param _0="10"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="252">
+    <_name value="水军加防1" />
+    <desc value="水军加防1，+{0}" />
+    <_desc value="水军加防1，+{0}" />
+    <type value="4" />
+    <tech_id value="39" />
+    <param _0="10"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="253">
+    <_name value="水军加防2" />
+    <desc value="水军加防2，+{0}" />
+    <_desc value="水军加防2，+{0}" />
+    <type value="4" />
+    <tech_id value="255" />
+    <param _0="10"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="254">
+    <_name value="水军加移1" />
+    <desc value="水军加移1，+{0}" />
+    <_desc value="水军加移1，+{0}" />
+    <type value="4" />
+    <tech_id value="39" />
+    <param _0="3"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="255">
+    <_name value="水军加移2" />
+    <desc value="水军加移2，+{0}" />
+    <_desc value="水军加移2，+{0}" />
+    <type value="4" />
+    <tech_id value="255" />
+    <param _0="255"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="256">
+    <_name value="水军加伤害1" />
+    <desc value="水军加伤害1，+{0}%" />
+    <_desc value="水军加伤害1，+{0}%" />
+    <type value="4" />
+    <tech_id value="255" />
+    <param _0="10"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="257">
+    <_name value="水军加伤害2" />
+    <desc value="水军加伤害2，+{0}%（与上一项叠加）" />
+    <_desc value="水军加伤害2，+{0}%（与上一项叠加）" />
+    <type value="4" />
+    <tech_id value="255" />
+    <param _0="5"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="258">
+    <_name value="水军减战法耗气" />
+    <desc value="水军战法耗气-{0}%" />
+    <_desc value="水军战法耗气-{0}%" />
+    <type value="4" />
+    <tech_id value="255" />
+    <param _0="10"/>
+    <_p_label _0="减少比例"/>
+  </tech_effect>
+  <tech_effect id="259">
+    <_name value="解锁浅滩间道栈道" />
+    <desc value="允许浅滩间道行军，栈道伤害减{0}%" />
+    <_desc value="允许浅滩间道行军，栈道伤害减{0}%" />
+    <type value="4" />
+    <tech_id value="57" />
+    <param _0="100"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="260">
+    <_name value="加气力上限" />
+    <desc value="加气力上限，+{0}" />
+    <_desc value="加气力上限，+{0}" />
+    <type value="4" />
+    <tech_id value="36" />
+    <param _0="30"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="261">
+    <_name value="加部队兵力上限" />
+    <desc value="加部队兵力上限，+{0}" />
+    <_desc value="加部队兵力上限，+{0}" />
+    <type value="4" />
+    <tech_id value="38" />
+    <param _0="3000"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="262">
+    <_name value="部队加建设属性" />
+    <desc value="部队建设属性+{0}" />
+    <_desc value="部队建设属性+{0}" />
+    <type value="4" />
+    <tech_id value="41" />
+    <param _0="10"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="263">
+    <_name value="运输队加移" />
+    <desc value="运输队加移，+{0}" />
+    <_desc value="运输队加移，+{0}" />
+    <type value="4" />
+    <tech_id value="57" />
+    <param _0="5"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="264">
+    <_name value="步兵加对据点耐久伤害" />
+    <desc value="步兵对大城,小城的耐久伤害大幅提高" />
+    <_desc value="步兵对大城,小城的耐久伤害大幅提高" />
+    <type value="4" />
+    <tech_id value="40" />
+    <param _0="30"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="265">
+    <_name value="步兵可使用破碎" />
+    <desc value="步兵可以使用「破碎」（去除原版的精锐限定）" />
+    <_desc value="步兵可以使用「破碎」（去除原版的精锐限定）" />
+    <type value="4" />
+    <tech_id value="40" />
+  </tech_effect>
+  <tech_effect id="266">
+    <_name value="步兵加移" />
+    <desc value="步兵(枪戟弩)移动+{0}" />
+    <_desc value="步兵(枪戟弩)移动+{0}" />
+    <type value="4" />
+    <tech_id value="37" />
+    <param _0="3"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="300">
+    <_name value="火计加成功率" />
+    <desc value="部队释放火计计略的成功率+{0}" />
+    <_desc value="部队释放火计计略的成功率+{0}" />
+    <type value="7" />
+    <tech_id value="53" />
+    <param _0="10"/>
+    <_p_label _0=""/>
+  </tech_effect>
+  <tech_effect id="301">
+    <_name value="加火计范围" />
+    <desc value="释放火计略的范围+{0}" />
+    <_desc value="释放火计略的范围+{0}" />
+    <type value="7" />
+    <tech_id value="54" />
+    <param _0="2"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="302">
+    <_name value="加火伤害" />
+    <desc value="加火伤害，+{0}%" />
+    <_desc value="加火伤害，+{0}%" />
+    <type value="7" />
+    <tech_id value="255" />
+    <param _0="50"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="303">
+    <_name value="解锁工事火焰种球" />
+    <desc value="解锁「火焰种」「火焰球」" />
+    <_desc value="解锁「火焰种」「火焰球」" />
+    <type value="7" />
+    <tech_id value="55" />
+  </tech_effect>
+  <tech_effect id="304">
+    <_name value="解锁工事业火种球" />
+    <desc value="解锁「业火种」「业火球」" />
+    <_desc value="解锁「业火种」「业火球」" />
+    <type value="7" />
+    <tech_id value="56" />
+  </tech_effect>
+  <tech_effect id="350">
+    <_name value="解锁工事连弩楼" />
+    <desc value="解锁「连弩楼」" />
+    <_desc value="解锁「连弩楼」" />
+    <type value="6" />
+    <tech_id value="43" />
+  </tech_effect>
+  <tech_effect id="351">
+    <_name value="解锁工事投石台" />
+    <desc value="解锁「投石台」" />
+    <_desc value="解锁「投石台」" />
+    <type value="6" />
+    <tech_id value="48" />
+  </tech_effect>
+  <tech_effect id="352">
+    <_name value="解锁工事石壁" />
+    <desc value="解锁「石壁」" />
+    <_desc value="解锁「石壁」" />
+    <type value="6" />
+    <tech_id value="42" />
+  </tech_effect>
+  <tech_effect id="353">
+    <_name value="解锁工事石兵八阵" />
+    <desc value="解锁「石兵八阵」" />
+    <_desc value="解锁「石兵八阵」" />
+    <type value="6" />
+    <tech_id value="42" />
+  </tech_effect>
+  <tech_effect id="354">
+    <_name value="解锁工事城塞" />
+    <desc value="解锁「城塞」" />
+    <_desc value="解锁「城塞」" />
+    <type value="6" />
+    <tech_id value="44" />
+  </tech_effect>
+  <tech_effect id="355">
+    <_name value="据点防御工事防御光环" />
+    <desc value="据点/防御工事开启防御光环" />
+    <_desc value="据点/防御工事开启防御光环" />
+    <type value="6" />
+    <tech_id value="15" />
+  </tech_effect>
+  <tech_effect id="356">
+    <_name value="据点加射程" />
+    <desc value="据点加射程，+{0}" />
+    <_desc value="据点加射程，+{0}" />
+    <type value="6" />
+    <tech_id value="255" />
+    <param _0="1"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="357">
+    <_name value="解锁工事砦" />
+    <desc value="解锁「砦」" />
+    <_desc value="解锁「砦」" />
+    <type value="6" />
+    <tech_id value="43" />
+  </tech_effect>
+  <tech_effect id="358">
+    <_name value="减工事所受伤害" />
+    <desc value="工事所受伤害-{0}%，对阵、砦、城塞、连弩楼、投石台、军乐台、太鼓台有效" />
+    <_desc value="工事所受伤害-{0}%，对阵、砦、城塞、连弩楼、投石台、军乐台、太鼓台有效" />
+    <type value="6" />
+    <tech_id value="45" />
+    <param _0="20"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="359">
+    <_name value="据点加耐久上限" />
+    <desc value="据点加耐久上限，+{0}" />
+    <_desc value="据点加耐久上限，+{0}" />
+    <type value="6" />
+    <tech_id value="255" />
+    <param _0="3000"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="360">
+    <_name value="据点加耐久回复率" />
+    <desc value="据点加耐久回复率，+{0}%" />
+    <_desc value="据点加耐久回复率，+{0}%" />
+    <type value="6" />
+    <tech_id value="255" />
+    <param _0="150"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="361">
+    <_name value="设施加耐久回复率" />
+    <desc value="设施加耐久回复率，+{0}%" />
+    <_desc value="设施加耐久回复率，+{0}%" />
+    <type value="6" />
+    <tech_id value="255" />
+    <param _0="100"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="362">
+    <_name value="据点加伤害" />
+    <desc value="据点伤害+{0}%" />
+    <_desc value="据点伤害+{0}%" />
+    <type value="6" />
+    <tech_id value="255" />
+    <param _0="30"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="363">
+    <_name value="工事加伤害" />
+    <desc value="工事伤害+{0}%" />
+    <_desc value="工事伤害+{0}%" />
+    <type value="6" />
+    <tech_id value="255" />
+    <param _0="30"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="364">
+    <_name value="工事加耐久上限" />
+    <desc value="工事加耐久上限+{0}，对阵、砦、城塞、连弩楼、投石台、军乐台、太鼓台有效" />
+    <_desc value="工事加耐久上限+{0}，对阵、砦、城塞、连弩楼、投石台、军乐台、太鼓台有效" />
+    <type value="6" />
+    <tech_id value="45" />
+    <param _0="300"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="400">
+    <_name value="据点加金收入" />
+    <desc value="据点加金收入，+{0}%" />
+    <_desc value="据点加金收入，+{0}%" />
+    <type value="8" />
+    <tech_id value="59" />
+    <param _0="15"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="401">
+    <_name value="据点加粮收入" />
+    <desc value="据点加粮收入，+{0}%" />
+    <_desc value="据点加粮收入，+{0}%" />
+    <type value="8" />
+    <tech_id value="59" />
+    <param _0="15"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="402">
+    <_name value="县城加金收入" />
+    <desc value="县城加金收入，+{0}%" />
+    <_desc value="县城加金收入，+{0}%" />
+    <type value="8" />
+    <tech_id value="58" />
+    <param _0="15"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="403">
+    <_name value="县城加粮收入" />
+    <desc value="县城加粮收入，+{0}%" />
+    <_desc value="县城加粮收入，+{0}%" />
+    <type value="8" />
+    <tech_id value="58" />
+    <param _0="15"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="404">
+    <_name value="港关加兵力上限" />
+    <desc value="港关加兵力上限，+{0}" />
+    <_desc value="港关加兵力上限，+{0}" />
+    <type value="8" />
+    <tech_id value="59" />
+    <param _0="30000"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="405">
+    <_name value="港关加金上限" />
+    <desc value="港关加金上限，+{0}" />
+    <_desc value="港关加金上限，+{0}" />
+    <type value="8" />
+    <tech_id value="59" />
+    <param _0="30000"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="406">
+    <_name value="港关加粮上限" />
+    <desc value="港关加粮上限，+{0}" />
+    <_desc value="港关加粮上限，+{0}" />
+    <type value="8" />
+    <tech_id value="59" />
+    <param _0="300000"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="407">
+    <_name value="港关加兵装上限" />
+    <desc value="港关加兵装上限，+{0}" />
+    <_desc value="港关加兵装上限，+{0}" />
+    <type value="8" />
+    <tech_id value="59" />
+    <param _0="30000"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="408">
+    <_name value="港关加战马上限" />
+    <desc value="港关加战马上限，+{0}" />
+    <_desc value="港关加战马上限，+{0}" />
+    <type value="8" />
+    <tech_id value="59" />
+    <param _0="30000"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="409">
+    <_name value="港关加攻具上限" />
+    <desc value="港关加攻具上限，+{0}" />
+    <_desc value="港关加攻具上限，+{0}" />
+    <type value="8" />
+    <tech_id value="255" />
+    <param _0="0"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="410">
+    <_name value="港关加舰船上限" />
+    <desc value="港关加舰船上限，+{0}" />
+    <_desc value="港关加舰船上限，+{0}" />
+    <type value="8" />
+    <tech_id value="255" />
+    <param _0="0"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="411">
+    <_name value="势力每合加技巧" />
+    <desc value="势力每回合获得+{0}点技巧点" />
+    <_desc value="势力每回合获得+{0}点技巧点" />
+    <type value="8" />
+    <tech_id value="60" />
+    <param _0="60"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="412">
+    <_name value="据点加人口增速" />
+    <desc value="据点加人口增速，+{0}‰" />
+    <_desc value="据点加人口增速，+{0}‰" />
+    <type value="8" />
+    <tech_id value="60" />
+    <param _0="1"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="413">
+    <_name value="县城加人口增速" />
+    <desc value="县城加人口增速，+{0}‰" />
+    <_desc value="县城加人口增速，+{0}‰" />
+    <type value="8" />
+    <tech_id value="60" />
+    <param _0="1"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="414">
+    <_name value="征兵治安下降减少" />
+    <desc value="征兵的治安下降减少30%" />
+    <_desc value="征兵的治安下降减少30%" />
+    <type value="8" />
+    <tech_id value="61" />
+    <param _0="30"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="415">
+    <_name value="换季治安下降减少" />
+    <desc value="换季治安下降概率降低30%" />
+    <_desc value="换季治安下降概率降低30%" />
+    <type value="8" />
+    <tech_id value="61" />
+    <param _0="30"/>
+    <_p_label _0="降低概率"/>
+  </tech_effect>
+  <tech_effect id="416">
+    <_name value="征兵数量增加" />
+    <desc value="据点的征兵量+10%" />
+    <_desc value="据点的征兵量+10%" />
+    <type value="8" />
+    <tech_id value="62" />
+    <param _0="10"/>
+    <_p_label _0="比例"/>
+  </tech_effect>
+  <tech_effect id="417">
+    <_name value="兵役转化加快" />
+    <desc value="兵役人口转化率的数值提高20" />
+    <_desc value="兵役人口转化率的数值提高20" />
+    <type value="8" />
+    <tech_id value="62" />
+    <param _0="20"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="418">
+    <_name value="交战据点每合加气力" />
+    <desc value="战斗中据点每回合回复士气5点" />
+    <_desc value="战斗中据点每回合回复士气5点" />
+    <type value="8" />
+    <tech_id value="63" />
+    <param _0="5"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="419">
+    <_name value="无战据点每合加气力" />
+    <desc value="非战斗的据点每回合回复士气2点" />
+    <_desc value="非战斗的据点每回合回复士气2点" />
+    <type value="8" />
+    <tech_id value="63" />
+    <param _0="2"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="420">
+    <_name value="据点每月加治安" />
+    <desc value="据点每月加治安，+{0}" />
+    <_desc value="据点每月加治安，+{0}" />
+    <type value="8" />
+    <tech_id value="255" />
+    <param _0="5"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="421">
+    <_name value="据点每月加气力" />
+    <desc value="据点每月加气力，+{0}" />
+    <_desc value="据点每月加气力，+{0}" />
+    <type value="8" />
+    <tech_id value="255" />
+    <param _0="5"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+  <tech_effect id="422">
+    <_name value="武将忠诚不易下降" />
+    <desc value="麾下武将过季忠诚下降机率降低至{}%" />
+    <_desc value="麾下武将过季忠诚下降机率降低至{}%" />
+    <type value="8" />
+    <tech_id value="255" />
+    <param _0="33"/>
+    <_p_label _0="固定值"/>
+  </tech_effect>
+</pk>

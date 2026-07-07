@@ -1,0 +1,248 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<pk trace="false" utf8="true">
+  <!--AUTHOR: keehl102-->
+  <!--TOOL: pkHH 1.11.0.1(by 氕氘氚)-->
+  <rank id="0">
+    <kouseki value="37000" />
+  </rank>
+  <rank id="1">
+    <kouseki value="37000" />
+  </rank>
+  <rank id="2">
+    <kouseki value="37000" />
+  </rank>
+  <rank id="3">
+    <kouseki value="37000" />
+  </rank>
+  <rank id="4">
+    <kouseki value="37000" />
+  </rank>
+  <rank id="5">
+    <kouseki value="37000" />
+  </rank>
+  <rank id="6">
+    <kouseki value="37000" />
+  </rank>
+  <rank id="7">
+    <kouseki value="37000" />
+  </rank>
+  <rank id="8">
+    <kouseki value="32000" />
+  </rank>
+  <rank id="9">
+    <kouseki value="32000" />
+  </rank>
+  <rank id="10">
+    <kouseki value="32000" />
+  </rank>
+  <rank id="11">
+    <kouseki value="32000" />
+  </rank>
+  <rank id="12">
+    <kouseki value="32000" />
+  </rank>
+  <rank id="13">
+    <kouseki value="32000" />
+  </rank>
+  <rank id="14">
+    <kouseki value="32000" />
+  </rank>
+  <rank id="15">
+    <kouseki value="32000" />
+  </rank>
+  <rank id="16">
+    <kouseki value="28000" />
+  </rank>
+  <rank id="17">
+    <kouseki value="28000" />
+  </rank>
+  <rank id="18">
+    <kouseki value="28000" />
+  </rank>
+  <rank id="19">
+    <kouseki value="28000" />
+  </rank>
+  <rank id="20">
+    <kouseki value="28000" />
+  </rank>
+  <rank id="21">
+    <kouseki value="28000" />
+  </rank>
+  <rank id="22">
+    <kouseki value="28000" />
+  </rank>
+  <rank id="23">
+    <kouseki value="28000" />
+  </rank>
+  <rank id="24">
+    <kouseki value="24000" />
+  </rank>
+  <rank id="25">
+    <kouseki value="24000" />
+  </rank>
+  <rank id="26">
+    <kouseki value="24000" />
+  </rank>
+  <rank id="27">
+    <kouseki value="24000" />
+  </rank>
+  <rank id="28">
+    <kouseki value="24000" />
+  </rank>
+  <rank id="29">
+    <kouseki value="24000" />
+  </rank>
+  <rank id="30">
+    <kouseki value="24000" />
+  </rank>
+  <rank id="31">
+    <kouseki value="24000" />
+  </rank>
+  <rank id="32">
+    <kouseki value="20000" />
+  </rank>
+  <rank id="33">
+    <kouseki value="20000" />
+  </rank>
+  <rank id="34">
+    <kouseki value="20000" />
+  </rank>
+  <rank id="35">
+    <kouseki value="20000" />
+  </rank>
+  <rank id="36">
+    <kouseki value="20000" />
+  </rank>
+  <rank id="37">
+    <kouseki value="20000" />
+  </rank>
+  <rank id="38">
+    <kouseki value="20000" />
+  </rank>
+  <rank id="39">
+    <kouseki value="20000" />
+  </rank>
+  <rank id="40">
+    <kouseki value="17000" />
+  </rank>
+  <rank id="41">
+    <kouseki value="17000" />
+  </rank>
+  <rank id="42">
+    <kouseki value="17000" />
+  </rank>
+  <rank id="43">
+    <kouseki value="17000" />
+  </rank>
+  <rank id="44">
+    <kouseki value="17000" />
+  </rank>
+  <rank id="45">
+    <kouseki value="17000" />
+  </rank>
+  <rank id="46">
+    <kouseki value="17000" />
+  </rank>
+  <rank id="47">
+    <kouseki value="17000" />
+  </rank>
+  <rank id="48">
+    <kouseki value="12000" />
+  </rank>
+  <rank id="49">
+    <kouseki value="12000" />
+  </rank>
+  <rank id="50">
+    <kouseki value="12000" />
+  </rank>
+  <rank id="51">
+    <kouseki value="12000" />
+  </rank>
+  <rank id="52">
+    <kouseki value="12000" />
+  </rank>
+  <rank id="53">
+    <kouseki value="12000" />
+  </rank>
+  <rank id="54">
+    <kouseki value="12000" />
+  </rank>
+  <rank id="55">
+    <kouseki value="12000" />
+  </rank>
+  <rank id="56">
+    <kouseki value="8000" />
+  </rank>
+  <rank id="57">
+    <kouseki value="8000" />
+  </rank>
+  <rank id="58">
+    <kouseki value="8000" />
+  </rank>
+  <rank id="59">
+    <kouseki value="8000" />
+  </rank>
+  <rank id="60">
+    <kouseki value="8000" />
+  </rank>
+  <rank id="61">
+    <kouseki value="8000" />
+  </rank>
+  <rank id="62">
+    <kouseki value="8000" />
+  </rank>
+  <rank id="63">
+    <kouseki value="8000" />
+  </rank>
+  <rank id="64">
+    <kouseki value="4000" />
+  </rank>
+  <rank id="65">
+    <kouseki value="4000" />
+  </rank>
+  <rank id="66">
+    <kouseki value="4000" />
+  </rank>
+  <rank id="67">
+    <kouseki value="4000" />
+  </rank>
+  <rank id="68">
+    <kouseki value="4000" />
+  </rank>
+  <rank id="69">
+    <kouseki value="4000" />
+  </rank>
+  <rank id="70">
+    <kouseki value="4000" />
+  </rank>
+  <rank id="71">
+    <kouseki value="4000" />
+  </rank>
+  <rank id="72">
+    <kouseki value="0" />
+  </rank>
+  <rank id="73">
+    <kouseki value="0" />
+  </rank>
+  <rank id="74">
+    <kouseki value="0" />
+  </rank>
+  <rank id="75">
+    <kouseki value="0" />
+  </rank>
+  <rank id="76">
+    <kouseki value="0" />
+  </rank>
+  <rank id="77">
+    <kouseki value="0" />
+  </rank>
+  <rank id="78">
+    <kouseki value="0" />
+  </rank>
+  <rank id="79">
+    <kouseki value="0" />
+  </rank>
+  <rank id="80">
+    <kouseki value="0" />
+  </rank>
+</pk>
