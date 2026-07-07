@@ -1,8 +1,8 @@
 {
   "version": "2.12.7.260707",
-  "changelog": "",
+  "changelog": "测试增量更新",
   "release_date": "2026-07-07",
   "download_url": "https://github.com/san11pk2-2-developer/san11pk2.2-public/releases/download/v2.12.7.260707/update.zip",
-  "sha256": "",
-  "size": 0
+  "sha256": "98988b337eb3530fce68907a706bb40a18b9ce861a3cb0e5a807bc41de1ddba3",
+  "size": 2470114
 }
