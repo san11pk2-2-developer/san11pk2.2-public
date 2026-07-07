@@ -1,0 +1,19 @@
+# 运行库安装包（仅完整包附带，不纳入公开仓库版本管理）
+directx_*
+ndp*
+Windows6.1-*
+游戏必备支持*
+
+# 调试符号
+*.pdb
+
+# DLL 备份
+*.dll.bak
+*.dll.old
+
+# 临时和日志文件
+*.log
+*.log.bak
+*.dmp
+*.tmp
+temp/
