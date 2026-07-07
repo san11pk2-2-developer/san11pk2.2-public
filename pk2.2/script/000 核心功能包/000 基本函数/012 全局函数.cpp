@@ -1,5 +1,5 @@
 ﻿const bool DEBUG_MODE = false;
-const int DEBUG_LEVEL = -1;
+const int DEBUG_LEVEL = -1; // 测试
 
 namespace ch
 {
@@ -1510,10 +1510,10 @@ namespace ch
     {
         if (pk::is_ling_map())
         {
-            return 地名_末-7;
+            return 地名_末 - 7;
         }
         else if (pk::is_map("cang"))
-            return 地名_末2-7;
+            return 地名_末2 - 7;
         return 0;
     }
 
