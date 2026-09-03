@@ -1,4 +1,6 @@
 {
+  "schema": 2,
+  "generation": 1788427563256,
   "version": "2.12.7.260707",
   "changelog": "测试增量更新",
   "release_date": "2026-07-07",
