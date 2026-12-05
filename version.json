@@ -1,10 +1,92 @@
 {
   "schema": 2,
-  "generation": 1788427563256,
-  "version": "2.12.7.260707",
-  "changelog": "测试增量更新",
-  "release_date": "2026-07-07",
-  "download_url": "https://github.com/san11pk2-2-developer/san11pk2.2-public/releases/download/v2.12.7.260707/update.zip",
-  "sha256": "98988b337eb3530fce68907a706bb40a18b9ce861a3cb0e5a807bc41de1ddba3",
-  "size": 2470114
+  "generation": 1796456620264,
+  "version": "2.13.2.261205",
+  "changelog": "本次主要更新内容\n\n1. 更新pkHH为1.14.2，在「可用工具」内附带San11 DataEditor 1.2.1，支持编辑扩展武将列传。\n2. 重新裁切121名三国扩展武将的小头像，补齐随包的追加头像资源。\n3. 扩展武将图鉴新增横向滚动条，增加列传可显示行数。事件管理器增加事件条件滚动条。\n4. 土垒耐久恢复为400。县城向城市运输时，默认和最低出发兵力均为1人。\n\n本次修复问题\n\n1. 修复读档后小城归属被重设的问题，修正【何进包围网】中南安的开局归属。\n2. 修复华雄、张郃觉醒后特技为空的问题，补齐华雄的「恃勇」和张郃的「固阵」。\n3. 修复扩展武将的本局人脉在季初补位时被重置、单向和离扣除技巧点却未解除配偶关系的问题。\n4. 修复中文安装目录下模组设置无法保存、部分语音、音效和配乐无法播放，以及事件管理器复选框无法加载的问题。\n5. 修复右上角难度提示反复闪动、城市科技长说明显示不全、道具和势力列表部分表头错位的问题。\n6. 补齐「火上浇油」科技的演出图片。\n7. 修复事件管理器部分旬数条件计算错误和条件勾选错位的问题。\n8. 修复「连环计后篇」提前结束、「吕布败走」的触发及据点移交问题。\n9. 修正「禅让徐州」「荆州分裂」「曹操举兵」的触发条件，以及「蜀帝即位」、诸葛亮南征和北伐对巴蜀城池归属的判定。\n10. 调整194年剧本及198年「吕布讨伐战」剧本的初始关系，使「刘备与糜氏」和「二乔婚礼」能够按条件触发。\n11. 修正慕容垂和慕容恪的列传，修复部分错字。",
+  "release_date": "2026-12-05",
+  "update_policy": "incremental",
+  "packages": [
+    {
+      "asset_name": "san11pk22-2.13.1.261127-original-to-2.13.2.261205.pk2upd",
+      "package_kind": "exact-delta",
+      "kind": "exact-delta",
+      "scope": "game-root",
+      "target_version": "2.13.2.261205",
+      "from_versions": [
+        "2.13.1.261127"
+      ],
+      "sources": [
+        {
+          "version": "2.13.1.261127",
+          "identity": {
+            "path": "pk2.2/core2.dll",
+            "sha256": "a9dae0574f4ed3f51d66b377a447f87f6af125adba410f9dad7937d24b89fab4",
+            "size": 6475264
+          }
+        }
+      ],
+      "target_identity": {
+        "path": "pk2.2/core2.dll",
+        "sha256": "677a1fa6dd05d0dbc14e61a62fc3ad450e7f2fcc1f7f3bf13d4c29837e3c21c7",
+        "size": 6574592
+      },
+      "sha256": "61335452d2c06d0138c1335732db47b060f53fd100ad2c47c93ecbfc9a24430e",
+      "size": 399421879,
+      "base_identity": {
+        "path": "pk2.2/core2.dll",
+        "sha256": "a9dae0574f4ed3f51d66b377a447f87f6af125adba410f9dad7937d24b89fab4",
+        "size": 6475264
+      },
+      "download_url": "https://github.com/san11pk2-2-developer/san11pk2.2-public/releases/download/v2.13.2.261205/san11pk22-2.13.1.261127-original-to-2.13.2.261205.pk2upd"
+    }
+  ],
+  "full_package": {},
+  "update_chain": {
+    "schema": 1,
+    "latest_version": "2.13.2.261205",
+    "edges": [
+      {
+        "asset_name": "san11pk22-2.13.1.261127-original-to-2.13.2.261205.pk2upd",
+        "download_url": "https://github.com/san11pk2-2-developer/san11pk2.2-public/releases/download/v2.13.2.261205/san11pk22-2.13.1.261127-original-to-2.13.2.261205.pk2upd",
+        "sha256": "61335452d2c06d0138c1335732db47b060f53fd100ad2c47c93ecbfc9a24430e",
+        "size": 399421879,
+        "package_kind": "exact-delta",
+        "kind": "exact-delta",
+        "scope": "game-root",
+        "from_versions": [
+          "2.13.1.261127"
+        ],
+        "sources": [
+          {
+            "version": "2.13.1.261127",
+            "identity": {
+              "path": "pk2.2/core2.dll",
+              "sha256": "a9dae0574f4ed3f51d66b377a447f87f6af125adba410f9dad7937d24b89fab4",
+              "size": 6475264
+            }
+          }
+        ],
+        "base_identity": {
+          "path": "pk2.2/core2.dll",
+          "sha256": "a9dae0574f4ed3f51d66b377a447f87f6af125adba410f9dad7937d24b89fab4",
+          "size": 6475264
+        },
+        "target_identity": {
+          "path": "pk2.2/core2.dll",
+          "sha256": "677a1fa6dd05d0dbc14e61a62fc3ad450e7f2fcc1f7f3bf13d4c29837e3c21c7",
+          "size": 6574592
+        },
+        "from_version": "2.13.1.261127",
+        "target_version": "2.13.2.261205"
+      }
+    ]
+  },
+  "download_url": "https://github.com/san11pk2-2-developer/san11pk2.2-public/releases/download/v2.13.2.261205/san11pk22-2.13.1.261127-original-to-2.13.2.261205.pk2upd",
+  "download_mirrors": [],
+  "sha256": "61335452d2c06d0138c1335732db47b060f53fd100ad2c47c93ecbfc9a24430e",
+  "size": 399421879,
+  "from_versions": [
+    "2.13.1.261127"
+  ],
+  "kind": "exact-delta"
 }

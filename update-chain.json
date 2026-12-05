@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "latest_version": "2.13.2.261205",
+  "edges": [
+    {
+      "asset_name": "san11pk22-2.13.1.261127-original-to-2.13.2.261205.pk2upd",
+      "download_url": "https://github.com/san11pk2-2-developer/san11pk2.2-public/releases/download/v2.13.2.261205/san11pk22-2.13.1.261127-original-to-2.13.2.261205.pk2upd",
+      "sha256": "61335452d2c06d0138c1335732db47b060f53fd100ad2c47c93ecbfc9a24430e",
+      "size": 399421879,
+      "package_kind": "exact-delta",
+      "kind": "exact-delta",
+      "scope": "game-root",
+      "from_versions": [
+        "2.13.1.261127"
+      ],
+      "sources": [
+        {
+          "version": "2.13.1.261127",
+          "identity": {
+            "path": "pk2.2/core2.dll",
+            "sha256": "a9dae0574f4ed3f51d66b377a447f87f6af125adba410f9dad7937d24b89fab4",
+            "size": 6475264
+          }
+        }
+      ],
+      "base_identity": {
+        "path": "pk2.2/core2.dll",
+        "sha256": "a9dae0574f4ed3f51d66b377a447f87f6af125adba410f9dad7937d24b89fab4",
+        "size": 6475264
+      },
+      "target_identity": {
+        "path": "pk2.2/core2.dll",
+        "sha256": "677a1fa6dd05d0dbc14e61a62fc3ad450e7f2fcc1f7f3bf13d4c29837e3c21c7",
+        "size": 6574592
+      },
+      "from_version": "2.13.1.261127",
+      "target_version": "2.13.2.261205"
+    }
+  ]
+}
