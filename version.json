@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generation": 1796463580462,
+  "generation": 1796481421106,
   "version": "2.13.4.261205",
   "changelog": "本次修复问题\n\n1. 恢复全局剧本的 CJK 文本，修复多个剧本共用的地名和设施名称乱码。\n2. 将全局剧本中的土垒耐久恢复为400。",
   "release_date": "2026-12-05",
@@ -37,7 +37,10 @@
         "sha256": "a6fa73e5fcf1c62a2fc364e5e73f574f22a6dee2f466c815b6edd890fce7febe",
         "size": 6575104
       },
-      "download_url": "https://github.com/san11pk2-2-developer/san11pk2.2-public/releases/download/v2.13.4.261205/san11pk22-2.13.3.261205-to-2.13.4.261205.pk2upd"
+      "download_url": "https://downloads.san11pk22.uk/updates/2.13.4.261205/san11pk22-2.13.3.261205-to-2.13.4.261205.pk2upd",
+      "download_mirrors": [
+        "https://github.com/san11pk2-2-developer/san11pk2.2-public/releases/download/v2.13.4.261205/san11pk22-2.13.3.261205-to-2.13.4.261205.pk2upd"
+      ]
     }
   ],
   "full_package": {},
@@ -47,7 +50,7 @@
     "edges": [
       {
         "asset_name": "san11pk22-2.13.1.261127-original-to-2.13.2.261205.pk2upd",
-        "download_url": "https://github.com/san11pk2-2-developer/san11pk2.2-public/releases/download/v2.13.2.261205/san11pk22-2.13.1.261127-original-to-2.13.2.261205.pk2upd",
+        "download_url": "https://downloads.san11pk22.uk/updates/2.13.2.261205/san11pk22-2.13.1.261127-original-to-2.13.2.261205.pk2upd",
         "sha256": "61335452d2c06d0138c1335732db47b060f53fd100ad2c47c93ecbfc9a24430e",
         "size": 399421879,
         "package_kind": "exact-delta",
@@ -77,11 +80,14 @@
           "size": 6574592
         },
         "from_version": "2.13.1.261127",
-        "target_version": "2.13.2.261205"
+        "target_version": "2.13.2.261205",
+        "download_mirrors": [
+          "https://github.com/san11pk2-2-developer/san11pk2.2-public/releases/download/v2.13.2.261205/san11pk22-2.13.1.261127-original-to-2.13.2.261205.pk2upd"
+        ]
       },
       {
         "asset_name": "san11pk22-2.13.2.261205-to-2.13.3.261205.pk2upd",
-        "download_url": "https://github.com/san11pk2-2-developer/san11pk2.2-public/releases/download/v2.13.3.261205/san11pk22-2.13.2.261205-to-2.13.3.261205.pk2upd",
+        "download_url": "https://downloads.san11pk22.uk/updates/2.13.3.261205/san11pk22-2.13.2.261205-to-2.13.3.261205.pk2upd",
         "sha256": "c9b30d6b6eda5399bad8ee6e9739fd5de1b78b8e718c095d3dccfefe2032fcc9",
         "size": 2646460,
         "package_kind": "exact-delta",
@@ -111,11 +117,14 @@
           "size": 6575104
         },
         "from_version": "2.13.2.261205",
-        "target_version": "2.13.3.261205"
+        "target_version": "2.13.3.261205",
+        "download_mirrors": [
+          "https://github.com/san11pk2-2-developer/san11pk2.2-public/releases/download/v2.13.3.261205/san11pk22-2.13.2.261205-to-2.13.3.261205.pk2upd"
+        ]
       },
       {
         "asset_name": "san11pk22-2.13.3.261205-to-2.13.4.261205.pk2upd",
-        "download_url": "https://github.com/san11pk2-2-developer/san11pk2.2-public/releases/download/v2.13.4.261205/san11pk22-2.13.3.261205-to-2.13.4.261205.pk2upd",
+        "download_url": "https://downloads.san11pk22.uk/updates/2.13.4.261205/san11pk22-2.13.3.261205-to-2.13.4.261205.pk2upd",
         "sha256": "128a0abcde73371337fc7a76d73bc304076bfdee227585f57ef008c2f87af458",
         "size": 2660062,
         "package_kind": "exact-delta",
@@ -145,12 +154,17 @@
           "size": 6575104
         },
         "from_version": "2.13.3.261205",
-        "target_version": "2.13.4.261205"
+        "target_version": "2.13.4.261205",
+        "download_mirrors": [
+          "https://github.com/san11pk2-2-developer/san11pk2.2-public/releases/download/v2.13.4.261205/san11pk22-2.13.3.261205-to-2.13.4.261205.pk2upd"
+        ]
       }
     ]
   },
-  "download_url": "https://github.com/san11pk2-2-developer/san11pk2.2-public/releases/download/v2.13.4.261205/san11pk22-2.13.3.261205-to-2.13.4.261205.pk2upd",
-  "download_mirrors": [],
+  "download_url": "https://downloads.san11pk22.uk/updates/2.13.4.261205/san11pk22-2.13.3.261205-to-2.13.4.261205.pk2upd",
+  "download_mirrors": [
+    "https://github.com/san11pk2-2-developer/san11pk2.2-public/releases/download/v2.13.4.261205/san11pk22-2.13.3.261205-to-2.13.4.261205.pk2upd"
+  ],
   "sha256": "128a0abcde73371337fc7a76d73bc304076bfdee227585f57ef008c2f87af458",
   "size": 2660062,
   "from_versions": [
